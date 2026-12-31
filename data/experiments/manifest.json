@@ -1,0 +1,61 @@
+{
+  "experiments": [
+    {
+      "id": "HT0601",
+      "label": "HT 2026-06-01",
+      "types": [
+        "visual",
+        "audio"
+      ]
+    },
+    {
+      "id": "YW0528",
+      "label": "YW 2026-05-28",
+      "types": [
+        "visual",
+        "audio"
+      ]
+    },
+    {
+      "id": "YW0603",
+      "label": "YW 2026-06-03",
+      "types": [
+        "visual",
+        "audio"
+      ]
+    },
+    {
+      "id": "HT0605",
+      "label": "HT 2026-06-05",
+      "types": [
+        "visual",
+        "audio"
+      ]
+    },
+    {
+      "id": "IAC0616",
+      "label": "IAC 2026-06-16",
+      "types": [
+        "visual",
+        "audio"
+      ]
+    },
+    {
+      "id": "HT0622",
+      "label": "HT 2026-06-05 audio-only",
+      "types": [
+        "visual",
+        "audio"
+      ]
+    },
+    {
+      "id": "19101fullset",
+      "label": "19101fullset",
+      "types": [
+        "visual",
+        "audio"
+      ]
+    }
+  ],
+  "default": "HT0601"
+}

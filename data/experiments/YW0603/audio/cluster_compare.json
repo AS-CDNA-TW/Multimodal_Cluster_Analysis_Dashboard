@@ -1,0 +1,74 @@
+{
+  "cluster_0": {
+    "metadata": {
+      "cluster_label": "0",
+      "video_count": 239,
+      "matched_count": 239
+    },
+    "statistics": {}
+  },
+  "cluster_1": {
+    "metadata": {
+      "cluster_label": "1",
+      "video_count": 237,
+      "matched_count": 237
+    },
+    "statistics": {}
+  },
+  "cluster_2": {
+    "metadata": {
+      "cluster_label": "2",
+      "video_count": 107,
+      "matched_count": 107
+    },
+    "statistics": {}
+  },
+  "cluster_3": {
+    "metadata": {
+      "cluster_label": "3",
+      "video_count": 143,
+      "matched_count": 143
+    },
+    "statistics": {}
+  },
+  "cluster_4": {
+    "metadata": {
+      "cluster_label": "4",
+      "video_count": 109,
+      "matched_count": 109
+    },
+    "statistics": {}
+  },
+  "cluster_5": {
+    "metadata": {
+      "cluster_label": "5",
+      "video_count": 103,
+      "matched_count": 103
+    },
+    "statistics": {}
+  },
+  "cluster_6": {
+    "metadata": {
+      "cluster_label": "6",
+      "video_count": 227,
+      "matched_count": 227
+    },
+    "statistics": {}
+  },
+  "cluster_7": {
+    "metadata": {
+      "cluster_label": "7",
+      "video_count": 196,
+      "matched_count": 196
+    },
+    "statistics": {}
+  },
+  "cluster_8": {
+    "metadata": {
+      "cluster_label": "8",
+      "video_count": 252,
+      "matched_count": 252
+    },
+    "statistics": {}
+  }
+}

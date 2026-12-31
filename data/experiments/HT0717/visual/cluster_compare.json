@@ -1,0 +1,6424 @@
+{
+  "cluster_0": {
+    "metadata": {
+      "cluster_label": "0",
+      "video_count": 57,
+      "matched_count": 57
+    },
+    "statistics": {
+      "endorsement_analysis": {
+        "endorsementMethod": {
+          "Full": 43,
+          "Explicit": 39,
+          "Implicit": 17,
+          "Integrated": 13,
+          "Explicit Integrated": 1
+        },
+        "endorsementObject": {
+          "Costco Wholesale": 21,
+          "Costco": 18,
+          "COSTCO": 7,
+          "Costco Wholesale Taiwan": 3,
+          "好市多": 3,
+          "Kirkland Signature": 2,
+          "Costco Taiwan": 2,
+          "好市多 (Costco)": 2,
+          "Klim": 1,
+          "Cheetos": 1,
+          "Starbucks": 1,
+          "光66寵物批發倉": 1,
+          "COSTCO WHOLESALE": 1,
+          "Pocky": 1,
+          "Meiji": 1,
+          "Tide": 1,
+          "Kirkland": 1,
+          "Costco 好市多": 1,
+          "Kleenex": 1,
+          "Viva": 1
+        },
+        "isEndorsement": {
+          "True": 57
+        }
+      },
+      "narrative_and_purpose": {
+        "visualEmotion": {
+          "Energetic": 39,
+          "Energetic and Informative": 6,
+          "Energetic and Busy": 3,
+          "Energetic and helpful": 3,
+          "Energetic and Urgent": 2,
+          "Energetic and Productive": 2,
+          "Energetic and Commercial": 1,
+          "Energetic and Exciting": 1
+        }
+      },
+      "audio_music_and_environment": {
+        "bgmPresence": {
+          "True": 57
+        },
+        "soundEffects": {
+          "None": 47,
+          "Ding": 7,
+          "Swoosh": 2,
+          "Whoosh": 2,
+          "Transition Pings": 1,
+          "Notification SFX": 1,
+          "Pop": 1,
+          "Cash Register": 1,
+          "Digital Pings": 1,
+          "Notification sounds": 1,
+          "Cash register sound": 1,
+          "Cartoon SFX": 1,
+          "Chimes": 1,
+          "Pop sounds": 1
+        },
+        "audioQuality": {
+          "Studio": 51,
+          "Field Recording": 3,
+          "Field": 3
+        },
+        "musicSourceType": {
+          "Stock": 57
+        },
+        "bgmBPM": {
+          "min": 124.0,
+          "max": 140.0,
+          "mean": 128.23,
+          "avg": 128.23,
+          "std": 1.99
+        },
+        "rhythmSync": {
+          "High(Beat-sync)": 56,
+          "Low": 1
+        },
+        "bgmGenre": {
+          "Upbeat Electronic": 25,
+          "Upbeat": 13,
+          "Upbeat Pop": 6,
+          "Upbeat Electronic Pop": 3,
+          "Upbeat Pop/Electronic": 2,
+          "Upbeat/Electronic": 2,
+          "Upbeat Electronic/Pop": 1,
+          "Upbeat Variety Show Style": 1,
+          "Upbeat/Pop": 1,
+          "Upbeat Electronic / Stock Music": 1,
+          "Upbeat / Electronic": 1,
+          "Upbeat Commercial Pop": 1
+        },
+        "instrumentFamiliesAudible": {
+          "Electronic": 57,
+          "Percussion": 52
+        },
+        "ambientNoise": {
+          "None": 31,
+          "Studio quiet": 16,
+          "Store background chatter": 2,
+          "Warehouse hum": 2,
+          "Warehouse background noise": 1,
+          "Warehouse ambient": 1,
+          "Store hum": 1,
+          "Warehouse quiet": 1,
+          "Traffic": 1,
+          "Store background noise": 1,
+          "Warehouse background hum": 1
+        },
+        "instrumentsAudible": {
+          "Synthesizer": 55,
+          "Drum Machine": 38,
+          "Drum machine": 7,
+          "Drums": 4,
+          "Electronic Drums": 4,
+          "None": 2,
+          "Drum kit": 1
+        }
+      },
+      "audio_production_style": {
+        "audioTransition": {
+          "Hard cut": 48,
+          "Hard cut sync with visuals": 2,
+          "Hard cut (beat-synced)": 1,
+          "Hard cut transitions synced with visuals": 1,
+          "Hard cut sync": 1,
+          "None": 1,
+          "Hard cut (synchronized with visual transitions)": 1,
+          "Hard Cut": 1,
+          "Beat-matched cuts": 1
+        },
+        "vocalRatio": {
+          "High": 57
+        },
+        "audioContinuity": {
+          "Continuous": 57
+        }
+      },
+      "audio_vocal_characterization_speaker_inventory": {
+        "backgroundCrowdVoices": {
+          "min": 0.0,
+          "max": 2.0,
+          "mean": 0.25,
+          "avg": 0.25,
+          "std": 0.54
+        },
+        "offscreen": {
+          "min": 0.0,
+          "max": 1.0,
+          "mean": 0.91,
+          "avg": 0.91,
+          "std": 0.28
+        },
+        "onscreen": {
+          "min": 0.0,
+          "max": 2.0,
+          "mean": 0.16,
+          "avg": 0.16,
+          "std": 0.45
+        }
+      },
+      "audio_vocal_characterization_speaker_inventory_vocal_demographics": {
+        "male_vocal_count": {
+          "min": 1.0,
+          "max": 1.0,
+          "mean": 1.0,
+          "avg": 1.0,
+          "std": 0.0
+        },
+        "kids_vocal_count": {
+          "min": 0.0,
+          "max": 0.0,
+          "mean": 0.0,
+          "avg": 0.0,
+          "std": 0.0
+        },
+        "female_vocal_count": {
+          "min": 0.0,
+          "max": 2.0,
+          "mean": 0.07,
+          "avg": 0.07,
+          "std": 0.37
+        }
+      },
+      "audio_vocal_characterization_vocal_qualities": {
+        "speechDensity": {
+          "Continuous talking": 57
+        },
+        "speed": {
+          "Extremely fast": 35,
+          "Fast": 21,
+          "Very fast": 1
+        },
+        "loudness": {
+          "High": 31,
+          "Loud": 13,
+          "Normal": 11,
+          "Clear": 2
+        },
+        "pitch": {
+          "Normal": 20,
+          "Medium": 20,
+          "High": 8,
+          "Medium-High": 3,
+          "Medium-high": 3,
+          "Sharp": 1,
+          "Mixed": 1,
+          "High-pitched": 1
+        },
+        "language": {
+          "Mandarin Chinese": 31,
+          "Mandarin": 23,
+          "Traditional Chinese": 3
+        },
+        "tone": {
+          "High-pitched and excited": 13,
+          "Excited and professional": 8,
+          "Excited and energetic": 7,
+          "Energetic and promotional": 6,
+          "Excited and urgent": 4,
+          "Energetic and enthusiastic": 4,
+          "Energetic and persuasive": 4,
+          "Energetic and professional": 3,
+          "Excited and promotional": 3,
+          "Enthusiastic and professional": 1,
+          "Enthusiastic and energetic": 1,
+          "Enthusiastic, informative, and fast-paced": 1,
+          "Excited and persuasive": 1
+        }
+      },
+      "basic_metadata": {
+        "videoDuration": {
+          "min": 57.0,
+          "max": 132.0,
+          "mean": 88.75,
+          "avg": 88.75,
+          "std": 9.36
+        },
+        "aspectRatio": {
+          "9:16": 57
+        },
+        "videoGenre": {
+          "Shopping Guide": 34,
+          "Promotion": 33,
+          "Vlog": 25,
+          "Promotional": 16,
+          "Shopping": 14,
+          "Shopping Vlog": 3,
+          "Commercial": 2,
+          "Price Report": 2,
+          "Shopping Haul": 1,
+          "Product Review": 1,
+          "Deal Alert": 1,
+          "Promo": 1,
+          "Food": 1,
+          "Listicle": 1,
+          "Shopping Report": 1,
+          "Catalog": 1,
+          "Information": 1,
+          "Retail": 1,
+          "Tutorial": 1,
+          "Consumer Guide": 1
+        },
+        "withRealPeople": {
+          "True": 46
+        }
+      },
+      "basic_metadata_location": {
+        "city": {
+          "Unknown": 34,
+          "None": 20,
+          "Taoyuan": 3
+        },
+        "country": {
+          "Taiwan": 56,
+          "None": 1
+        }
+      },
+      "temporal_pacing_summary": {
+        "isNarrativeShift": {
+          "True": 9
+        },
+        "mainActionFlow": {
+          "Intro -> Rapid-fire product and price showcase -> Outro": 3,
+          "Intro -> Rapid-fire product list -> Outro": 2,
+          "Intro -> Rapid-fire product and price list montage": 2,
+          "Intro -> Rapid-fire list of products and prices -> Outro": 2,
+          "Intro -> Rapid Product Catalog -> Outro": 2,
+          "Intro -> Rapid-fire Product Showcase with Price Details": 1,
+          "Intro -> Continuous rapid-fire product showcase -> Outro": 1,
+          "Intro -> Rapid-fire Product Showcase -> Price Listing Montage": 1,
+          "Intro Hook -> Rapid-fire Product and Price Showcase -> Outro": 1,
+          "Intro -> Rapid Itemized Product Showcase -> Outro": 1,
+          "Intro -> Rapid Product Catalog": 1,
+          "Intro -> Rapid List of Discounted Products -> Outro": 1,
+          "Intro -> Rapid-fire product showcase with pricing -> Brief Outro": 1,
+          "Intro -> Rapid-fire product discount list -> Outro": 1,
+          "Intro -> Rapid-fire product and price showcase -> Final product.": 1,
+          "Intro -> Rapid succession of product showcases with pricing -> Outro": 1,
+          "Intro -> Rapid-fire product list -> End": 1,
+          "Intro -> Continuous rapid-fire product discount showcase": 1,
+          "Intro -> High-speed product catalog montage -> Outro": 1,
+          "Intro -> Rapid Product Discount List -> Closing": 1
+        },
+        "sceneCutCount": {
+          "min": 38.0,
+          "max": 68.0,
+          "mean": 47.11,
+          "avg": 47.11,
+          "std": 5.12
+        },
+        "averageSceneDuration": {
+          "min": 0.98,
+          "max": 2.76,
+          "mean": 1.88,
+          "avg": 1.88,
+          "std": 0.24
+        }
+      },
+      "visual_human_presence": {
+        "mainCharacterCount": {
+          "min": 0.0,
+          "max": 2.0,
+          "mean": 0.47,
+          "avg": 0.47,
+          "std": 0.68
+        },
+        "maleDetectAmount": {
+          "min": 0.0,
+          "max": 8.0,
+          "mean": 1.63,
+          "avg": 1.63,
+          "std": 1.9
+        },
+        "totalHumanCount": {
+          "min": 0.0,
+          "max": 15.0,
+          "mean": 3.53,
+          "avg": 3.53,
+          "std": 3.79
+        },
+        "femaleDetectAmount": {
+          "min": 0.0,
+          "max": 8.0,
+          "mean": 1.61,
+          "avg": 1.61,
+          "std": 2.09
+        },
+        "mainCharacterDescription": {
+          "None": 30,
+          "An off-screen creator whose hands are visible occasionally.": 1,
+          "A male influencer with a casual appearance, using expressive facial gestures.": 1,
+          "A male creator wearing casual clothing, appearing energetic at the beginning.": 1,
+          "A male wearing casual clothing, appearing briefly at the start on a scooter.": 1,
+          "None (The narrator is off-screen; only hands are occasionally visible).": 1,
+          "The narrator is off-camera, acting as the primary photographer and presenter.": 1
+        },
+        "crowdLevel": {
+          "Small Group": 25,
+          "Single": 19,
+          "Crowd": 6,
+          "None": 4,
+          "Duo": 3
+        },
+        "bodyPartVisibility": {
+          "Hands only": 45,
+          "Full body": 22,
+          "Back view": 20,
+          "None": 9,
+          "Upper body": 3,
+          "Distant full body": 2,
+          "Partial silhouettes": 1,
+          "Legs": 1,
+          "Background figures": 1,
+          "Face only": 1,
+          "Full body (passers-by)": 1,
+          "Background only": 1,
+          "Partial body": 1,
+          "Distant figures": 1,
+          "Feet only": 1
+        },
+        "kidsDetectAmount": {
+          "min": 0.0,
+          "max": 1.0,
+          "mean": 0.04,
+          "avg": 0.04,
+          "std": 0.18
+        }
+      },
+      "visual_objects_and_brands": {
+        "instrumentsVisible": {
+          "None": 57
+        },
+        "techDetect": {
+          "None": 42,
+          "Smartphone": 6,
+          "Electric Toothbrush": 4,
+          "TV": 3,
+          "Dehumidifier": 2,
+          "Headphones": 2,
+          "Vacuum Cleaner": 2,
+          "Speaker": 2,
+          "Coffee Machine": 2,
+          "Heater": 2,
+          "Charger": 1,
+          "Epilator": 1,
+          "Vacuum cleaner": 1,
+          "Beauty device": 1,
+          "Electric Fan": 1,
+          "Ice Maker": 1,
+          "Electric Hot Pot": 1,
+          "Desk Lamp": 1,
+          "Refrigerator": 1,
+          "Fan": 1
+        },
+        "animalDetect": {
+          "None": 48,
+          "Cat": 4,
+          "Cat (on packaging)": 4,
+          "Dog": 3,
+          "Dog (on packaging)": 1
+        },
+        "foodsDetect": {
+          "Noodles": 25,
+          "Chocolate": 24,
+          "Beef": 23,
+          "Snacks": 21,
+          "Pork": 18,
+          "Chicken": 13,
+          "Chips": 13,
+          "Coffee": 12,
+          "Bread": 11,
+          "Seafood": 10,
+          "Milk": 10,
+          "Cookies": 9,
+          "Yogurt": 9,
+          "Nuts": 9,
+          "Apples": 8,
+          "Biscuits": 8,
+          "Meat": 8,
+          "Fish": 8,
+          "Juice": 8,
+          "Fruit": 6
+        },
+        "trafficDetect": {
+          "None": 48,
+          "Shopping Cart": 4,
+          "Car": 3,
+          "Scooter": 2,
+          "Motorcycle": 1,
+          "Electric Bike": 1,
+          "Toy Car": 1
+        },
+        "landmark": {
+          "None": 55,
+          "Costco": 1,
+          "Costco Wholesale": 1
+        },
+        "brandLogos": {
+          "Kirkland Signature": 23,
+          "COSTCO": 23,
+          "Quaker": 21,
+          "Costco": 19,
+          "Kleenex": 13,
+          "Costco Wholesale": 11,
+          "Starbucks": 10,
+          "Kinder": 10,
+          "I-Mei": 10,
+          "Pocky": 9,
+          "KitKat": 9,
+          "Pringles": 8,
+          "Meiji": 8,
+          "Nescafe": 8,
+          "MamyPoko": 7,
+          "Disney": 7,
+          "UCC": 7,
+          "Cheetos": 6,
+          "KLIM": 6,
+          "STARBUCKS": 6
+        }
+      },
+      "visual_scene_and_style": {
+        "lightingStyle": {
+          "Intense studio-style warehouse lighting": 10,
+          "Intense studio lights": 5,
+          "Bright indoor warehouse lighting": 4,
+          "Bright studio-like warehouse lighting": 3,
+          "Bright industrial warehouse lighting": 2,
+          "Bright, even warehouse lighting": 2,
+          "Bright industrial lighting": 2,
+          "Bright, industrial warehouse lighting.": 1,
+          "Bright studio-like overhead warehouse lighting": 1,
+          "Bright studio/industrial lighting": 1,
+          "Bright, even industrial fluorescent lighting.": 1,
+          "Bright, even indoor warehouse lighting.": 1,
+          "Bright indoor retail lighting": 1,
+          "Bright indoor commercial lighting": 1,
+          "Bright studio-like industrial lighting": 1,
+          "Bright industrial fluorescent lighting": 1,
+          "Bright warehouse lighting": 1,
+          "Intense studio-style industrial lighting": 1,
+          "Bright, uniform industrial lighting typical of a large retail store.": 1,
+          "Bright warehouse fluorescent lighting": 1
+        },
+        "isMultipleBackground": {
+          "True": 50
+        },
+        "editingPace": {
+          "Fast": 57
+        },
+        "colorTone": {
+          "Natural": 17,
+          "High Saturation": 14,
+          "Bright and High Saturation": 4,
+          "Bright and Saturated": 4,
+          "Natural and vibrant": 3,
+          "Vibrant": 2,
+          "Bright and saturated": 2,
+          "Vibrant and Natural": 2,
+          "Bright and Vibrant": 1,
+          "Natural/High Saturation": 1,
+          "Natural and bright": 1,
+          "Vibrant and High Saturation": 1,
+          "Natural and Vibrant": 1,
+          "Bright and Natural": 1,
+          "Natural and High Saturation": 1,
+          "Saturated": 1,
+          "Natural / Bright": 1
+        },
+        "weather": {
+          "Indoor": 27,
+          "None": 21,
+          "Unknown": 6,
+          "Overcast (in the intro)": 1,
+          "Sunny": 1,
+          "Unknown (Indoor)": 1
+        },
+        "cameraWork": {
+          "Static": 47,
+          "Handheld": 25,
+          "Follow shot": 22,
+          "POV": 14,
+          "Close-up": 2,
+          "Panning": 2,
+          "Pan": 2,
+          "Short Pans": 1,
+          "Point-and-shoot": 1,
+          "Point-of-view": 1,
+          "Slight Zoom": 1,
+          "Slight Pan": 1
+        },
+        "season": {
+          "None": 27,
+          "Unknown": 7,
+          "Winter": 6,
+          "Spring": 6,
+          "Autumn": 6,
+          "Summer": 3,
+          "Winter (based on text dates 01/13-01/19)": 1,
+          "Winter (based on text for November Black Friday)": 1
+        }
+      },
+      "visual_scene_and_style_locationCategory": {
+        "category": {
+          "Warehouse Store": 25,
+          "Costco": 10,
+          "Indoor Warehouse Store": 9,
+          "Supermarket": 8,
+          "Indoor Warehouse": 8,
+          "Retail Store": 7,
+          "Warehouse": 6,
+          "Warehouse Club": 4,
+          "Indoor": 3,
+          "Indoor Warehouse Club": 2,
+          "Indoor Retail": 2,
+          "Pet Store": 1,
+          "Costco Warehouse": 1,
+          "Indoor Supermarket": 1,
+          "Studio": 1,
+          "Wholesale Warehouse": 1
+        },
+        "topography": {
+          "None": 54,
+          "Plain": 3
+        }
+      },
+      "visual_scene_and_style_textOverlay": {
+        "language": {
+          "Traditional Chinese": 55,
+          "English": 34,
+          "Chinese": 2
+        },
+        "isSubtitled": {
+          "True": 31
+        },
+        "density": {
+          "High": 57
+        }
+      }
+    }
+  },
+  "cluster_1": {
+    "metadata": {
+      "cluster_label": "1",
+      "video_count": 249,
+      "matched_count": 249
+    },
+    "statistics": {
+      "endorsement_analysis": {
+        "endorsementMethod": {
+          "Explicit": 130,
+          "Full": 120,
+          "None": 63,
+          "Integrated": 62,
+          "Implicit": 52,
+          "Explicit Integrated": 2,
+          "Explicit/Full": 1,
+          "Implicit/Integrated": 1
+        },
+        "endorsementObject": {
+          "None": 58,
+          "Apple": 23,
+          "miko": 20,
+          "miko 米可手機館": 12,
+          "Samsung": 9,
+          "DJI": 7,
+          "AGI": 4,
+          "vivo": 4,
+          "imos": 4,
+          "Apple iPhone 16e": 3,
+          "iPhone": 3,
+          "Xiaomi": 3,
+          "LINE": 3,
+          "Sony": 3,
+          "Hermès": 3,
+          "PHILIPS": 2,
+          "Aston Martin": 2,
+          "Samsung Galaxy S25 Ultra": 2,
+          "Samsung S25 Ultra": 2,
+          "Samsung Galaxy S24 Ultra": 2
+        }
+      },
+      "narrative_and_purpose": {
+        "visualEmotion": {
+          "Energetic": 68,
+          "Energetic and Informative": 23,
+          "Energetic and helpful": 10,
+          "Informative": 8,
+          "Energetic and Curious": 8,
+          "Energetic and Professional": 8,
+          "Energetic and Positive": 6,
+          "Calm and Informative": 4,
+          "Energetic and Optimistic": 4,
+          "Energetic and curious": 4,
+          "Energetic and Anticipatory": 3,
+          "Energetic and informative": 3,
+          "Energetic and Helpful": 3,
+          "Energetic and Modern": 3,
+          "Energetic and lighthearted": 2,
+          "Humorous and Energetic": 2,
+          "Energetic and Reassuring": 2,
+          "Energetic and Persuasive": 2,
+          "Informative and Cautionary": 2,
+          "Energetic and high-tech": 2
+        }
+      },
+      "audio_music_and_environment": {
+        "soundEffects": {
+          "Whoosh": 53,
+          "None": 50,
+          "Ding": 48,
+          "Pop": 32,
+          "Cartoon SFX": 24,
+          "Swoosh": 14,
+          "Click": 13,
+          "Camera Shutter": 9,
+          "Transition swoosh": 8,
+          "Meme sounds": 6,
+          "Pop SFX": 6,
+          "Camera shutter": 5,
+          "Ping": 5,
+          "Pop sounds": 4,
+          "Tapping": 4,
+          "Notification chime": 3,
+          "Swish": 3,
+          "UI click sounds": 3,
+          "Beep": 3,
+          "Chime": 3
+        },
+        "audioQuality": {
+          "Studio": 208,
+          "Field Recording": 21,
+          "Field": 18,
+          "Mixed": 1,
+          "Studio / Field": 1
+        },
+        "musicSourceType": {
+          "Stock": 237,
+          "None": 9,
+          "Copyrighted Song": 3,
+          "Live": 2
+        },
+        "bgmBPM": {
+          "min": 0.0,
+          "max": 128.0,
+          "mean": 117.94,
+          "avg": 117.94,
+          "std": 23.98
+        },
+        "rhythmSync": {
+          "High(Beat-sync)": 155,
+          "Low": 92,
+          "None": 1,
+          "Medium": 1
+        },
+        "bgmGenre": {
+          "Upbeat Electronic": 116,
+          "Upbeat": 34,
+          "Upbeat Pop": 29,
+          "None": 7,
+          "Upbeat Lo-fi": 7,
+          "Lo-fi Upbeat": 7,
+          "Upbeat Electronic Pop": 5,
+          "Upbeat/Electronic": 4,
+          "Upbeat Pop/Electronic": 4,
+          "Upbeat/Pop": 3,
+          "Upbeat Tech": 3,
+          "Upbeat Corporate Pop": 2,
+          "No Music": 2,
+          "Lo-fi": 2,
+          "Lo-fi Electronic": 2,
+          "Upbeat Vlog Pop": 2,
+          "Upbeat Comedic": 1,
+          "Upbeat Corporate Electronic": 1,
+          "Upbeat Electronic/Pop": 1,
+          "Upbeat/Tech Pop": 1
+        },
+        "instrumentFamiliesAudible": {
+          "Electronic": 239,
+          "Percussion": 216,
+          "None": 9,
+          "Keyboard": 5,
+          "Strings": 2
+        },
+        "ambientNoise": {
+          "Studio quiet": 160,
+          "None": 34,
+          "Wind": 13,
+          "Crowd chatter": 12,
+          "Traffic": 11,
+          "Car interior": 4,
+          "Street noise": 3,
+          "Crowd": 3,
+          "Crowd Chatter": 2,
+          "Store Quiet": 2,
+          "Birds": 2,
+          "Muffled park background": 1,
+          "Water": 1,
+          "Airport noise": 1,
+          "Concert atmosphere": 1,
+          "Outdoor night": 1,
+          "Outdoor ambient": 1,
+          "Distant traffic": 1,
+          "Street Noise": 1,
+          "Supermarket background": 1
+        },
+        "instrumentsAudible": {
+          "Synthesizer": 231,
+          "Drum Machine": 149,
+          "Drum kit": 21,
+          "None": 16,
+          "Electronic Drums": 15,
+          "Drum machine": 15,
+          "Drum Kit": 8,
+          "Drums": 6,
+          "Digital Drums": 5,
+          "Electronic Drum Kit": 4,
+          "Electronic Drum": 3,
+          "Acoustic Guitar": 1,
+          "Electric Guitar": 1,
+          "Piano": 1,
+          "Electric Piano": 1
+        }
+      },
+      "audio_production_style": {
+        "audioTransition": {
+          "Hard cut": 129,
+          "Cross-fade": 53,
+          "Hard cut with SFX": 22,
+          "None": 8,
+          "Hard cut with beat matching": 2,
+          "Hard Cut": 2,
+          "Cross-fade and Hard cut": 2,
+          "Cross-fade with SFX": 2,
+          "Cross-fade between ambient/vocal and music": 1,
+          "Hard cut between narration segments": 1,
+          "Hard cut with rhythmic syncing": 1,
+          "Hard cut between narration segments, music fades at the very end.": 1,
+          "Smooth cross-fade of voice-over": 1,
+          "Cross-fade and sound-effect assisted cuts.": 1,
+          "Hard cut with digital sound effect accents": 1,
+          "Cross-fade between music tracks and voiceover layer": 1,
+          "Hard cut with beat-syncing": 1,
+          "Hard cut with musical synchronization": 1,
+          "Hard cut between voice-over segments; music is a continuous loop.": 1,
+          "Hard cut with beat-sync": 1
+        },
+        "vocalRatio": {
+          "High": 235,
+          "Medium": 6,
+          "Low": 4,
+          "None": 2,
+          "High (Mainly talking head and narration)": 1,
+          "High (mainly talking head)": 1
+        },
+        "audioContinuity": {
+          "Continuous": 244,
+          "Fragmented": 5
+        }
+      },
+      "audio_vocal_characterization_speaker_inventory": {
+        "backgroundCrowdVoices": {
+          "min": 0.0,
+          "max": 10.0,
+          "mean": 0.35,
+          "avg": 0.35,
+          "std": 1.22
+        },
+        "offscreen": {
+          "min": 0.0,
+          "max": 7.0,
+          "mean": 0.24,
+          "avg": 0.24,
+          "std": 0.61
+        },
+        "onscreen": {
+          "min": 0.0,
+          "max": 2.0,
+          "mean": 1.02,
+          "avg": 1.02,
+          "std": 0.32
+        }
+      },
+      "audio_vocal_characterization_speaker_inventory_vocal_demographics": {
+        "male_vocal_count": {
+          "min": 0.0,
+          "max": 2.0,
+          "mean": 1.1,
+          "avg": 1.1,
+          "std": 0.37
+        },
+        "kids_vocal_count": {
+          "min": 0.0,
+          "max": 0.0,
+          "mean": 0.0,
+          "avg": 0.0,
+          "std": 0.0
+        },
+        "female_vocal_count": {
+          "min": 0.0,
+          "max": 7.0,
+          "mean": 0.14,
+          "avg": 0.14,
+          "std": 0.56
+        }
+      },
+      "audio_vocal_characterization_vocal_qualities": {
+        "speechDensity": {
+          "Continuous talking": 232,
+          "None": 5,
+          "High": 5,
+          "Occasional narration": 2,
+          "Continuous": 2,
+          "Moderate": 1,
+          "Occasional": 1,
+          "Continuous talking in segments": 1
+        },
+        "speed": {
+          "Fast": 136,
+          "Normal": 102,
+          "None": 5,
+          "Brisk": 1,
+          "Normal/Fast": 1,
+          "Normal-fast": 1,
+          "normal": 1,
+          "fast": 1,
+          "Fast/Energetic": 1
+        },
+        "loudness": {
+          "Normal": 173,
+          "High": 41,
+          "Loud": 8,
+          "Clear": 6,
+          "None": 5,
+          "Clear and projected": 2,
+          "Clear and audible": 2,
+          "Clear and loud": 1,
+          "Normal/Clear": 1,
+          "Consistent": 1,
+          "Normal to Loud": 1,
+          "Clear and Loud": 1,
+          "Soft": 1,
+          "Clear and constant": 1,
+          "Loud/Clear": 1,
+          "normal": 1,
+          "loud": 1,
+          "Clear and consistent": 1,
+          "Clear and balanced": 1
+        },
+        "pitch": {
+          "Normal": 97,
+          "Medium": 76,
+          "Medium-high": 36,
+          "High": 7,
+          "High-pitched": 5,
+          "None": 5,
+          "Medium-High": 5,
+          "Medium-low": 4,
+          "Sharp": 2,
+          "Moderate": 2,
+          "Normal to High": 1,
+          "High (Main speaker), Medium (Clerk)": 1,
+          "Moderate-high": 1,
+          "Deep": 1,
+          "Medium (narrator), Varying (performers)": 1,
+          "Mix of medium (female) and high-pitched (male)": 1,
+          "Sharp/High": 1,
+          "normal": 1,
+          "mid-high": 1,
+          "Mid-range": 1
+        },
+        "language": {
+          "Mandarin": 123,
+          "Mandarin Chinese": 73,
+          "Traditional Chinese": 31,
+          "Chinese": 15,
+          "English": 7,
+          "None": 6,
+          "Hokkien": 1,
+          "French": 1,
+          "Korean": 1,
+          "Traditional Chinese (Mandarin)": 1
+        },
+        "tone": {
+          "Excited and professional": 53,
+          "Energetic and professional": 26,
+          "High-pitched and excited": 21,
+          "Steady and professional": 15,
+          "Enthusiastic and professional": 14,
+          "Friendly and humorous": 8,
+          "Friendly and professional": 5,
+          "None": 5,
+          "Friendly, energetic, and professional": 4,
+          "Excited and persuasive": 3,
+          "Energetic and friendly": 3,
+          "Excited and humorous": 3,
+          "Friendly and informative": 3,
+          "Enthusiastic and persuasive": 3,
+          "Energetic and persuasive": 3,
+          "Excited and informative": 3,
+          "Excited and friendly": 3,
+          "Informative and energetic": 2,
+          "Informative and engaging": 2,
+          "Energetic, persuasive, and professional": 2
+        }
+      },
+      "basic_metadata": {
+        "videoDuration": {
+          "min": 15.0,
+          "max": 143.0,
+          "mean": 54.23,
+          "avg": 54.23,
+          "std": 22.21
+        },
+        "aspectRatio": {
+          "9:16": 241,
+          "1:1": 8
+        },
+        "videoGenre": {
+          "Vlog": 161,
+          "Tech Review": 105,
+          "Tutorial": 61,
+          "Commentary": 36,
+          "Tech News": 29,
+          "Unboxing": 28,
+          "Product Review": 25,
+          "Tech Commentary": 15,
+          "News": 13,
+          "Product Showcase": 12,
+          "Promotion": 11,
+          "Review": 10,
+          "Tech": 10,
+          "Tech Vlog": 8,
+          "Educational": 7,
+          "Comedy": 6,
+          "Promotional": 6,
+          "Commercial": 6,
+          "Travel": 5,
+          "Tech Tips": 5
+        },
+        "withRealPeople": {
+          "True": 249
+        }
+      },
+      "basic_metadata_location": {
+        "city": {
+          "None": 124,
+          "Unknown": 84,
+          "Taipei": 16,
+          "Tokyo": 5,
+          "Cupertino": 4,
+          "Osaka": 2,
+          "Los Angeles": 2,
+          "Hsinchu": 2,
+          "Detroit": 1,
+          "Sydney": 1,
+          "Barcelona": 1,
+          "Taoyuan": 1,
+          "Burlingame": 1,
+          "Austin": 1,
+          "New York": 1,
+          "San Francisco Bay Area": 1,
+          "Shanghai": 1,
+          "New Taipei City": 1,
+          "Shenzhen": 1
+        },
+        "country": {
+          "Taiwan": 160,
+          "Unknown": 35,
+          "None": 27,
+          "USA": 12,
+          "Japan": 10,
+          "China": 4,
+          "South Korea": 2,
+          "Norway": 1,
+          "United Kingdom": 1,
+          "Australia": 1,
+          "Spain": 1,
+          "Singapore": 1
+        }
+      },
+      "perceptual_narrative_logs_visual_human_presence": {
+        "mainCharacterCount": {
+          "min": 1.0,
+          "max": 1.0,
+          "mean": 1.0,
+          "avg": 1.0,
+          "std": 0.0
+        },
+        "maleDetectAmount": {
+          "min": 3.0,
+          "max": 3.0,
+          "mean": 3.0,
+          "avg": 3.0,
+          "std": 0.0
+        },
+        "totalHumanCount": {
+          "min": 3.0,
+          "max": 3.0,
+          "mean": 3.0,
+          "avg": 3.0,
+          "std": 0.0
+        },
+        "femaleDetectAmount": {
+          "min": 0.0,
+          "max": 0.0,
+          "mean": 0.0,
+          "avg": 0.0,
+          "std": 0.0
+        },
+        "bodyPartVisibility": {
+          "Full body": 1,
+          "Hands only": 1,
+          "Head and shoulders": 1
+        },
+        "kidsDetectAmount": {
+          "min": 0.0,
+          "max": 0.0,
+          "mean": 0.0,
+          "avg": 0.0,
+          "std": 0.0
+        }
+      },
+      "temporal_pacing_summary": {
+        "isNarrativeShift": {
+          "True": 214
+        },
+        "sceneCutCount": {
+          "min": 1.0,
+          "max": 48.0,
+          "mean": 18.12,
+          "avg": 18.12,
+          "std": 8.73
+        },
+        "averageSceneDuration": {
+          "min": 0.8,
+          "max": 66.0,
+          "mean": 4.07,
+          "avg": 4.07,
+          "std": 6.2
+        }
+      },
+      "visual_human_presence": {
+        "mainCharacterCount": {
+          "min": 1.0,
+          "max": 2.0,
+          "mean": 1.04,
+          "avg": 1.04,
+          "std": 0.2
+        },
+        "maleDetectAmount": {
+          "min": 0.0,
+          "max": 15.0,
+          "mean": 1.79,
+          "avg": 1.79,
+          "std": 1.96
+        },
+        "totalHumanCount": {
+          "min": 1.0,
+          "max": 50.0,
+          "mean": 2.73,
+          "avg": 2.73,
+          "std": 4.58
+        },
+        "femaleDetectAmount": {
+          "min": 0.0,
+          "max": 10.0,
+          "mean": 0.64,
+          "avg": 0.64,
+          "std": 1.53
+        },
+        "crowdLevel": {
+          "Single": 176,
+          "Small Group": 42,
+          "Duo": 15,
+          "Crowd": 15
+        },
+        "bodyPartVisibility": {
+          "Hands only": 187,
+          "Full body": 176,
+          "Head and shoulders": 73,
+          "Hands": 60,
+          "Upper body": 34,
+          "Face": 27,
+          "Torso": 21,
+          "Head": 21,
+          "Waist up": 14,
+          "Face only": 7,
+          "Shoulders": 7,
+          "Back view": 6,
+          "Full face": 4,
+          "Full upper body": 3,
+          "Chest up": 3,
+          "Partial torso": 2,
+          "Face close-up": 2,
+          "Head/Face": 2,
+          "Head/Shoulders": 1,
+          "Full body (Upper)": 1
+        },
+        "kidsDetectAmount": {
+          "min": 0.0,
+          "max": 2.0,
+          "mean": 0.02,
+          "avg": 0.02,
+          "std": 0.17
+        }
+      },
+      "visual_objects_and_brands": {
+        "instrumentsVisible": {
+          "None": 246,
+          "Acoustic Guitar": 2,
+          "Electric Guitar": 1,
+          "Drums": 1
+        },
+        "techDetect": {
+          "Smartphone": 206,
+          "Smartwatch": 28,
+          "Laptop": 19,
+          "Tablet": 15,
+          "None": 12,
+          "Monitor": 12,
+          "iPhone": 8,
+          "Microphone": 7,
+          "Camera": 6,
+          "Wireless Earbuds": 6,
+          "Television": 6,
+          "Charging Cable": 5,
+          "Keyboard": 5,
+          "Headphones": 5,
+          "Charger": 5,
+          "Power Bank": 4,
+          "VR Headset": 4,
+          "Stylus": 4,
+          "Digital Scale": 4,
+          "Apple Watch": 4
+        },
+        "animalDetect": {
+          "None": 229,
+          "Dog": 8,
+          "Cat": 3,
+          "Cartoon Cat": 1,
+          "Cartoon Dog": 1,
+          "Cartoon Bird": 1,
+          "Dog (cartoon icon)": 1,
+          "Dinosaur": 1,
+          "Bird": 1,
+          "Mouse": 1,
+          "Hamster (Cartoon)": 1,
+          "Dog (sticker/cartoon)": 1,
+          "Dog (cartoon sticker)": 1,
+          "Dog (on wallpaper)": 1,
+          "Cat (Animated)": 1,
+          "Horse (animated)": 1,
+          "Beaver (Logo)": 1,
+          "Dog (Corgi)": 1,
+          "Polar Bear": 1,
+          "Gorilla": 1
+        },
+        "foodsDetect": {
+          "None": 225,
+          "Coffee": 4,
+          "Vegetables": 4,
+          "Beer": 2,
+          "Snacks": 2,
+          "Water": 2,
+          "Banana": 1,
+          "French Cuisine": 1,
+          "Chocolate": 1,
+          "Rice": 1,
+          "Fruit": 1,
+          "Orange Juice": 1,
+          "Condiments": 1,
+          "Toothpaste": 1,
+          "Sushi": 1,
+          "Coffee (mentioned in context)": 1,
+          "Salad": 1,
+          "Japanese Cuisine": 1,
+          "Grilled Beef Tongue": 1,
+          "Airwaves (Packaging)": 1
+        },
+        "trafficDetect": {
+          "None": 191,
+          "Car": 39,
+          "Motorcycle": 6,
+          "Bus": 6,
+          "Bicycle": 4,
+          "Scooter": 4,
+          "Electric Car": 3,
+          "Truck": 3,
+          "Helicopter": 2,
+          "Boat": 2,
+          "Airplane": 2,
+          "Tesla Model 3": 2,
+          "Rocket": 1,
+          "Taxi": 1,
+          "Electric Scooter": 1,
+          "Sedan": 1,
+          "Mercedes-Benz E200": 1,
+          "Mercedes-Benz EQE 300 SUV": 1,
+          "Mercedes-Benz GLC 300": 1,
+          "Autonomous Mobility Device": 1
+        },
+        "landmark": {
+          "None": 228,
+          "Narita Airport": 2,
+          "Tokyo Tower": 2,
+          "Kansai International Airport": 1,
+          "UCLA": 1,
+          "Senso-ji (Kaminarimon)": 1,
+          "Sydney Opera House": 1,
+          "Sydney Harbour Bridge": 1,
+          "MWC Barcelona Venue": 1,
+          "New York City Map": 1,
+          "Haneda Airport": 1,
+          "Hachiko Square": 1,
+          "Vice City (Fictional)": 1,
+          "花博爭艷館": 1,
+          "Austin Skyline": 1,
+          "Taipei 101 (mentioned/searched)": 1,
+          "Apple Park": 1,
+          "Taipei 101": 1,
+          "Apple Park Visitor Center": 1,
+          "Statue of Liberty (Icon)": 1
+        },
+        "brandLogos": {
+          "Apple": 89,
+          "Roots": 57,
+          "miko": 40,
+          "Samsung": 31,
+          "vivo": 24,
+          "Instagram": 23,
+          "Facebook": 22,
+          "realme": 16,
+          "Google": 13,
+          "ROOTS": 12,
+          "ChatGPT": 11,
+          "3c有意思tim哥": 10,
+          "Sony": 10,
+          "DJI": 9,
+          "LINE": 9,
+          "mika": 7,
+          "OPPO": 7,
+          "Tesla": 6,
+          "imos": 6,
+          "Galaxy": 5
+        }
+      },
+      "visual_scene_and_style": {
+        "lightingStyle": {
+          "Bright studio lighting": 41,
+          "Intense studio lights": 21,
+          "Bright, even studio lighting": 9,
+          "Bright studio lights": 6,
+          "Soft studio lighting": 6,
+          "Studio lighting": 5,
+          "Natural daylight": 4,
+          "Natural light": 3,
+          "Bright indoor lighting": 3,
+          "Bright, even indoor lighting.": 2,
+          "Bright studio lighting and natural outdoor daylight.": 2,
+          "Studio bright": 2,
+          "Bright studio lighting, soft and even.": 2,
+          "Bright studio lighting, soft shadows": 2,
+          "Bright studio lighting mixed with natural outdoor light.": 2,
+          "Bright, even indoor lighting": 2,
+          "Studio lighting, bright and consistent.": 2,
+          "Bright studio lighting indoors; natural daylight outdoors.": 2,
+          "Bright, natural-looking indoor lighting with studio fill.": 1,
+          "Natural light, overcast sky": 1
+        },
+        "isMultipleBackground": {
+          "True": 158
+        },
+        "editingPace": {
+          "Fast": 176,
+          "Moderate": 73
+        },
+        "colorTone": {
+          "Natural": 130,
+          "High Saturation": 23,
+          "Natural and Vibrant": 10,
+          "Vibrant": 8,
+          "Natural and High Saturation": 8,
+          "Natural and bright": 7,
+          "Natural and clean": 6,
+          "Natural and vibrant": 6,
+          "Natural and Warm": 4,
+          "Natural and warm": 4,
+          "Natural and Bright": 3,
+          "Vibrant and High Saturation": 3,
+          "Cinematic": 2,
+          "Saturated": 2,
+          "Bright, High Saturation": 2,
+          "Natural, slightly high contrast": 1,
+          "Vibrant and high contrast": 1,
+          "Cinematic and High Saturation": 1,
+          "Natural and bright; the app interface uses high-saturation reds and yellows.": 1,
+          "Natural and clean with pops of red from the product.": 1
+        },
+        "weather": {
+          "None": 67,
+          "Unknown": 63,
+          "Indoor": 49,
+          "Sunny": 33,
+          "Clear": 12,
+          "Cloudy": 7,
+          "Overcast": 6,
+          "Sunny/Clear": 3,
+          "Sunny (inferred from window light)": 1,
+          "Sunny (visible through windows)": 1,
+          "Sunny (in game footage)": 1,
+          "Sunny (in secondary footage)": 1,
+          "Sunny (in b-roll)": 1,
+          "Clear night (visible in airplane window shot)": 1,
+          "Clear night": 1,
+          "Rainy": 1,
+          "Night / Cloudy (Wet ground suggests recent rain)": 1
+        },
+        "cameraWork": {
+          "Static": 241,
+          "Close-up": 116,
+          "POV": 71,
+          "Follow shot": 70,
+          "Handheld": 46,
+          "Digital Zoom": 12,
+          "Macro": 6,
+          "Pan": 5,
+          "Medium Shot": 4,
+          "Panning": 4,
+          "Screen Recording": 3,
+          "Tracking": 2,
+          "Zoom-in": 2,
+          "Top-down": 2,
+          "Underwater": 1,
+          "Inset": 1,
+          "Aerial": 1,
+          "Archive Footage": 1,
+          "Handheld Close-up": 1,
+          "Screen capture": 1
+        },
+        "season": {
+          "Unknown": 127,
+          "None": 77,
+          "Summer": 17,
+          "Spring": 10,
+          "Winter": 5,
+          "Spring/Autumn": 4,
+          "Autumn": 2,
+          "Spring/Summer": 2,
+          "Winter (inferred from dates and clothing)": 1,
+          "Summer/Spring": 1,
+          "Summer (in game footage)": 1,
+          "Summer/Autumn": 1,
+          "Summer (implied by content)": 1
+        }
+      },
+      "visual_scene_and_style_locationCategory": {
+        "category": {
+          "Studio": 121,
+          "Indoor Studio": 59,
+          "Outdoor Street": 38,
+          "Indoor": 31,
+          "Indoor Living Room": 10,
+          "Exhibition Hall": 10,
+          "Mobile Phone Store": 10,
+          "Outdoor Park": 9,
+          "Living Room": 9,
+          "Indoor Office": 8,
+          "Indoor Car": 8,
+          "Retail Store": 6,
+          "Showroom": 6,
+          "Indoor Kitchen": 5,
+          "Electronics Store": 5,
+          "Office": 5,
+          "Indoor Room": 4,
+          "Car Interior": 4,
+          "Indoor Retail Store": 4,
+          "Park": 3
+        },
+        "topography": {
+          "None": 203,
+          "Plain": 38,
+          "Urban": 4,
+          "Forest": 3,
+          "Hill": 2,
+          "Mountain": 2,
+          "Lake": 1,
+          "Coastline": 1,
+          "Urban Street": 1,
+          "River": 1
+        }
+      },
+      "visual_scene_and_style_textOverlay": {
+        "language": {
+          "Traditional Chinese": 220,
+          "English": 162,
+          "Chinese": 27,
+          "Japanese": 5,
+          "French": 1,
+          "Chinese (Traditional)": 1,
+          "Emojis": 1
+        },
+        "isSubtitled": {
+          "True": 238
+        },
+        "density": {
+          "High": 201,
+          "Medium": 46,
+          "Low": 1
+        }
+      },
+      "visual_scene_and_style_text_overlay": {
+        "language": {
+          "English": 1
+        },
+        "isSubtitled": {}
+      }
+    }
+  },
+  "cluster_2": {
+    "metadata": {
+      "cluster_label": "2",
+      "video_count": 200,
+      "matched_count": 200
+    },
+    "statistics": {
+      "endorsement_analysis": {
+        "endorsementCues": {
+          "None": 126,
+          "The SONY logo on the headphones is visible but incidental to the studio setting.": 1,
+          "Personal lifestyle content without brand promotion": 1,
+          "No specific product placement or verbal call-to-action for a brand is present.": 1,
+          "The actress is holding a microphone card with the title of a movie or project.": 1,
+          "Prominent display of BABYMONSTER branding and performance of their choreography.": 1,
+          "No specific brand names or marketing calls-to-action are identified.": 1,
+          "Personal travel vlog format with no specific call to purchase.": 1,
+          "On-screen text explicitly credits the band '七月半' and the song title.": 1,
+          "Visible brand name on the sports bra and trendy fashion display.": 1,
+          "No specific product brand is prominently featured as the focus of a promotion.": 1,
+          "No specific brand names or commercial calls-to-action are identified.": 1,
+          "No specific brand promotion is detected; focus is on personal grooming.": 1,
+          "No specific product brand is highlighted or praised for promotional purposes.": 1,
+          "No specific product or service is promoted; the content is purely commentary.": 1,
+          "No commercial products or brands are visible or mentioned.": 1,
+          "No products are featured or promoted.": 1,
+          "No specific product or service is featured or promoted.": 1,
+          "No specific product or service is being promoted.": 1,
+          "No specific product or service is mentioned or highlighted.": 1
+        },
+        "endorsementMethod": {
+          "None": 168,
+          "Implicit": 25,
+          "Integrated": 19,
+          "Full": 13,
+          "Explicit": 7
+        },
+        "endorsementObject": {
+          "None": 168,
+          "Apple": 2,
+          "Panatus": 1,
+          "Simply 新普利": 1,
+          "Calbee": 1,
+          "MUSCLE BAR FUKUOKA": 1,
+          "GoShare": 1,
+          "Omniscient Reader": 1,
+          "BABYMONSTER": 1,
+          "義美": 1,
+          "乖乖": 1,
+          "曹政奭 (Jo Jung-suk)": 1,
+          "DR.WU": 1,
+          "Dior": 1,
+          "Unknown supplement brand": 1,
+          "冬瓜茶": 1,
+          "金蘭": 1,
+          "Lily": 1,
+          "kiki hebe": 1,
+          "七月半": 1
+        },
+        "isEndorsement": {
+          "True": 32
+        }
+      },
+      "narrative_and_purpose": {
+        "visualEmotion": {
+          "Humorous": 47,
+          "Energetic": 11,
+          "Cheerful": 8,
+          "Calm": 5,
+          "Cheerful and Humorous": 5,
+          "Humorous and Energetic": 5,
+          "Playful": 5,
+          "Energetic and Humorous": 4,
+          "Melancholic": 3,
+          "Joyful and Energetic": 3,
+          "Humorous and playful": 3,
+          "Energetic and Joyful": 2,
+          "Energetic and Positive": 2,
+          "Energetic and Happy": 2,
+          "Humorous and Playful": 2,
+          "Humorous and Relaxed": 2,
+          "Calm and Humorous": 2,
+          "Alarming": 1,
+          "Humorous and Frantic": 1,
+          "Serious": 1
+        }
+      },
+      "audio_music_and_environment": {
+        "bgmPresence": {
+          "True": 156
+        },
+        "soundEffects": {
+          "None": 116,
+          "Meme sounds": 14,
+          "Cartoon SFX": 14,
+          "Laugh track": 9,
+          "Ding": 6,
+          "Pop": 5,
+          "Laughter SFX": 4,
+          "Sparkle SFX": 2,
+          "Whoosh": 2,
+          "Cheering": 2,
+          "Laugh Track": 2,
+          "Aerosol Spray Hiss": 1,
+          "Rumbling": 1,
+          "Rattling": 1,
+          "Pop/Cartoon SFX": 1,
+          "Scrubbing sounds": 1,
+          "Squeegee squeak": 1,
+          "Swish/Flip SFX": 1,
+          "Slurping SFX": 1,
+          "Camera Shutter": 1
+        },
+        "audioQuality": {
+          "Studio": 106,
+          "Field": 57,
+          "Field Recording": 37
+        },
+        "musicSourceType": {
+          "Stock": 95,
+          "Copyrighted Song": 60,
+          "None": 43,
+          "Unknown": 3,
+          "Live": 2
+        },
+        "bgmBPM": {
+          "min": 0.0,
+          "max": 140.0,
+          "mean": 90.19,
+          "avg": 90.19,
+          "std": 50.27
+        },
+        "rhythmSync": {
+          "Low": 118,
+          "High(Beat-sync)": 82
+        },
+        "bgmGenre": {
+          "None": 37,
+          "Upbeat Pop": 28,
+          "Upbeat Electronic": 20,
+          "Upbeat": 14,
+          "No Music": 7,
+          "Pop": 6,
+          "Pop Ballad": 3,
+          "Upbeat Electronic Pop": 3,
+          "Upbeat/Pop": 3,
+          "Pop Rock": 2,
+          "Upbeat/Comedic": 2,
+          "Electronic Pop": 2,
+          "K-pop Remix": 2,
+          "Lo-fi Upbeat": 2,
+          "Upbeat/Electronic": 2,
+          "Lo-fi": 2,
+          "Hip-hop": 2,
+          "Upbeat Acoustic": 2,
+          "Melancholic Piano": 2,
+          "Upbeat/Cute": 2
+        },
+        "instrumentFamiliesAudible": {
+          "Electronic": 131,
+          "Percussion": 117,
+          "None": 45,
+          "Keyboard": 21,
+          "Strings": 19,
+          "Woodwind": 4,
+          "Brass": 1,
+          "Acoustic": 1,
+          "Guitar": 1,
+          "Vocals": 1
+        },
+        "ambientNoise": {
+          "Studio quiet": 73,
+          "None": 70,
+          "Wind": 15,
+          "Traffic": 9,
+          "Indoor quiet": 6,
+          "Crowd chatter": 6,
+          "Footsteps": 3,
+          "Cafe": 3,
+          "Crowd cheering": 2,
+          "Crowd": 2,
+          "Rain": 2,
+          "Street": 2,
+          "Screaming": 1,
+          "Outdoor ambiance": 1,
+          "Water splashes": 1,
+          "Camera shutters": 1,
+          "Cabin Hum": 1,
+          "Camera Shutter": 1,
+          "Shuffling": 1,
+          "Arcade chatter": 1
+        },
+        "instrumentsAudible": {
+          "Synthesizer": 123,
+          "None": 52,
+          "Drum Machine": 50,
+          "Drums": 25,
+          "Drum machine": 15,
+          "Piano": 10,
+          "Electronic Drums": 9,
+          "Violin": 8,
+          "Acoustic Guitar": 6,
+          "Drum kit": 6,
+          "Electronic Drum": 5,
+          "Electric Guitar": 4,
+          "Flute": 2,
+          "Electric Piano": 2,
+          "Bells": 2,
+          "Unknown": 1,
+          "Clarinet": 1,
+          "Trumpet": 1,
+          "Electronic Drum Kit": 1,
+          "Whistle": 1
+        }
+      },
+      "audio_production_style": {
+        "audioTransition": {
+          "None": 106,
+          "Hard cut": 58,
+          "Cross-fade": 12,
+          "Hard cut at start and end": 2,
+          "Hard cut with SFX": 2,
+          "Hard cut from yelling to music": 1,
+          "Smooth layering of SFX over BGM": 1,
+          "Hard cut between song sections; fade out at the very end.": 1,
+          "Smooth": 1,
+          "SFX layering over BGM": 1,
+          "Hard cut between BGM and SFX": 1,
+          "Hard cut with beat-sync": 1,
+          "Hard cut/SFX Transition": 1,
+          "Hard cut matching visual edits": 1,
+          "Cross-fade between music and field recording": 1,
+          "Hard cut to sound effect": 1,
+          "Hard cut at the end": 1,
+          "Hard cut for the final sound effect": 1,
+          "Hard cut between speech and sound effects": 1,
+          "Hard cuts synchronized with loud sound effects.": 1
+        },
+        "vocalRatio": {
+          "High": 113,
+          "Low": 46,
+          "Medium": 23,
+          "None": 13,
+          "Low (No vocals)": 2,
+          "Low (mainly music/atmosphere-oriented)": 1,
+          "High (mainly talking head)": 1,
+          "High (Lyrics-based)": 1
+        },
+        "audioContinuity": {
+          "Continuous": 184,
+          "Fragmented": 16
+        }
+      },
+      "audio_vocal_characterization_speaker_inventory": {
+        "backgroundCrowdVoices": {
+          "min": 0.0,
+          "max": 20.0,
+          "mean": 0.33,
+          "avg": 0.33,
+          "std": 1.72
+        },
+        "offscreen": {
+          "min": 0.0,
+          "max": 15.0,
+          "mean": 0.39,
+          "avg": 0.39,
+          "std": 1.29
+        },
+        "onscreen": {
+          "min": 0.0,
+          "max": 7.0,
+          "mean": 0.68,
+          "avg": 0.68,
+          "std": 0.75
+        }
+      },
+      "audio_vocal_characterization_speaker_inventory_vocal_demographics": {
+        "male_vocal_count": {
+          "min": 0.0,
+          "max": 8.0,
+          "mean": 0.3,
+          "avg": 0.3,
+          "std": 0.74
+        },
+        "kids_vocal_count": {
+          "min": 0.0,
+          "max": 2.0,
+          "mean": 0.01,
+          "avg": 0.01,
+          "std": 0.16
+        },
+        "female_vocal_count": {
+          "min": 0.0,
+          "max": 8.0,
+          "mean": 0.82,
+          "avg": 0.82,
+          "std": 1.03
+        }
+      },
+      "audio_vocal_characterization_vocal_qualities": {
+        "speechDensity": {
+          "Continuous talking": 101,
+          "None": 45,
+          "Occasional narration": 18,
+          "Continuous singing": 14,
+          "Continuous": 7,
+          "Occasional exclamations": 2,
+          "Continuous talking after the initial yell": 1,
+          "Occasional shouting": 1,
+          "Low": 1,
+          "Continuous talking (as lyrics)": 1,
+          "Occasional laughter": 1,
+          "Continuous (singing)": 1,
+          "Occasional shouting/screaming": 1,
+          "Occasional": 1,
+          "Continuous (within music)": 1,
+          "Medium": 1,
+          "High": 1,
+          "Continuous talking (lyrics)": 1,
+          "Continuous talking and singing": 1
+        },
+        "speed": {
+          "Normal": 118,
+          "None": 40,
+          "Fast": 34,
+          "Slow": 3,
+          "normal": 1,
+          "Moderate": 1,
+          "Slow (male), Fast (female)": 1,
+          "Normal (rhythmic rapping)": 1,
+          "N/A": 1
+        },
+        "loudness": {
+          "Normal": 125,
+          "None": 36,
+          "High": 17,
+          "Loud": 7,
+          "Medium": 5,
+          "Soft": 2,
+          "Variable": 1,
+          "Normal to Loud": 1,
+          "normal": 1,
+          "Medium to High": 1,
+          "Quiet": 1,
+          "Moderate to high": 1,
+          "Moderate": 1,
+          "Fluctuating": 1
+        },
+        "pitch": {
+          "High": 48,
+          "None": 39,
+          "Medium-high": 39,
+          "Medium": 32,
+          "Normal": 18,
+          "High-pitched": 8,
+          "Medium-high (female), Medium (male)": 2,
+          "Mixed": 2,
+          "Varied": 1,
+          "Varied (Low male, Medium-high female)": 1,
+          "Medium-High": 1,
+          "High-pitched during climax": 1,
+          "Mix of deep adult and high child": 1,
+          "Mid-range": 1,
+          "Medium-low": 1,
+          "normal": 1,
+          "Mid-to-high": 1,
+          "High (female) / Deep (male)": 1,
+          "Moderate": 1,
+          "Moderate (Male), Medium-high (Female)": 1
+        },
+        "language": {
+          "Mandarin": 50,
+          "None": 47,
+          "Chinese": 41,
+          "English": 25,
+          "Mandarin Chinese": 16,
+          "Korean": 10,
+          "Traditional Chinese": 7,
+          "Japanese": 4,
+          "Taiwanese Hokkien": 3,
+          "Portuguese": 3,
+          "Thai": 2,
+          "Hokkien": 2,
+          "French": 1,
+          "Unknown": 1,
+          "Min Nan Chinese": 1
+        },
+        "tone": {
+          "None": 39,
+          "High-pitched and excited": 9,
+          "Excited and humorous": 7,
+          "Friendly and humorous": 7,
+          "Energetic and rhythmic": 4,
+          "Rhythmic and energetic": 3,
+          "Playful and humorous": 3,
+          "Casual and playful": 2,
+          "Energetic and rhythmic (singing)": 2,
+          "Humorous and high-pitched": 2,
+          "High-pitched, excited, and humorous": 2,
+          "Cheerful and excited": 2,
+          "Cheerful and humorous": 2,
+          "Conversational and humorous": 2,
+          "Playful and sweet": 2,
+          "Expressive and humorous": 2,
+          "Energetic, humorous, satisfied": 1,
+          "Steady and solemn": 1,
+          "Excited and frantic": 1,
+          "Casual and observational": 1
+        }
+      },
+      "basic_metadata": {
+        "videoDuration": {
+          "min": 2.0,
+          "max": 120.0,
+          "mean": 15.35,
+          "avg": 15.35,
+          "std": 12.93
+        },
+        "aspectRatio": {
+          "9:16": 190,
+          "1:1": 10
+        },
+        "videoGenre": {
+          "Vlog": 162,
+          "Comedy": 62,
+          "Humor": 23,
+          "Travel": 16,
+          "Lifestyle": 15,
+          "Commentary": 11,
+          "Fashion": 11,
+          "Storytelling": 9,
+          "Meme": 7,
+          "Dance": 7,
+          "Social Media": 6,
+          "Skit": 5,
+          "Music": 5,
+          "Tutorial": 5,
+          "Talking Head": 5,
+          "Entertainment": 4,
+          "Music Video": 4,
+          "Reaction": 4,
+          "Beauty": 4,
+          "Performance": 3
+        },
+        "withRealPeople": {
+          "True": 197
+        }
+      },
+      "basic_metadata_location": {
+        "city": {
+          "None": 90,
+          "Unknown": 89,
+          "Tainan": 4,
+          "Taipei": 4,
+          "Seoul": 3,
+          "Fukuoka": 1,
+          "Tromsø": 1,
+          "Oslo": 1,
+          "Incheon": 1,
+          "Chiayi": 1,
+          "Sapporo": 1,
+          "Osaka": 1,
+          "Biei": 1,
+          "Hokkaido": 1,
+          "Chiang Mai": 1,
+          "Keelung": 1,
+          "Kaohsiung": 1
+        },
+        "country": {
+          "Unknown": 81,
+          "Taiwan": 43,
+          "None": 33,
+          "China": 17,
+          "South Korea": 12,
+          "Japan": 10,
+          "Thailand": 3,
+          "Norway": 1,
+          "Singapore": 1
+        }
+      },
+      "temporal_pacing_summary": {
+        "isNarrativeShift": {
+          "True": 101
+        },
+        "sceneCutCount": {
+          "min": 0.0,
+          "max": 45.0,
+          "mean": 3.77,
+          "avg": 3.77,
+          "std": 6.0
+        },
+        "averageSceneDuration": {
+          "min": 0.8,
+          "max": 40.0,
+          "mean": 7.22,
+          "avg": 7.22,
+          "std": 6.56
+        }
+      },
+      "visual_human_presence": {
+        "mainCharacterCount": {
+          "min": 0.0,
+          "max": 10.0,
+          "mean": 1.19,
+          "avg": 1.19,
+          "std": 0.79
+        },
+        "maleDetectAmount": {
+          "min": 0.0,
+          "max": 12.0,
+          "mean": 0.61,
+          "avg": 0.61,
+          "std": 1.4
+        },
+        "totalHumanCount": {
+          "min": 0.0,
+          "max": 25.0,
+          "mean": 2.18,
+          "avg": 2.18,
+          "std": 2.76
+        },
+        "femaleDetectAmount": {
+          "min": 0.0,
+          "max": 13.0,
+          "mean": 1.49,
+          "avg": 1.49,
+          "std": 1.54
+        },
+        "crowdLevel": {
+          "Single": 130,
+          "Small Group": 34,
+          "Duo": 30,
+          "Crowd": 4,
+          "None": 1,
+          "Single / Duo": 1
+        },
+        "bodyPartVisibility": {
+          "Full body": 132,
+          "Hands only": 84,
+          "Hands": 56,
+          "Face": 54,
+          "Upper body": 30,
+          "Shoulders": 25,
+          "Head and shoulders": 11,
+          "Chest": 11,
+          "Waist up": 10,
+          "Full face": 10,
+          "Head": 9,
+          "Torso": 5,
+          "Upper torso": 3,
+          "Upper chest": 3,
+          "None": 2,
+          "Close-up face": 2,
+          "Arms": 2,
+          "Face close-up": 2,
+          "Back view": 2,
+          "Feet": 2
+        },
+        "kidsDetectAmount": {
+          "min": 0.0,
+          "max": 3.0,
+          "mean": 0.06,
+          "avg": 0.06,
+          "std": 0.36
+        }
+      },
+      "visual_objects_and_brands": {
+        "instrumentsVisible": {
+          "None": 200
+        },
+        "techDetect": {
+          "None": 88,
+          "Smartphone": 71,
+          "Microphone": 15,
+          "Headphones": 6,
+          "Air Conditioner": 3,
+          "Tablet": 3,
+          "Wireless Microphone": 3,
+          "Laptop": 3,
+          "TV": 2,
+          "Lavalier Microphone": 2,
+          "Professional Camera": 2,
+          "Smartwatch": 2,
+          "Monitor": 2,
+          "Refrigerator": 2,
+          "Tripod": 2,
+          "Handheld Game Console": 1,
+          "Fishing Rod": 1,
+          "Smartphone Interface": 1,
+          "Hairdryer": 1,
+          "Electric Scooter": 1
+        },
+        "animalDetect": {
+          "None": 186,
+          "Dog": 3,
+          "Marmot": 2,
+          "Cat": 2,
+          "Fish": 1,
+          "Seagull": 1,
+          "Mouse (Cartoon)": 1,
+          "Pigeon": 1,
+          "Plush Tiger": 1,
+          "Plush Bear": 1,
+          "Dinosaur toy": 1,
+          "Bird": 1,
+          "Puppy": 1
+        },
+        "foodsDetect": {
+          "None": 163,
+          "Cake": 5,
+          "Pomelo": 3,
+          "Potato Chips": 2,
+          "Beer": 2,
+          "Milk Tea": 2,
+          "Milk": 2,
+          "Noodles": 2,
+          "Snacks": 2,
+          "Bread": 2,
+          "Beverage": 2,
+          "Ice cream": 2,
+          "Birthday Cake": 1,
+          "Popsicle": 1,
+          "Cocktails": 1,
+          "Coffee": 1,
+          "Dunkin' Bag": 1,
+          "Korean Pork": 1,
+          "Side dishes": 1,
+          "Seaweed": 1
+        },
+        "trafficDetect": {
+          "None": 170,
+          "Car": 12,
+          "Scooter": 4,
+          "Bus": 4,
+          "Train": 3,
+          "Airplane": 3,
+          "Boat": 2,
+          "Bicycle": 2,
+          "Subway Train": 2,
+          "Motorcycle": 2,
+          "Plane": 1,
+          "Traffic Light": 1,
+          "Van": 1,
+          "Car Interior": 1
+        },
+        "landmark": {
+          "None": 188,
+          "Akershus Fortress": 1,
+          "Incheon International Airport": 1,
+          "COEX": 1,
+          "Parnas Hotel Seoul": 1,
+          "Shirogane Free Harbour": 1,
+          "Dotonbori": 1,
+          "Biei Christmas Tree": 1,
+          "Tha Phae Gate": 1,
+          "Keelung Landmark": 1,
+          "Eiffel Tower": 1,
+          "Taipei Metro Station Entrance": 1,
+          "Central Park, Kaohsiung": 1,
+          "Grand Matsu Temple (implied by Tainan/marriage context)": 1
+        },
+        "brandLogos": {
+          "None": 136,
+          "Apple": 4,
+          "Adidas": 4,
+          "Calvin Klein": 3,
+          "SONY": 2,
+          "The North Face": 2,
+          "Dior": 2,
+          "Coca-Cola": 2,
+          "vivo": 2,
+          "Nintendo": 1,
+          "Simply 新普利": 1,
+          "Calbee": 1,
+          "Fanta": 1,
+          "Nirvana": 1,
+          "MUSCLE BAR FUKUOKA": 1,
+          "RODE": 1,
+          "DUNKIN'": 1,
+          "Republic of Korea Passport": 1,
+          "GoShare": 1,
+          "Gogoro": 1
+        }
+      },
+      "visual_scene_and_style": {
+        "lightingStyle": {
+          "Bright indoor lighting": 11,
+          "Natural indoor lighting": 8,
+          "Natural light": 8,
+          "Natural daylight": 8,
+          "Soft indoor lighting": 6,
+          "Bright studio lighting": 5,
+          "Bright natural daylight": 4,
+          "Bright, even indoor lighting": 4,
+          "Bright studio lights": 4,
+          "Intense studio lights": 3,
+          "Bright, even studio lighting": 3,
+          "Bright, soft indoor lighting": 3,
+          "Bright natural sunlight": 2,
+          "Bright, natural indoor lighting.": 2,
+          "Natural daylight, overcast": 2,
+          "Natural bright sunlight": 2,
+          "Warm indoor lighting": 2,
+          "Natural bright daylight": 2,
+          "Bright, even indoor studio lighting.": 2,
+          "Natural bright indoor lighting": 2
+        },
+        "isMultipleBackground": {
+          "True": 46
+        },
+        "editingPace": {
+          "Moderate": 100,
+          "Fast": 51,
+          "Slow": 49
+        },
+        "colorTone": {
+          "Natural": 105,
+          "High Saturation": 11,
+          "Natural and warm": 9,
+          "Natural and bright": 7,
+          "Natural and Bright": 6,
+          "Warm and Vibrant": 3,
+          "Natural and Vibrant": 2,
+          "Vibrant": 2,
+          "Warm and Natural": 2,
+          "Warm and natural": 2,
+          "Bright and saturated": 2,
+          "Warm": 2,
+          "Cinematic and slightly desaturated with blue and purple hues.": 1,
+          "Muted and cinematic with slightly desaturated colors.": 1,
+          "Natural and Muted": 1,
+          "Natural with green highlights": 1,
+          "Bright and Saturated": 1,
+          "Natural and High Saturation": 1,
+          "Natural and Black & White": 1,
+          "Natural/Warm": 1
+        },
+        "weather": {
+          "Unknown": 52,
+          "None": 51,
+          "Sunny": 33,
+          "Indoor": 26,
+          "Cloudy": 9,
+          "Clear": 9,
+          "Overcast": 5,
+          "Clear night": 3,
+          "Night": 2,
+          "Sunny / Overcast / Rainy": 1,
+          "Snowy": 1,
+          "Indoor (simulating post-rain conditions)": 1,
+          "Sunny (inferred from lighting)": 1,
+          "Sunny (inferred from window light)": 1,
+          "Daytime": 1,
+          "Sunny (inferred from window)": 1,
+          "Rainy": 1,
+          "Clear Night": 1,
+          "Indoor/Simulated": 1
+        },
+        "cameraWork": {
+          "Static": 180,
+          "POV": 44,
+          "Handheld": 29,
+          "Follow shot": 23,
+          "Close-up": 20,
+          "Zoom": 8,
+          "Panning": 5,
+          "Medium Shot": 5,
+          "Pan": 4,
+          "Digital Zoom": 3,
+          "Low angle": 2,
+          "Wide Shot": 1,
+          "Cut-away": 1,
+          "Security Camera POV": 1,
+          "Tilt-up": 1,
+          "Zoom-in": 1,
+          "Slight Handheld": 1,
+          "Selfie": 1,
+          "Low Angle": 1
+        },
+        "season": {
+          "Unknown": 113,
+          "None": 46,
+          "Summer": 19,
+          "Winter": 10,
+          "Autumn": 4,
+          "Summer/Spring": 2,
+          "Spring": 1,
+          "Summer / Winter": 1,
+          "Summer/Autumn": 1,
+          "Winter / Autumn": 1,
+          "Autumn/Winter": 1,
+          "Autumn (inferred from lantern context)": 1
+        }
+      },
+      "visual_scene_and_style_locationCategory": {
+        "category": {
+          "Indoor Bedroom": 30,
+          "Indoor": 26,
+          "Outdoor Street": 25,
+          "Indoor Room": 20,
+          "Studio": 19,
+          "Indoor Studio": 17,
+          "Indoor Living Room": 14,
+          "Indoor Kitchen": 9,
+          "Living Room": 5,
+          "Outdoor Park": 5,
+          "Outdoor": 4,
+          "Airport": 4,
+          "Indoor Hallway": 4,
+          "Kitchen": 3,
+          "Indoor Bathroom": 3,
+          "Event Hall": 3,
+          "Indoor Home": 3,
+          "Car Interior": 3,
+          "Indoor Car": 3,
+          "Hallway": 3
+        },
+        "topography": {
+          "None": 162,
+          "Plain": 29,
+          "Hill": 7,
+          "Coastline": 4,
+          "Riverbed": 1,
+          "Mountain": 1,
+          "Mountainous": 1,
+          "River": 1,
+          "Urban": 1
+        }
+      },
+      "visual_scene_and_style_textOverlay": {
+        "language": {
+          "Traditional Chinese": 96,
+          "Chinese": 71,
+          "English": 52,
+          "None": 23,
+          "Korean": 10,
+          "Japanese": 4,
+          "Emoji": 1,
+          "Emojis": 1,
+          "Unknown": 1,
+          "Mandarin": 1
+        },
+        "isSubtitled": {
+          "True": 101
+        },
+        "density": {
+          "Medium": 82,
+          "Low": 49,
+          "High": 48,
+          "None": 21
+        }
+      }
+    }
+  },
+  "cluster_3": {
+    "metadata": {
+      "cluster_label": "3",
+      "video_count": 208,
+      "matched_count": 208
+    },
+    "statistics": {
+      "endorsement_analysis": {
+        "endorsementMethod": {
+          "Explicit": 79,
+          "Full": 76,
+          "None": 71,
+          "Integrated": 62,
+          "Implicit": 56,
+          "Explicit Integrated": 1,
+          "Implicit Integrated": 1
+        },
+        "endorsementObject": {
+          "None": 71,
+          "haha baby": 4,
+          "Buldak": 4,
+          "水水灶咖": 3,
+          "全家": 3,
+          "Lay's": 2,
+          "7-ELEVEN": 2,
+          "엽기떡볶이": 2,
+          "Samyang Buldak": 2,
+          "Doritos": 2,
+          "Coca-Cola": 2,
+          "7-Eleven": 2,
+          "FamilyMart": 2,
+          "鼎泰豐": 2,
+          "唐吉訶德 (Don Don Donki)": 2,
+          "鴻鼎菓子": 2,
+          "OKASANG": 1,
+          "台灣大哥大 (Taiwan Mobile)": 1,
+          "やよい軒": 1,
+          "天丼てんや": 1
+        },
+        "isEndorsement": {
+          "True": 137
+        }
+      },
+      "narrative_and_purpose": {
+        "visualEmotion": {
+          "Energetic": 32,
+          "Energetic and Humorous": 31,
+          "Energetic and Appetizing": 31,
+          "Humorous": 15,
+          "Energetic and Joyful": 10,
+          "Humorous and Energetic": 6,
+          "Energetic and Curious": 6,
+          "Cheerful and Humorous": 5,
+          "Energetic and inviting": 4,
+          "Energetic and Enthusiastic": 3,
+          "Energetic and cheerful": 3,
+          "Energetic and Surprised": 2,
+          "Energetic and Playful": 2,
+          "Cheerful and appetizing": 2,
+          "Energetic and Cheerful": 2,
+          "Energetic, appetizing, and cheerful": 2,
+          "Calm and content": 1,
+          "Energetic and nostalgic": 1,
+          "Energetic, Enthusiastic, and Trustworthy": 1,
+          "Energetic, humorous, and celebratory": 1
+        }
+      },
+      "audio_music_and_environment": {
+        "bgmPresence": {
+          "True": 206
+        },
+        "soundEffects": {
+          "None": 48,
+          "Cartoon SFX": 43,
+          "Ding": 40,
+          "Crunching": 28,
+          "Meme sounds": 15,
+          "Pop": 15,
+          "Sizzling": 14,
+          "Slurping": 12,
+          "Whoosh": 10,
+          "Chewing sounds": 9,
+          "Eating sounds": 7,
+          "Sparkle SFX": 6,
+          "Pop SFX": 5,
+          "Chime": 5,
+          "Pop sound": 5,
+          "Plastic crinkling": 4,
+          "Camera shutter": 4,
+          "Chopping": 4,
+          "Transition swoosh": 4,
+          "Slurp": 3
+        },
+        "audioQuality": {
+          "Studio": 141,
+          "Field": 34,
+          "Field Recording": 33
+        },
+        "musicSourceType": {
+          "Stock": 168,
+          "Copyrighted Song": 38,
+          "None": 2
+        },
+        "bgmBPM": {
+          "min": 0.0,
+          "max": 145.0,
+          "mean": 122.2,
+          "avg": 122.2,
+          "std": 14.6
+        },
+        "rhythmSync": {
+          "High(Beat-sync)": 174,
+          "Low": 34
+        },
+        "bgmGenre": {
+          "Upbeat Pop": 78,
+          "Upbeat": 33,
+          "Upbeat Electronic": 18,
+          "Upbeat Electronic Pop": 8,
+          "Upbeat/Pop": 7,
+          "Upbeat Variety Show": 3,
+          "Upbeat J-pop": 3,
+          "None": 2,
+          "Upbeat Jazz-Pop": 2,
+          "Upbeat Electronic/Pop": 2,
+          "Upbeat K-Pop": 2,
+          "Upbeat Lo-fi": 2,
+          "Upbeat, Festive": 1,
+          "Upbeat/Electronic": 1,
+          "Upbeat/Variety Show Style": 1,
+          "Upbeat Comedy": 1,
+          "Upbeat Variety Show Style": 1,
+          "Upbeat Hip-hop": 1,
+          "Upbeat/Comedic followed by Dramatic/Sad Piano": 1,
+          "Upbeat Variety": 1
+        },
+        "instrumentFamiliesAudible": {
+          "Electronic": 195,
+          "Percussion": 195,
+          "Keyboard": 21,
+          "Strings": 12,
+          "None": 2,
+          "Brass": 1
+        },
+        "ambientNoise": {
+          "Studio quiet": 80,
+          "None": 37,
+          "Restaurant chatter": 23,
+          "Street noise": 14,
+          "Wind": 9,
+          "Cafe": 8,
+          "Kitchen sounds": 6,
+          "Traffic": 6,
+          "Street traffic": 4,
+          "Sizzling": 3,
+          "Restaurant": 3,
+          "Indoor quiet": 3,
+          "Street": 3,
+          "Crowd chatter": 3,
+          "Cafe chatter": 2,
+          "Outdoor park ambience": 2,
+          "Supermarket hum": 2,
+          "Kitchen quiet": 2,
+          "Kitchen noise": 2,
+          "Store quiet": 2
+        },
+        "instrumentsAudible": {
+          "Synthesizer": 189,
+          "Drum Machine": 87,
+          "Drums": 38,
+          "Drum kit": 33,
+          "Drum machine": 13,
+          "None": 8,
+          "Electronic Drums": 7,
+          "Piano": 7,
+          "Drum Kit": 5,
+          "Violin": 4,
+          "Acoustic Guitar": 3,
+          "Digital Drums": 3,
+          "Electric Piano": 2,
+          "Double Bass": 2,
+          "Bass guitar": 1,
+          "Electronic Drum Kit": 1,
+          "Bass Guitar": 1,
+          "Accordion": 1,
+          "Electronic drums": 1,
+          "Trumpet": 1
+        }
+      },
+      "audio_production_style": {
+        "audioTransition": {
+          "Hard cut": 87,
+          "Cross-fade": 59,
+          "Hard cut with SFX": 14,
+          "None": 6,
+          "Cross-fade and Hard cut": 5,
+          "Hard cuts synchronized with visual transitions": 3,
+          "Hard cut with sound effects": 2,
+          "Hard cut with cross-faded BGM": 2,
+          "Hard cut to BGM": 1,
+          "Cross-fade and hard cuts synced with visual transitions.": 1,
+          "Hard cut in music to create comedic timing.": 1,
+          "Hard cut with cross-faded music": 1,
+          "Hard cut from speech to music": 1,
+          "Match cut with SFX": 1,
+          "Fade-in BGM": 1,
+          "Hard cut sync with edits": 1,
+          "Hard cut between narration and ASMR highlights": 1,
+          "Hard cut sync with visuals": 1,
+          "Hard cut transitions between voice segments with smooth BGM cross-fades": 1,
+          "Hard cut with synced SFX": 1
+        },
+        "vocalRatio": {
+          "High": 154,
+          "Low": 25,
+          "Medium": 24,
+          "None": 4,
+          "High (mainly talking head)": 1
+        },
+        "audioContinuity": {
+          "Continuous": 195,
+          "Fragmented": 13
+        }
+      },
+      "audio_vocal_characterization_speaker_inventory": {
+        "backgroundCrowdVoices": {
+          "min": 0.0,
+          "max": 5.0,
+          "mean": 0.56,
+          "avg": 0.56,
+          "std": 1.08
+        },
+        "offscreen": {
+          "min": 0.0,
+          "max": 3.0,
+          "mean": 0.38,
+          "avg": 0.38,
+          "std": 0.55
+        },
+        "onscreen": {
+          "min": 0.0,
+          "max": 8.0,
+          "mean": 1.45,
+          "avg": 1.45,
+          "std": 1.13
+        }
+      },
+      "audio_vocal_characterization_speaker_inventory_vocal_demographics": {
+        "male_vocal_count": {
+          "min": 0.0,
+          "max": 4.0,
+          "mean": 0.61,
+          "avg": 0.61,
+          "std": 0.85
+        },
+        "kids_vocal_count": {
+          "min": 0.0,
+          "max": 1.0,
+          "mean": 0.03,
+          "avg": 0.03,
+          "std": 0.18
+        },
+        "female_vocal_count": {
+          "min": 0.0,
+          "max": 5.0,
+          "mean": 1.15,
+          "avg": 1.15,
+          "std": 0.82
+        }
+      },
+      "audio_vocal_characterization_vocal_qualities": {
+        "speechDensity": {
+          "Continuous talking": 162,
+          "None": 15,
+          "Occasional narration": 13,
+          "Continuous": 7,
+          "Low": 2,
+          "Occasional narration/vocalizations": 2,
+          "High": 2,
+          "Occasional": 2,
+          "Medium": 1,
+          "Continuous singing": 1,
+          "Frequent": 1
+        },
+        "speed": {
+          "Fast": 107,
+          "Normal": 84,
+          "None": 12,
+          "Extremely fast": 1,
+          "Normal with fast bursts": 1,
+          "Normal/Fast": 1,
+          "N/A": 1,
+          "Normal to slightly fast": 1
+        },
+        "loudness": {
+          "Normal": 135,
+          "High": 23,
+          "Loud": 22,
+          "None": 11,
+          "Clear": 4,
+          "Moderate": 2,
+          "Soft": 2,
+          "Medium": 1,
+          "Loud during intro, soft during eating": 1,
+          "Dynamic": 1,
+          "Normal to Loud": 1,
+          "Normal to loud (screaming)": 1,
+          "Clear and moderately loud": 1,
+          "Clear and projected": 1,
+          "Normal to loud": 1,
+          "Consistent": 1
+        },
+        "pitch": {
+          "High": 78,
+          "Medium-high": 48,
+          "High-pitched": 15,
+          "Normal": 15,
+          "None": 12,
+          "Medium": 9,
+          "Moderate": 7,
+          "Medium-High": 6,
+          "Sharp": 4,
+          "Normal to High": 2,
+          "Moderate-high": 2,
+          "Moderate to high": 2,
+          "Sharp/high": 1,
+          "Moderate to High": 1,
+          "Mid-range and high-pitched (child)": 1,
+          "Deep": 1,
+          "Varied (Low male, high female)": 1,
+          "Normal to high-pitched (excitement)": 1,
+          "Medium-high (Female), Medium (Male)": 1,
+          "Natural": 1
+        },
+        "language": {
+          "Mandarin": 93,
+          "Mandarin Chinese": 48,
+          "Korean": 26,
+          "Chinese": 21,
+          "None": 17,
+          "English": 13,
+          "Traditional Chinese": 12,
+          "Japanese": 6,
+          "Hokkien": 4,
+          "Taiwanese Hokkien": 3,
+          "Taiwanese": 1
+        },
+        "tone": {
+          "High-pitched and excited": 26,
+          "Excited and friendly": 15,
+          "None": 12,
+          "Excited and professional": 9,
+          "Excited and humorous": 8,
+          "Friendly and humorous": 6,
+          "Excited and enthusiastic": 6,
+          "High-pitched, excited, and humorous": 5,
+          "Energetic and humorous": 5,
+          "Cheerful and enthusiastic": 5,
+          "High-pitched, excited, and persuasive": 4,
+          "Excited and energetic": 3,
+          "Friendly and Humorous": 3,
+          "Excited and persuasive": 2,
+          "Playful and humorous": 2,
+          "Energetic": 2,
+          "Friendly and excited": 2,
+          "Energetic and friendly": 2,
+          "Energetic and expressive": 2,
+          "Excited and cheerful": 2
+        }
+      },
+      "basic_metadata": {
+        "videoDuration": {
+          "min": 6.0,
+          "max": 139.0,
+          "mean": 59.49,
+          "avg": 59.49,
+          "std": 27.55
+        },
+        "aspectRatio": {
+          "9:16": 201,
+          "1:1": 7
+        },
+        "videoGenre": {
+          "Vlog": 188,
+          "Food Review": 84,
+          "Travel": 36,
+          "Mukbang": 34,
+          "Food": 29,
+          "Comedy": 27,
+          "Tutorial": 26,
+          "Review": 15,
+          "Cooking": 13,
+          "Promotion": 12,
+          "Lifestyle": 12,
+          "ASMR": 10,
+          "Promotional": 8,
+          "Food Vlog": 7,
+          "Product Review": 7,
+          "Challenge": 4,
+          "Reaction": 4,
+          "Food Recommendation": 3,
+          "Eating Challenge": 3,
+          "Endorsement": 3
+        },
+        "withRealPeople": {
+          "True": 208
+        }
+      },
+      "basic_metadata_location": {
+        "city": {
+          "None": 77,
+          "Unknown": 57,
+          "Taipei": 17,
+          "Taichung": 14,
+          "Tokyo": 6,
+          "Tainan": 5,
+          "Fukuoka": 3,
+          "New Taipei City": 3,
+          "Seoul": 3,
+          "Osaka": 2,
+          "Beigang": 2,
+          "Tromsø": 2,
+          "Chiayi": 2,
+          "Miaoli": 2,
+          "Kuala Lumpur": 2,
+          "Melbourne": 2,
+          "Puli": 1,
+          "Xiluo": 1,
+          "Nantou": 1,
+          "Changhua": 1
+        },
+        "country": {
+          "Taiwan": 117,
+          "Japan": 22,
+          "Unknown": 22,
+          "South Korea": 22,
+          "None": 11,
+          "Norway": 4,
+          "Australia": 3,
+          "China": 2,
+          "Malaysia": 2,
+          "Korea": 1,
+          "France": 1,
+          "Sweden": 1,
+          "United Arab Emirates": 1,
+          "Finland": 1
+        }
+      },
+      "temporal_pacing_summary": {
+        "isNarrativeShift": {
+          "True": 189
+        },
+        "sceneCutCount": {
+          "min": 1.0,
+          "max": 134.0,
+          "mean": 25.25,
+          "avg": 25.25,
+          "std": 14.24
+        },
+        "averageSceneDuration": {
+          "min": 0.9,
+          "max": 9.8,
+          "mean": 2.53,
+          "avg": 2.53,
+          "std": 1.03
+        }
+      },
+      "visual_human_presence": {
+        "mainCharacterCount": {
+          "min": 1.0,
+          "max": 4.0,
+          "mean": 1.31,
+          "avg": 1.31,
+          "std": 0.52
+        },
+        "maleDetectAmount": {
+          "min": 0.0,
+          "max": 45.0,
+          "mean": 1.64,
+          "avg": 1.64,
+          "std": 3.75
+        },
+        "totalHumanCount": {
+          "min": 1.0,
+          "max": 100.0,
+          "mean": 4.32,
+          "avg": 4.32,
+          "std": 8.27
+        },
+        "femaleDetectAmount": {
+          "min": 0.0,
+          "max": 50.0,
+          "mean": 2.54,
+          "avg": 2.54,
+          "std": 4.38
+        },
+        "crowdLevel": {
+          "Small Group": 82,
+          "Single": 73,
+          "Duo": 39,
+          "Crowd": 13,
+          "Single / Duo": 1
+        },
+        "bodyPartVisibility": {
+          "Full body": 180,
+          "Hands only": 167,
+          "Face": 64,
+          "Head and shoulders": 43,
+          "Hands": 41,
+          "Upper body": 30,
+          "Face close-up": 18,
+          "Waist up": 15,
+          "Torso": 11,
+          "Face only": 7,
+          "Head": 6,
+          "Face close-ups": 5,
+          "Back view": 3,
+          "Shoulders": 2,
+          "Full face": 2,
+          "Head and Torso": 1,
+          "Mouth": 1,
+          "Upper Body": 1,
+          "Waist-up": 1,
+          "Headshot": 1
+        },
+        "kidsDetectAmount": {
+          "min": 0.0,
+          "max": 5.0,
+          "mean": 0.11,
+          "avg": 0.11,
+          "std": 0.49
+        }
+      },
+      "visual_objects_and_brands": {
+        "instrumentsVisible": {
+          "None": 208
+        },
+        "techDetect": {
+          "Smartphone": 109,
+          "None": 61,
+          "Microphone": 14,
+          "Laptop": 8,
+          "Refrigerator": 5,
+          "Stove": 4,
+          "Microwave": 4,
+          "Tablet": 3,
+          "Induction Cooktop": 3,
+          "Headphones": 2,
+          "Camera": 2,
+          "Wireless Microphone": 2,
+          "Lavalier Microphone": 2,
+          "Television": 2,
+          "Computer Monitor": 2,
+          "DSLR Camera": 2,
+          "Induction Stove": 2,
+          "Smoothie Machine": 2,
+          "Oven": 2,
+          "Watch": 1
+        },
+        "animalDetect": {
+          "None": 191,
+          "Dog": 7,
+          "Crab": 2,
+          "Lemur": 1,
+          "Giraffe": 1,
+          "Capybara": 1,
+          "Swan": 1,
+          "Cat (illustration)": 1,
+          "Cat (Sticker)": 1,
+          "Cat": 1,
+          "Dog (plush)": 1,
+          "Tiger (plush)": 1,
+          "Stuffed toy animals": 1,
+          "Koala": 1,
+          "Kangaroo": 1,
+          "Tree Kangaroo": 1,
+          "Duck": 1
+        },
+        "foodsDetect": {
+          "Noodles": 27,
+          "Rice": 17,
+          "Fried Chicken": 15,
+          "Soup": 12,
+          "Bread": 12,
+          "Dumplings": 9,
+          "Egg": 8,
+          "Burger": 8,
+          "Coffee": 8,
+          "Seaweed": 8,
+          "Sushi": 7,
+          "Fried Rice": 7,
+          "Ramen": 7,
+          "Yogurt": 7,
+          "Cheese": 7,
+          "French Fries": 6,
+          "Pastry": 6,
+          "Chicken": 6,
+          "Pasta": 5,
+          "Vegetables": 5
+        },
+        "trafficDetect": {
+          "None": 173,
+          "Car": 20,
+          "Scooter": 6,
+          "Motorcycle": 6,
+          "Airplane": 5,
+          "Train": 4,
+          "Truck": 1,
+          "Steam Train": 1,
+          "Ferry": 1,
+          "Light Rail": 1,
+          "Charging Station": 1
+        },
+        "landmark": {
+          "None": 179,
+          "Nishi-ojima Station": 1,
+          "Osaka Station City": 1,
+          "Xiluo Service Area": 1,
+          "Dongdaemun Design Plaza": 1,
+          "Hungkuang University": 1,
+          "Nankai University of Technology": 1,
+          "Takming University of Science and Technology": 1,
+          "Fukuoka Airport": 1,
+          "Kego Shrine": 1,
+          "Hanshin Koshien Stadium": 1,
+          "Autumn Red Valley (Maple Garden)": 1,
+          "Huashan 1914 Creative Park": 1,
+          "Yeouido": 1,
+          "Taipei Dome": 1,
+          "Ningxia Night Market": 1,
+          "National Taichung Theater": 1,
+          "Taimall Shopping Center": 1,
+          "Beigang Chaotian Temple area": 1,
+          "Tsukiji Market": 1
+        },
+        "brandLogos": {
+          "None": 37,
+          "Coca-Cola": 8,
+          "Adidas": 5,
+          "Buldak": 5,
+          "haha baby": 4,
+          "Lay's": 4,
+          "RODE": 4,
+          "Lotte": 4,
+          "TERRA": 3,
+          "McDonald's": 3,
+          "Binggrae": 3,
+          "FamilyMart": 3,
+          "水水灶咖": 3,
+          "Netflix": 2,
+          "Panasonic": 2,
+          "Apple": 2,
+          "EVA AIR": 2,
+          "The North Face": 2,
+          "Prada": 2,
+          "CoCo": 2
+        }
+      },
+      "visual_scene_and_style": {
+        "lightingStyle": {
+          "Bright studio lighting": 15,
+          "Bright, even studio lighting": 10,
+          "Natural daylight": 7,
+          "Bright studio lights": 6,
+          "Intense studio lights": 5,
+          "Bright, even indoor lighting": 5,
+          "Bright, even studio lighting.": 4,
+          "Bright, even indoor lighting.": 4,
+          "Bright indoor lighting": 3,
+          "Bright, even studio-style lighting": 3,
+          "Warm indoor lighting": 3,
+          "Warm indoor restaurant lighting": 2,
+          "Bright indoor artificial lighting": 2,
+          "Bright natural and artificial indoor lighting.": 2,
+          "Natural daylight and standard indoor fluorescent lighting.": 2,
+          "Natural indoor lighting": 2,
+          "Bright studio-style indoor lighting": 2,
+          "Bright, natural indoor lighting.": 2,
+          "Bright indoor retail lighting": 2,
+          "Natural daylight outdoors and warm, slightly dim indoor lighting.": 1
+        },
+        "isMultipleBackground": {
+          "True": 123
+        },
+        "editingPace": {
+          "Fast": 176,
+          "Moderate": 31,
+          "Slow": 1
+        },
+        "colorTone": {
+          "Natural": 51,
+          "High Saturation": 47,
+          "Warm and Vibrant": 15,
+          "Natural and warm": 13,
+          "Natural and Bright": 7,
+          "Natural and vibrant": 5,
+          "Warm, High Saturation": 4,
+          "Natural and High Saturation": 4,
+          "Bright and High Saturation": 4,
+          "Vibrant": 4,
+          "Natural and Vibrant": 3,
+          "Warm and High Saturation": 3,
+          "Vibrant and Warm": 2,
+          "Warm and saturated": 2,
+          "Bright and Saturated": 2,
+          "Warm and vibrant": 2,
+          "Natural, slightly warm": 2,
+          "Warm and Cinematic": 2,
+          "Vibrant and High Saturation": 2,
+          "Natural and warm, with high saturation on the food items.": 2
+        },
+        "weather": {
+          "Unknown": 49,
+          "None": 45,
+          "Indoor": 35,
+          "Sunny": 33,
+          "Clear": 22,
+          "Overcast": 6,
+          "Clear night": 4,
+          "Clear Night": 2,
+          "Sunny/Clear": 2,
+          "Rainy": 2,
+          "Sunny (inferred from window brightness)": 1,
+          "Clear/Sunny": 1,
+          "Not applicable": 1,
+          "Overcast but clear": 1,
+          "Cloudy": 1,
+          "Sunny (visible through windows)": 1,
+          "Sunny and clear.": 1,
+          "Overcast/Winter": 1
+        },
+        "cameraWork": {
+          "Static": 200,
+          "Close-up": 118,
+          "POV": 80,
+          "Follow shot": 64,
+          "Handheld": 51,
+          "Panning": 4,
+          "Medium Shot": 2,
+          "Macro close-up": 2,
+          "Medium shot": 2,
+          "Zoom": 2,
+          "Quick cuts": 2,
+          "Top-down": 2,
+          "Point of View": 2,
+          "Pan": 2,
+          "Handheld follow": 1,
+          "Mirror selfie": 1,
+          "Macro": 1,
+          "Digital Zoom": 1,
+          "Hand-held": 1,
+          "Medium Close-up": 1
+        },
+        "season": {
+          "Unknown": 89,
+          "None": 44,
+          "Summer": 26,
+          "Winter": 15,
+          "Spring": 7,
+          "Autumn": 6,
+          "Spring/Autumn": 5,
+          "Spring or Autumn": 2,
+          "Winter (Chinese New Year theme)": 1,
+          "Autumn/Winter": 1,
+          "Winter/Spring": 1,
+          "Mid-Autumn Festival (Autumn)": 1,
+          "Winter (implied by dialogue)": 1,
+          "Autumn (indicated by yellow ginkgo leaves and clothing)": 1,
+          "Winter/Spring (based on heavy jackets)": 1,
+          "Winter/Spring (based on clothing and text referencing winter supplements)": 1,
+          "Summer (mentioned in context)": 1,
+          "Autumn/Winter (based on clothing)": 1,
+          "Winter (based on fur coat)": 1,
+          "Summer/Spring": 1
+        }
+      },
+      "visual_scene_and_style_locationCategory": {
+        "category": {
+          "Outdoor Street": 52,
+          "Indoor Kitchen": 39,
+          "Indoor Restaurant": 37,
+          "Studio": 29,
+          "Indoor Studio": 26,
+          "Indoor": 13,
+          "Dining Room": 10,
+          "Restaurant": 10,
+          "Indoor Living Room": 10,
+          "Living Room": 9,
+          "Indoor Bedroom": 7,
+          "Indoor Room": 7,
+          "Outdoor Park": 6,
+          "Indoor Dining Room": 6,
+          "Cafe": 6,
+          "Hotel Room": 6,
+          "Car Interior": 5,
+          "Convenience Store": 5,
+          "Home": 4,
+          "Bakery": 4
+        },
+        "topography": {
+          "None": 155,
+          "Plain": 49,
+          "Urban": 4,
+          "River": 2,
+          "Coastline": 2,
+          "Urban Garden": 1,
+          "Hill": 1,
+          "Forest": 1
+        }
+      },
+      "visual_scene_and_style_textOverlay": {
+        "language": {
+          "Traditional Chinese": 168,
+          "English": 79,
+          "Chinese": 38,
+          "Korean": 35,
+          "Japanese": 22,
+          "Emojis": 4,
+          "Emoji": 3,
+          "Chinese (Traditional)": 2,
+          "Norwegian": 1,
+          "Vietnamese": 1,
+          "Korean (Flag Emoji)": 1
+        },
+        "isSubtitled": {
+          "True": 176
+        },
+        "density": {
+          "High": 179,
+          "Medium": 25,
+          "Low": 4
+        }
+      }
+    }
+  },
+  "cluster_4": {
+    "metadata": {
+      "cluster_label": "4",
+      "video_count": 274,
+      "matched_count": 274
+    },
+    "statistics": {
+      "endorsement_analysis": {
+        "endorsementMethod": {
+          "Integrated": 153,
+          "Implicit": 135,
+          "Explicit": 116,
+          "Full": 98,
+          "None": 16,
+          "Explicit Integrated": 4,
+          "Implicit Integrated": 2,
+          "Implicit/Integrated": 1
+        },
+        "endorsementObject": {
+          "Costco": 100,
+          "COSTCO": 64,
+          "Costco Wholesale": 40,
+          "None": 14,
+          "Kirkland Signature": 14,
+          "COSTCO WHOLESALE": 11,
+          "Disney": 4,
+          "玉美": 3,
+          "SANRIO": 2,
+          "Aunt Stella": 2,
+          "KIRKLAND SIGNATURE": 2,
+          "Lenor": 2,
+          "Fruitist": 2,
+          "美威鮭魚": 2,
+          "Starbucks": 2,
+          "Nespresso": 2,
+          "Peanuts": 2,
+          "Cath Kidston": 2,
+          "Godiva": 2,
+          "Got Fruit Minions Gummy Mix": 1
+        },
+        "isEndorsement": {
+          "True": 258
+        }
+      },
+      "narrative_and_purpose": {
+        "visualEmotion": {
+          "Energetic": 56,
+          "Energetic and Appetizing": 31,
+          "Energetic and Joyful": 15,
+          "Energetic and positive": 15,
+          "Energetic and Enthusiastic": 14,
+          "Energetic and Humorous": 13,
+          "Energetic and Cheerful": 13,
+          "Energetic and cheerful": 10,
+          "Energetic and helpful": 9,
+          "Energetic and Positive": 8,
+          "Cheerful and Energetic": 8,
+          "Energetic and Happy": 7,
+          "Energetic and enthusiastic": 5,
+          "Energetic and Curious": 4,
+          "Energetic and Urgent": 4,
+          "Cheerful and Humorous": 3,
+          "Cheerful and Appetizing": 3,
+          "Energetic and Playful": 3,
+          "Energetic and Informative": 3,
+          "Energetic and appetizing": 3
+        }
+      },
+      "audio_music_and_environment": {
+        "bgmPresence": {
+          "True": 273
+        },
+        "soundEffects": {
+          "None": 75,
+          "Ding": 70,
+          "Cartoon SFX": 64,
+          "Pop": 40,
+          "Sizzling": 16,
+          "Meme sounds": 14,
+          "Pop SFX": 14,
+          "Whoosh": 13,
+          "Sparkle": 12,
+          "Pop sounds": 11,
+          "Sparkle SFX": 11,
+          "Crunching": 8,
+          "Chime": 7,
+          "Transition swoosh": 5,
+          "Laughter": 4,
+          "Swoosh": 4,
+          "Bell chime": 3,
+          "Pop sound": 3,
+          "Ping": 2,
+          "Sparkle sounds": 2
+        },
+        "audioQuality": {
+          "Studio": 97,
+          "Field Recording": 95,
+          "Field": 81,
+          "Mixed": 1
+        },
+        "musicSourceType": {
+          "Stock": 266,
+          "Copyrighted Song": 7,
+          "None": 1
+        },
+        "bgmBPM": {
+          "min": 0.0,
+          "max": 128.0,
+          "mean": 123.76,
+          "avg": 123.76,
+          "std": 8.68
+        },
+        "rhythmSync": {
+          "High(Beat-sync)": 150,
+          "Low": 119,
+          "High": 4,
+          "Medium": 1
+        },
+        "bgmGenre": {
+          "Upbeat Pop": 130,
+          "Upbeat": 57,
+          "Upbeat Electronic": 22,
+          "Upbeat/Pop": 12,
+          "Upbeat Electronic Pop": 8,
+          "Upbeat Acoustic": 3,
+          "Upbeat Vlog": 3,
+          "Upbeat Lo-fi": 3,
+          "Lo-fi Upbeat": 3,
+          "Upbeat Pop/Electronic": 2,
+          "Upbeat/Electronic": 2,
+          "Upbeat Vlog Music": 2,
+          "Upbeat Holiday Pop": 2,
+          "Upbeat J-Pop": 1,
+          "Traditional Chinese Percussion": 1,
+          "Upbeat Vlog Pop": 1,
+          "Upbeat electronic pop": 1,
+          "Upbeat/Lo-fi": 1,
+          "Upbeat Synth Pop": 1,
+          "Upbeat and light": 1
+        },
+        "instrumentFamiliesAudible": {
+          "Electronic": 267,
+          "Percussion": 255,
+          "Keyboard": 18,
+          "Strings": 4,
+          "None": 1
+        },
+        "ambientNoise": {
+          "Studio quiet": 124,
+          "None": 29,
+          "Warehouse hum": 13,
+          "Store hum": 12,
+          "Warehouse quiet": 11,
+          "Warehouse echo": 9,
+          "Store quiet": 8,
+          "Supermarket hum": 8,
+          "Indoor quiet": 7,
+          "Warehouse chatter": 6,
+          "Supermarket chatter": 5,
+          "Store chatter": 5,
+          "Store background hum": 4,
+          "Warehouse ambient": 4,
+          "Crowd chatter": 3,
+          "Distant chatter": 3,
+          "Store background noise": 3,
+          "Store background": 2,
+          "Supermarket ambient": 2,
+          "Warehouse background": 2
+        },
+        "instrumentsAudible": {
+          "Synthesizer": 261,
+          "Drum Machine": 112,
+          "Drum kit": 43,
+          "Drums": 32,
+          "Electronic Drums": 19,
+          "Drum machine": 18,
+          "Drum Kit": 16,
+          "Digital Drums": 10,
+          "None": 7,
+          "Acoustic Guitar": 4,
+          "Piano": 3,
+          "Electronic Drum Kit": 3,
+          "Electronic Drum": 2,
+          "Cymbals": 1,
+          "Shaker": 1,
+          "Electric Piano": 1,
+          "Electronic Synthesizer": 1,
+          "Bells": 1,
+          "Electronic Synth": 1
+        }
+      },
+      "audio_production_style": {
+        "audioTransition": {
+          "Hard cut": 163,
+          "Cross-fade": 74,
+          "Hard cut with SFX": 5,
+          "None": 4,
+          "Cross-fade and Hard cut": 3,
+          "Hard cut with synced BGM": 2,
+          "Hard cut with cross-faded BGM": 2,
+          "Hard cut with rhythmic sync": 2,
+          "Hard cut with continuous background music": 2,
+          "Cross-fade and Hard cut synchronized with visual transitions": 1,
+          "Hard cut with synced sound effects": 1,
+          "Natural field transitions with hard cuts for scene changes.": 1,
+          "Cross-fade with synchronized SFX.": 1,
+          "Hard cut with cross-faded music": 1,
+          "Cross-fade with SFX": 1,
+          "Hard cut with continuous BGM": 1,
+          "Hard cut with sound synchronization": 1,
+          "Hard cuts synchronized with scene changes and music beats.": 1,
+          "Cross-fade with background music": 1,
+          "Hard cut with beat-synced SFX": 1
+        },
+        "vocalRatio": {
+          "High": 272,
+          "Medium": 1,
+          "High (Constant narration and reactions)": 1
+        },
+        "audioContinuity": {
+          "Continuous": 270,
+          "Fragmented": 4
+        }
+      },
+      "audio_vocal_characterization_speaker_inventory": {
+        "backgroundCrowdVoices": {
+          "min": 0.0,
+          "max": 5.0,
+          "mean": 0.47,
+          "avg": 0.47,
+          "std": 0.77
+        },
+        "offscreen": {
+          "min": 0.0,
+          "max": 2.0,
+          "mean": 0.51,
+          "avg": 0.51,
+          "std": 0.51
+        },
+        "onscreen": {
+          "min": 0.0,
+          "max": 2.0,
+          "mean": 1.59,
+          "avg": 1.59,
+          "std": 0.51
+        }
+      },
+      "audio_vocal_characterization_speaker_inventory_vocal_demographics": {
+        "male_vocal_count": {
+          "min": 0.0,
+          "max": 1.0,
+          "mean": 0.46,
+          "avg": 0.46,
+          "std": 0.5
+        },
+        "kids_vocal_count": {
+          "min": 0.0,
+          "max": 0.0,
+          "mean": 0.0,
+          "avg": 0.0,
+          "std": 0.0
+        },
+        "female_vocal_count": {
+          "min": 0.0,
+          "max": 3.0,
+          "mean": 1.61,
+          "avg": 1.61,
+          "std": 0.51
+        }
+      },
+      "audio_vocal_characterization_vocal_qualities": {
+        "speechDensity": {
+          "Continuous talking": 268,
+          "Continuous": 4,
+          "High": 1
+        },
+        "speed": {
+          "Fast": 156,
+          "Normal": 112,
+          "Extremely fast": 2,
+          "Normal to Fast": 1,
+          "Normal/Fast": 1,
+          "Fast (female), Normal (male)": 1,
+          "fast": 1
+        },
+        "loudness": {
+          "Normal": 224,
+          "Loud": 22,
+          "High": 19,
+          "Clear": 3,
+          "Clear and audible": 2,
+          "Clear and consistent": 1,
+          "Loud/Clear": 1,
+          "Clear and balanced": 1,
+          "Normal to loud (exclamations)": 1
+        },
+        "pitch": {
+          "High": 122,
+          "Medium-high": 71,
+          "High-pitched": 28,
+          "Medium-High": 9,
+          "Normal": 7,
+          "Medium": 4,
+          "Moderate": 3,
+          "Sharp": 2,
+          "High (females); Medium-Low (male)": 1,
+          "High and energetic": 1,
+          "Medium-high (female), Medium (male)": 1,
+          "High (female) and Medium (male)": 1,
+          "High (Female), Deep (Male)": 1,
+          "Varied (Medium female, Low-Medium male)": 1,
+          "Normal to High": 1,
+          "Natural": 1,
+          "Moderate (female), Low (male)": 1,
+          "Normal to high": 1,
+          "Neutral to High": 1,
+          "High-pitched (female), Medium (male)": 1
+        },
+        "language": {
+          "Mandarin Chinese": 118,
+          "Mandarin": 110,
+          "Traditional Chinese": 23,
+          "Chinese": 21,
+          "Chinese (Mandarin)": 3,
+          "English": 2,
+          "Hokkien": 1
+        },
+        "tone": {
+          "High-pitched and excited": 43,
+          "Excited and friendly": 28,
+          "Excited and energetic": 19,
+          "Excited and persuasive": 19,
+          "Excited and professional": 12,
+          "Excited and enthusiastic": 11,
+          "Excited and humorous": 8,
+          "High-pitched, excited, and persuasive": 8,
+          "Friendly and humorous": 7,
+          "Excited and conversational": 5,
+          "Energetic and friendly": 4,
+          "Friendly and excited": 4,
+          "Cheerful and informative": 3,
+          "Enthusiastic and persuasive": 3,
+          "Cheerful and persuasive": 3,
+          "Energetic and persuasive": 3,
+          "Energetic, excited, and persuasive": 3,
+          "Friendly, high-pitched and excited": 2,
+          "Excited, persuasive, and friendly": 2,
+          "Friendly, energetic, and persuasive": 2
+        }
+      },
+      "basic_metadata": {
+        "videoDuration": {
+          "min": 14.0,
+          "max": 106.0,
+          "mean": 55.05,
+          "avg": 55.05,
+          "std": 18.52
+        },
+        "aspectRatio": {
+          "9:16": 270,
+          "1:1": 4
+        },
+        "videoGenre": {
+          "Vlog": 266,
+          "Shopping": 112,
+          "Food Review": 105,
+          "Product Review": 79,
+          "Review": 24,
+          "Shopping Recommendation": 18,
+          "Shopping Review": 13,
+          "Promotion": 12,
+          "Cooking": 12,
+          "Food": 11,
+          "Product Showcase": 7,
+          "Shopping Guide": 7,
+          "Shopping Haul": 6,
+          "Lifestyle": 6,
+          "Shopping Vlog": 6,
+          "Tutorial": 5,
+          "Promotional": 4,
+          "Product Recommendation": 4,
+          "Food Tasting": 3,
+          "Recommendation": 3
+        },
+        "withRealPeople": {
+          "True": 274
+        }
+      },
+      "basic_metadata_location": {
+        "city": {
+          "Unknown": 168,
+          "None": 103,
+          "Taoyuan": 3
+        },
+        "country": {
+          "Taiwan": 241,
+          "Unknown": 26,
+          "None": 7
+        }
+      },
+      "temporal_pacing_summary": {
+        "isNarrativeShift": {
+          "True": 218
+        },
+        "sceneCutCount": {
+          "min": 1.0,
+          "max": 48.0,
+          "mean": 15.9,
+          "avg": 15.9,
+          "std": 6.6
+        },
+        "averageSceneDuration": {
+          "min": 1.1,
+          "max": 25.0,
+          "mean": 3.78,
+          "avg": 3.78,
+          "std": 1.85
+        }
+      },
+      "visual_human_presence": {
+        "mainCharacterCount": {
+          "min": 1.0,
+          "max": 3.0,
+          "mean": 1.55,
+          "avg": 1.55,
+          "std": 0.51
+        },
+        "maleDetectAmount": {
+          "min": 0.0,
+          "max": 4.0,
+          "mean": 0.56,
+          "avg": 0.56,
+          "std": 0.81
+        },
+        "totalHumanCount": {
+          "min": 1.0,
+          "max": 12.0,
+          "mean": 2.92,
+          "avg": 2.92,
+          "std": 1.79
+        },
+        "femaleDetectAmount": {
+          "min": 1.0,
+          "max": 8.0,
+          "mean": 2.18,
+          "avg": 2.18,
+          "std": 1.13
+        },
+        "crowdLevel": {
+          "Small Group": 121,
+          "Duo": 105,
+          "Single": 42,
+          "Crowd": 6
+        },
+        "bodyPartVisibility": {
+          "Full body": 264,
+          "Hands only": 251,
+          "Face": 53,
+          "Upper body": 49,
+          "Waist up": 36,
+          "Head and shoulders": 29,
+          "Hands": 20,
+          "Torso": 14,
+          "Half body": 8,
+          "Face close-up": 5,
+          "Back view": 5,
+          "Face only": 2,
+          "Head": 2,
+          "Shoulders up": 1,
+          "Arms": 1,
+          "Legs": 1,
+          "Feet only": 1,
+          "Full face": 1,
+          "Face and shoulders": 1,
+          "Full body (background)": 1
+        },
+        "kidsDetectAmount": {
+          "min": 0.0,
+          "max": 2.0,
+          "mean": 0.04,
+          "avg": 0.04,
+          "std": 0.21
+        }
+      },
+      "visual_objects_and_brands": {
+        "instrumentsVisible": {
+          "None": 274
+        },
+        "techDetect": {
+          "None": 148,
+          "Smartphone": 101,
+          "Stove": 5,
+          "Air Fryer": 4,
+          "Oven": 3,
+          "TV": 3,
+          "Electric Toothbrush": 3,
+          "Microwave": 2,
+          "Washing Machine": 2,
+          "Smartphone (used for filming)": 2,
+          "Refrigerator": 2,
+          "Computer": 1,
+          "Keyboard": 1,
+          "Monitor": 1,
+          "Kitchen Range Hood": 1,
+          "Timer": 1,
+          "Electric Mahjong Table": 1,
+          "USB Port": 1,
+          "Induction Stove": 1,
+          "Range hood": 1
+        },
+        "animalDetect": {
+          "None": 237,
+          "Dog": 13,
+          "Cat": 3,
+          "Plush Rabbit": 3,
+          "Plush Bear": 3,
+          "Lion (Pillow form)": 1,
+          "Whale": 1,
+          "Shark": 1,
+          "Penguin": 1,
+          "Albatross": 1,
+          "Fish": 1,
+          "Duck (Plush)": 1,
+          "Bear (Plush)": 1,
+          "Penguin (product design)": 1,
+          "Koala (lining pattern)": 1,
+          "Shrimp": 1,
+          "Dinosaur (Plush)": 1,
+          "Rabbit (Cushion)": 1,
+          "Penguin (Cushion)": 1,
+          "Elephant (Cushion)": 1
+        },
+        "foodsDetect": {
+          "None": 84,
+          "Shrimp": 15,
+          "Bread": 11,
+          "Cheese": 10,
+          "Chocolate": 9,
+          "Cake": 8,
+          "Clams": 7,
+          "Beef": 6,
+          "Salad": 6,
+          "Strawberry": 5,
+          "Soup": 5,
+          "Cookies": 5,
+          "Mushrooms": 5,
+          "Garlic": 5,
+          "Vegetables": 5,
+          "Pizza": 5,
+          "Tomato": 5,
+          "Pasta": 5,
+          "Salmon": 5,
+          "Instant Noodles": 4
+        },
+        "trafficDetect": {
+          "None": 239,
+          "Shopping cart": 18,
+          "Shopping Cart": 10,
+          "Car": 3,
+          "Bicycle": 3,
+          "Scooter": 1,
+          "Trike": 1
+        },
+        "landmark": {
+          "None": 267,
+          "Costco": 4,
+          "Costco Wholesale": 3
+        },
+        "brandLogos": {
+          "COSTCO": 101,
+          "COSTCO WHOLESALE": 72,
+          "Costco Wholesale": 59,
+          "Costco": 37,
+          "KANGOL": 33,
+          "Kirkland Signature": 23,
+          "Kangol": 17,
+          "KIRKLAND SIGNATURE": 8,
+          "Disney": 8,
+          "STAUB": 4,
+          "Minions": 3,
+          "玉美": 3,
+          "Kirkland": 3,
+          "LE CREUSET": 3,
+          "汪喵星球": 2,
+          "KIRKLAND Signature": 2,
+          "CHRYSMY": 2,
+          "福記": 2,
+          "SANRIO": 2,
+          "BACARDI": 2
+        }
+      },
+      "visual_scene_and_style": {
+        "lightingStyle": {
+          "Bright indoor lighting": 20,
+          "Bright indoor warehouse lighting": 19,
+          "Intense studio-style warehouse lighting": 9,
+          "Bright studio-like indoor lighting": 6,
+          "Bright, even indoor lighting.": 6,
+          "Bright industrial warehouse lighting": 6,
+          "Bright, even indoor lighting": 6,
+          "Intense studio-like warehouse lighting": 6,
+          "Bright industrial overhead lighting": 5,
+          "Bright industrial lighting": 4,
+          "Bright indoor lighting, consistent and clear.": 3,
+          "Bright studio/indoor lighting": 3,
+          "Bright indoor industrial lighting": 3,
+          "Bright studio-style indoor lighting.": 2,
+          "Bright indoor lighting and overhead warehouse lights.": 2,
+          "Bright, even industrial fluorescent lighting": 2,
+          "Bright indoor lighting / Natural light": 2,
+          "Intense warehouse lighting": 2,
+          "Bright indoor artificial lighting": 2,
+          "Bright indoor lighting and natural window light": 2
+        },
+        "isMultipleBackground": {
+          "True": 165
+        },
+        "editingPace": {
+          "Fast": 164,
+          "Moderate": 110
+        },
+        "colorTone": {
+          "Natural": 90,
+          "High Saturation": 61,
+          "Natural and vibrant": 12,
+          "Bright, High Saturation": 11,
+          "Natural and bright": 10,
+          "Bright and Saturated": 9,
+          "Natural and Vibrant": 8,
+          "Natural and Bright": 8,
+          "Natural and High Saturation": 7,
+          "Bright and saturated": 7,
+          "Vibrant": 6,
+          "Bright and Natural": 5,
+          "Vibrant and High Saturation": 5,
+          "Natural and warm": 4,
+          "Bright and High Saturation": 4,
+          "Natural/High Saturation": 3,
+          "Bright and Vibrant": 3,
+          "Warm and Vibrant": 2,
+          "Vibrant and Warm": 2,
+          "Vibrant and colorful": 1
+        },
+        "weather": {
+          "Indoor": 103,
+          "None": 101,
+          "Unknown": 63,
+          "Clear Night": 2,
+          "Clear": 1,
+          "Not applicable": 1,
+          "Clear night": 1,
+          "Cloudy": 1,
+          "Sunny/Bright": 1
+        },
+        "cameraWork": {
+          "Static": 251,
+          "Close-up": 147,
+          "Handheld": 131,
+          "Follow shot": 109,
+          "POV": 46,
+          "Zoom": 13,
+          "Medium Shot": 7,
+          "Pan": 7,
+          "Panning": 4,
+          "Macro Close-up": 2,
+          "Slight Handheld": 1,
+          "Point of View": 1,
+          "Medium shot": 1,
+          "Tilt": 1,
+          "Handheld Follow": 1,
+          "Slight Zoom": 1,
+          "Slight handheld movement": 1,
+          "Vlog Style": 1,
+          "Macro/Close-up": 1
+        },
+        "season": {
+          "Unknown": 128,
+          "None": 88,
+          "Winter": 17,
+          "Summer": 7,
+          "Spring": 2,
+          "Winter (based on product theme)": 2,
+          "Autumn": 2,
+          "Autumn/Winter": 2,
+          "Winter (inferred from Black Friday context)": 2,
+          "Winter (indicated by heavy jackets/fleece)": 1,
+          "Winter (based on clothing)": 1,
+          "Winter (inferred from clothing and New Year theme)": 1,
+          "Winter (inferred from 'Lunar New Year' text and sweaters)": 1,
+          "Winter/Autumn (inferred from clothing)": 1,
+          "Summer (implied by content and attire)": 1,
+          "Summer (inferred from text)": 1,
+          "Summer (contextually implied by text)": 1,
+          "Summer (implied by text mentioning cold eating)": 1,
+          "Summer (mentioned in text/audio)": 1,
+          "Summer (implied by cherry season)": 1
+        }
+      },
+      "visual_scene_and_style_locationCategory": {
+        "category": {
+          "Warehouse Store": 74,
+          "Indoor Kitchen": 58,
+          "Indoor Warehouse": 57,
+          "Costco": 39,
+          "Supermarket": 35,
+          "Indoor Warehouse Store": 30,
+          "Indoor Living Room": 21,
+          "Indoor Dining Room": 20,
+          "Indoor": 16,
+          "Warehouse": 14,
+          "Dining Room": 13,
+          "Indoor Supermarket": 13,
+          "Retail Store": 10,
+          "Costco Warehouse": 10,
+          "Indoor Studio": 10,
+          "Studio": 9,
+          "Living Room": 9,
+          "Indoor Store": 9,
+          "Indoor Retail": 8,
+          "Kitchen": 8
+        },
+        "topography": {
+          "None": 257,
+          "Plain": 17
+        }
+      },
+      "visual_scene_and_style_textOverlay": {
+        "language": {
+          "Traditional Chinese": 243,
+          "English": 122,
+          "Chinese": 27,
+          "Chinese (Traditional)": 2,
+          "zh-TW": 1,
+          "Mandarin": 1,
+          "Korean": 1,
+          "Japanese": 1
+        },
+        "isSubtitled": {
+          "True": 270
+        },
+        "density": {
+          "High": 260,
+          "Medium": 14
+        }
+      }
+    }
+  },
+  "cluster_5": {
+    "metadata": {
+      "cluster_label": "5",
+      "video_count": 296,
+      "matched_count": 296
+    },
+    "statistics": {
+      "endorsement_analysis": {
+        "endorsementMethod": {
+          "None": 127,
+          "Full": 99,
+          "Explicit": 93,
+          "Implicit": 73,
+          "Integrated": 67,
+          "Implicit/Integrated": 1,
+          "Implicit Integrated": 1,
+          "Explicit and Full": 1
+        },
+        "endorsementObject": {
+          "None": 128,
+          "hahababy": 13,
+          "haha baby": 12,
+          "HAHABABY": 6,
+          "Pokémon": 4,
+          "DIKE": 3,
+          "Hahababy": 3,
+          "Fuggler": 3,
+          "Nintendo Switch": 3,
+          "Chiikawa": 3,
+          "Human Made": 2,
+          "FamilyMart": 2,
+          "阿啾小劇場": 2,
+          "Netflix": 2,
+          "Squid Game": 2,
+          "IKEA": 2,
+          "Sanrio": 2,
+          "CASETiFY": 2,
+          "Lulu The Piggy": 2,
+          "Nintendo": 2
+        }
+      },
+      "narrative_and_purpose": {
+        "visualEmotion": {
+          "Energetic": 59,
+          "Humorous": 32,
+          "Energetic and Humorous": 32,
+          "Energetic and Joyful": 21,
+          "Humorous and Energetic": 13,
+          "Joyful": 7,
+          "Energetic and Playful": 6,
+          "Energetic and Enthusiastic": 5,
+          "Joyful and Energetic": 5,
+          "Energetic and Positive": 4,
+          "Cheerful and Energetic": 4,
+          "Energetic and cheerful": 4,
+          "Cheerful and Humorous": 3,
+          "Energetic and helpful": 3,
+          "Energetic and inviting": 3,
+          "Energetic and Inspiring": 3,
+          "Energetic and Heartwarming": 2,
+          "Cheerful": 2,
+          "Heartwarming and Energetic": 2,
+          "Cheerful and Warm": 2
+        }
+      },
+      "audio_music_and_environment": {
+        "soundEffects": {
+          "None": 92,
+          "Cartoon SFX": 60,
+          "Ding": 36,
+          "Whoosh": 31,
+          "Meme sounds": 21,
+          "Pop": 15,
+          "Chime": 12,
+          "Cheering": 9,
+          "Sparkle": 9,
+          "Swoosh": 7,
+          "Whistle": 6,
+          "Dings": 6,
+          "Camera Shutter": 6,
+          "Camera shutter": 6,
+          "Laughter track": 6,
+          "Sparkle SFX": 6,
+          "Transition swoosh": 4,
+          "Laughter": 3,
+          "Cheer": 3,
+          "Game SFX": 3
+        },
+        "audioQuality": {
+          "Studio": 131,
+          "Field Recording": 93,
+          "Field": 72
+        },
+        "musicSourceType": {
+          "Stock": 211,
+          "Copyrighted Song": 72,
+          "None": 12,
+          "Live": 5,
+          "Live / Karaoke": 1,
+          "Original Jingle": 1
+        },
+        "bgmBPM": {
+          "min": 0.0,
+          "max": 150.0,
+          "mean": 118.04,
+          "avg": 118.04,
+          "std": 29.13
+        },
+        "rhythmSync": {
+          "High(Beat-sync)": 230,
+          "Low": 64,
+          "Medium": 1,
+          "High": 1
+        },
+        "bgmGenre": {
+          "Upbeat Pop": 67,
+          "Upbeat": 49,
+          "Upbeat Electronic": 29,
+          "None": 11,
+          "Upbeat Electronic Pop": 10,
+          "Upbeat/Pop": 7,
+          "Upbeat/Electronic": 5,
+          "Upbeat J-Pop": 4,
+          "Upbeat Variety Show Style": 4,
+          "Upbeat Vlog Pop": 3,
+          "Upbeat EDM": 3,
+          "Upbeat/Comedy": 3,
+          "No Music": 3,
+          "J-Pop Ballad": 2,
+          "Upbeat Rock": 2,
+          "Hip-hop": 2,
+          "J-Pop": 2,
+          "Upbeat Comedy": 2,
+          "K-pop": 2,
+          "Upbeat Pop / Electronic": 2
+        },
+        "instrumentFamiliesAudible": {
+          "Electronic": 267,
+          "Percussion": 250,
+          "Keyboard": 32,
+          "Strings": 26,
+          "None": 13,
+          "Brass": 5,
+          "Electric Guitar": 1,
+          "Drums": 1,
+          "Synthesizer": 1,
+          "Woodwind": 1
+        },
+        "ambientNoise": {
+          "Studio quiet": 108,
+          "None": 43,
+          "Wind": 41,
+          "Crowd chatter": 20,
+          "Traffic": 17,
+          "Street noise": 9,
+          "Footsteps": 6,
+          "Crowd": 6,
+          "Water splashing": 5,
+          "Mall chatter": 4,
+          "Crowd cheering": 4,
+          "Indoor quiet": 4,
+          "Outdoor quiet": 3,
+          "Restaurant chatter": 3,
+          "Store background": 3,
+          "Snow scraping": 3,
+          "Airport chatter": 3,
+          "Airport ambience": 3,
+          "Cafe": 3,
+          "Exhibition chatter": 3
+        },
+        "instrumentsAudible": {
+          "Synthesizer": 259,
+          "Drum Machine": 98,
+          "Drums": 63,
+          "Drum kit": 39,
+          "Drum machine": 23,
+          "Piano": 17,
+          "None": 15,
+          "Electronic Drums": 11,
+          "Drum Kit": 11,
+          "Acoustic Guitar": 9,
+          "Electric Guitar": 8,
+          "Bass Guitar": 5,
+          "Violin": 4,
+          "Bass": 2,
+          "Trumpet": 2,
+          "Saxophone": 2,
+          "Electronic Drum": 2,
+          "Electric Bass": 2,
+          "Digital Drums": 1,
+          "Whistle": 1
+        }
+      },
+      "audio_production_style": {
+        "audioTransition": {
+          "Hard cut": 140,
+          "Cross-fade": 61,
+          "None": 24,
+          "Hard cut with SFX": 13,
+          "Cross-fade and Hard cut": 8,
+          "Hard cut with beat-sync": 3,
+          "Cross-fade with SFX": 2,
+          "Hard cut between interview clips and action shots.": 1,
+          "Hard cut with cross-faded music": 1,
+          "Hard cuts with occasional sound effects.": 1,
+          "Hard cut with SFX overlap": 1,
+          "Hard cut transitions synced with video scene changes.": 1,
+          "Hard cuts synced with music beats": 1,
+          "Fast cuts with transition SFX": 1,
+          "Hard cut with thematic music transitions": 1,
+          "Hard cut synced to visuals": 1,
+          "Hard cuts synchronized with visual scene changes and text pops.": 1,
+          "Hard cut (synchronized with music beats)": 1,
+          "Hard cuts synchronized with visual transitions and comedic timing.": 1,
+          "Hard cut with beat matching": 1
+        },
+        "vocalRatio": {
+          "High": 197,
+          "Medium": 69,
+          "Low": 28,
+          "None": 2
+        },
+        "audioContinuity": {
+          "Continuous": 258,
+          "Fragmented": 38
+        }
+      },
+      "audio_vocal_characterization_speaker_inventory": {
+        "backgroundCrowdVoices": {
+          "min": 0.0,
+          "max": 1000.0,
+          "mean": 5.92,
+          "avg": 5.92,
+          "std": 58.71
+        },
+        "offscreen": {
+          "min": 0.0,
+          "max": 8.0,
+          "mean": 0.68,
+          "avg": 0.68,
+          "std": 0.9
+        },
+        "onscreen": {
+          "min": 0.0,
+          "max": 8.0,
+          "mean": 1.84,
+          "avg": 1.84,
+          "std": 1.5
+        }
+      },
+      "audio_vocal_characterization_speaker_inventory_vocal_demographics": {
+        "male_vocal_count": {
+          "min": 0.0,
+          "max": 8.0,
+          "mean": 1.07,
+          "avg": 1.07,
+          "std": 0.98
+        },
+        "kids_vocal_count": {
+          "min": 0.0,
+          "max": 5.0,
+          "mean": 0.34,
+          "avg": 0.34,
+          "std": 0.74
+        },
+        "female_vocal_count": {
+          "min": 0.0,
+          "max": 10.0,
+          "mean": 1.38,
+          "avg": 1.38,
+          "std": 1.53
+        }
+      },
+      "audio_vocal_characterization_vocal_qualities": {
+        "speechDensity": {
+          "Continuous talking": 214,
+          "Occasional narration": 34,
+          "None": 13,
+          "Continuous": 8,
+          "Continuous singing": 6,
+          "Occasional singing": 2,
+          "Occasional": 2,
+          "Continuous rhythmic sounds": 1,
+          "Fragmented talking and shouting": 1,
+          "Occasional (lyrics)": 1,
+          "Frequent narration and dialogue.": 1,
+          "Occasional shouting and continuous laughter": 1,
+          "Continuous talking and singing": 1,
+          "Occasional narration and dialogue.": 1,
+          "Occasional laughter and singing": 1,
+          "Occasional shouting and laughter": 1,
+          "Occasional narration and reaction": 1,
+          "Occasional narration and dialogue": 1,
+          "Occasional exclamations": 1,
+          "Occasional shouting and continuous laughing": 1
+        },
+        "speed": {
+          "Fast": 169,
+          "Normal": 103,
+          "None": 9,
+          "Extremely fast": 6,
+          "Slow": 3,
+          "Normal to fast during the countdown.": 1,
+          "Normal to fast": 1,
+          "Normal to Fast": 1,
+          "normal": 1,
+          "Fast (non-verbal)": 1,
+          "Moderate": 1
+        },
+        "loudness": {
+          "Normal": 116,
+          "High": 82,
+          "Loud": 69,
+          "None": 6,
+          "Normal to Loud": 3,
+          "Clear": 3,
+          "Moderate": 2,
+          "Medium": 2,
+          "Soft": 1,
+          "Very loud/Shouting": 1,
+          "High (due to screaming and shouting)": 1,
+          "High during crowd scenes, moderate during dialogue.": 1,
+          "Normal to loud": 1,
+          "normal": 1,
+          "Clear and balanced": 1,
+          "Loud/Shouting": 1,
+          "Clear and projectable": 1,
+          "Quiet": 1,
+          "High (shouting)": 1,
+          "Loud/Cheerful": 1
+        },
+        "pitch": {
+          "High": 95,
+          "Medium-high": 52,
+          "Normal": 32,
+          "Medium": 19,
+          "High-pitched": 19,
+          "None": 8,
+          "Varied": 7,
+          "Moderate to High": 7,
+          "Moderate": 5,
+          "Moderate to high": 3,
+          "Mixed": 3,
+          "Sharp": 3,
+          "Normal to high": 2,
+          "Medium-High": 2,
+          "Varied (high-pitched host, medium-pitched female team members).": 1,
+          "High-pitched (screaming)": 1,
+          "Medium-High to Deep": 1,
+          "Varied (high for kids, deep for adult male)": 1,
+          "Medium-low (male), Medium (female)": 1,
+          "High (male), Normal (female)": 1
+        },
+        "language": {
+          "Mandarin": 109,
+          "Mandarin Chinese": 75,
+          "Chinese": 36,
+          "Traditional Chinese": 32,
+          "English": 23,
+          "Japanese": 17,
+          "None": 15,
+          "Korean": 14,
+          "Taiwanese": 4,
+          "Hokkien": 2,
+          "Taiwanese Hokkien": 2,
+          "Unknown": 1
+        },
+        "tone": {
+          "High-pitched and excited": 42,
+          "Excited and humorous": 29,
+          "Excited and energetic": 12,
+          "Excited and professional": 10,
+          "None": 8,
+          "Friendly and humorous": 7,
+          "Excited and friendly": 6,
+          "Cheerful and enthusiastic": 5,
+          "Excited and playful": 4,
+          "Excited, humorous, and energetic": 4,
+          "High-pitched, excited, and humorous": 3,
+          "Excited, humorous, and loud": 3,
+          "Energetic and rhythmic": 3,
+          "Excited and enthusiastic": 3,
+          "Excited and cheerful": 3,
+          "Excited and celebratory": 2,
+          "Excited and shouting": 2,
+          "Playful and humorous": 2,
+          "Energetic and humorous": 2,
+          "Energetic, persuasive, and humorous": 2
+        }
+      },
+      "basic_metadata": {
+        "videoDuration": {
+          "min": 6.0,
+          "max": 124.0,
+          "mean": 53.38,
+          "avg": 53.38,
+          "std": 26.72
+        },
+        "aspectRatio": {
+          "9:16": 270,
+          "1:1": 25,
+          "16:9": 1
+        },
+        "videoGenre": {
+          "Vlog": 259,
+          "Comedy": 67,
+          "Travel": 66,
+          "Family": 36,
+          "Lifestyle": 27,
+          "Shopping": 20,
+          "Promotion": 19,
+          "Promotional": 19,
+          "Challenge": 16,
+          "Fashion": 11,
+          "Entertainment": 11,
+          "Humor": 11,
+          "Dance": 11,
+          "Tutorial": 10,
+          "Unboxing": 10,
+          "Review": 8,
+          "Commercial": 8,
+          "Gaming": 7,
+          "Sports": 6,
+          "Product Review": 6
+        },
+        "withRealPeople": {
+          "True": 292
+        }
+      },
+      "basic_metadata_location": {
+        "city": {
+          "Unknown": 116,
+          "None": 66,
+          "Taipei": 23,
+          "Tokyo": 9,
+          "Taichung": 8,
+          "Osaka": 8,
+          "Seoul": 8,
+          "Okinawa": 4,
+          "Fukuoka": 4,
+          "Chiba": 4,
+          "Taoyuan": 4,
+          "Hsinchu": 3,
+          "Sydney": 3,
+          "Oslo": 3,
+          "Kaohsiung": 3,
+          "New Taipei City": 2,
+          "Tokorozawa": 2,
+          "Busan": 2,
+          "Kamogawa": 2,
+          "Matsuyama": 2
+        },
+        "country": {
+          "Taiwan": 136,
+          "Japan": 76,
+          "Unknown": 44,
+          "South Korea": 14,
+          "None": 9,
+          "Australia": 6,
+          "China": 5,
+          "Norway": 5,
+          "Sweden": 2,
+          "Finland": 1,
+          "USA": 1
+        }
+      },
+      "temporal_pacing_summary": {
+        "isNarrativeShift": {
+          "True": 245
+        },
+        "sceneCutCount": {
+          "min": 0.0,
+          "max": 62.0,
+          "mean": 20.81,
+          "avg": 20.81,
+          "std": 13.03
+        },
+        "averageSceneDuration": {
+          "min": 0.77,
+          "max": 81.0,
+          "mean": 4.01,
+          "avg": 4.01,
+          "std": 6.99
+        }
+      },
+      "visual_human_presence": {
+        "mainCharacterCount": {
+          "min": 0.0,
+          "max": 9.0,
+          "mean": 1.83,
+          "avg": 1.83,
+          "std": 1.09
+        },
+        "maleDetectAmount": {
+          "min": 0.0,
+          "max": 60.0,
+          "mean": 2.71,
+          "avg": 2.71,
+          "std": 5.41
+        },
+        "totalHumanCount": {
+          "min": 0.0,
+          "max": 100.0,
+          "mean": 6.95,
+          "avg": 6.95,
+          "std": 11.76
+        },
+        "femaleDetectAmount": {
+          "min": 0.0,
+          "max": 60.0,
+          "mean": 3.41,
+          "avg": 3.41,
+          "std": 5.88
+        },
+        "crowdLevel": {
+          "Small Group": 167,
+          "Duo": 57,
+          "Single": 36,
+          "Crowd": 34,
+          "Single / Duo": 1,
+          "Small Group / Crowd": 1
+        },
+        "bodyPartVisibility": {
+          "Full body": 283,
+          "Hands only": 235,
+          "Face": 45,
+          "Back view": 39,
+          "Waist up": 29,
+          "Hands": 25,
+          "Upper body": 22,
+          "Head and shoulders": 21,
+          "Face close-up": 21,
+          "Torso": 11,
+          "Feet": 7,
+          "Face only": 6,
+          "Face close-ups": 5,
+          "Feet only": 4,
+          "Side view": 4,
+          "Half body": 3,
+          "Close-up face": 3,
+          "None": 3,
+          "Facial close-ups": 2,
+          "Close-up faces": 1
+        },
+        "kidsDetectAmount": {
+          "min": 0.0,
+          "max": 10.0,
+          "mean": 0.59,
+          "avg": 0.59,
+          "std": 1.18
+        }
+      },
+      "visual_objects_and_brands": {
+        "instrumentsVisible": {
+          "None": 287,
+          "Piano": 2,
+          "Acoustic Guitar": 1,
+          "Microphone": 1,
+          "Electric Bass": 1,
+          "Mop (as prop)": 1,
+          "Taiko Drum": 1,
+          "Gong": 1,
+          "Toy xylophone": 1,
+          "Violin": 1,
+          "Magic Wands": 1,
+          "Custom Tool-based Music Box": 1
+        },
+        "techDetect": {
+          "Smartphone": 177,
+          "None": 68,
+          "Microphone": 14,
+          "TV": 12,
+          "Monitor": 8,
+          "Camera": 6,
+          "Laptop": 6,
+          "Air conditioner": 5,
+          "Action Camera": 5,
+          "Television": 4,
+          "Microwave": 4,
+          "Tablet": 4,
+          "Arcade Machine": 4,
+          "Smart Lock": 4,
+          "Smartwatch": 4,
+          "Oven": 3,
+          "Remote Control": 3,
+          "Projector": 3,
+          "Computer monitor": 3,
+          "Refrigerator": 3
+        },
+        "animalDetect": {
+          "None": 245,
+          "Dog": 13,
+          "Cat": 5,
+          "Orca": 2,
+          "Giraffe": 2,
+          "Lion": 2,
+          "Elephant": 2,
+          "Pikachu": 2,
+          "Cow": 2,
+          "Snake": 2,
+          "Fish": 2,
+          "Pig": 2,
+          "Monkey": 1,
+          "Alpaca": 1,
+          "Orangutan": 1,
+          "Gorilla": 1,
+          "Elephant (Statue)": 1,
+          "Rhino (Statue)": 1,
+          "Heron": 1,
+          "Seal": 1
+        },
+        "foodsDetect": {
+          "None": 217,
+          "Coffee": 12,
+          "Snacks": 8,
+          "Ramen": 5,
+          "Steak": 4,
+          "Rice": 4,
+          "Cake": 4,
+          "Pizza": 4,
+          "Sushi": 4,
+          "Noodles": 3,
+          "Pasta": 3,
+          "Meat": 3,
+          "Curry": 3,
+          "Snack packs": 2,
+          "Canned drinks": 2,
+          "Salad": 2,
+          "Dessert": 2,
+          "Orange Juice": 2,
+          "Strawberries": 2,
+          "Whipped Cream": 2
+        },
+        "trafficDetect": {
+          "None": 221,
+          "Car": 41,
+          "Bus": 12,
+          "Scooter": 5,
+          "Motorcycle": 5,
+          "Bicycle": 5,
+          "Van": 4,
+          "Train": 4,
+          "Truck": 3,
+          "Tram": 3,
+          "Airplane": 3,
+          "Stroller": 2,
+          "Electric Scooter": 2,
+          "Ferry": 2,
+          "Cable car": 2,
+          "Fire truck": 2,
+          "Ski Lift": 1,
+          "Toy Car": 1,
+          "Mercedes-Benz AMG C43": 1,
+          "Park Train": 1
+        },
+        "landmark": {
+          "None": 234,
+          "Taipei 101": 3,
+          "Cape Hedo": 2,
+          "Sydney Opera House": 2,
+          "Dogo Onsen": 2,
+          "Matsuyama Castle": 2,
+          "Dream Plaza": 2,
+          "Taichung Intercontinental Baseball Stadium": 1,
+          "Fukuoka Castle": 1,
+          "Kego Shrine": 1,
+          "Canal City Hakata": 1,
+          "LaLaport Fukuoka": 1,
+          "Kagura Ski Resort": 1,
+          "Omotesando Street": 1,
+          "Seibu-en Amusement Park": 1,
+          "Busan Station": 1,
+          "Glico Man Billboard": 1,
+          "Dotonbori": 1,
+          "LaLaport": 1,
+          "Mitsui Outlet Park": 1
+        },
+        "brandLogos": {
+          "None": 71,
+          "hahababy": 13,
+          "haha baby": 12,
+          "Nike": 6,
+          "Adidas": 6,
+          "Apple": 6,
+          "HAHABABY": 6,
+          "Coca-Cola": 5,
+          "Prada": 5,
+          "Disney": 5,
+          "KANGOL": 5,
+          "FamilyMart": 4,
+          "Starbucks": 4,
+          "BURTON": 4,
+          "Pokémon": 4,
+          "New Era": 4,
+          "Sanrio": 4,
+          "Crayon Shin-chan": 4,
+          "Chiikawa": 4,
+          "Nintendo": 4
+        }
+      },
+      "visual_scene_and_style": {
+        "lightingStyle": {
+          "Bright studio lighting": 13,
+          "Intense studio lights": 11,
+          "Natural bright daylight": 9,
+          "Natural daylight": 8,
+          "Bright, even indoor lighting": 8,
+          "Bright indoor lighting": 7,
+          "Bright indoor retail lighting": 7,
+          "Bright, even studio lighting": 6,
+          "Bright studio lights": 5,
+          "Natural daylight, overcast sky.": 4,
+          "Bright indoor studio lighting": 4,
+          "Natural light": 3,
+          "Natural bright sunlight": 3,
+          "Warm indoor lighting": 3,
+          "Bright studio-style indoor lighting": 3,
+          "Natural indoor lighting": 3,
+          "Bright studio-like indoor lighting": 3,
+          "Bright, even indoor lighting.": 3,
+          "Bright indoor artificial lighting.": 2,
+          "Bright, even indoor retail lighting.": 2
+        },
+        "isMultipleBackground": {
+          "True": 196
+        },
+        "editingPace": {
+          "Fast": 215,
+          "Moderate": 76,
+          "Slow": 5
+        },
+        "colorTone": {
+          "Natural": 107,
+          "High Saturation": 76,
+          "Warm and Vibrant": 8,
+          "Natural and vibrant": 7,
+          "Natural and bright": 6,
+          "Vibrant": 6,
+          "Bright and Saturated": 5,
+          "Natural and Bright": 5,
+          "Bright, High Saturation": 5,
+          "Vibrant and High Saturation": 4,
+          "Vibrant and warm": 3,
+          "Natural and warm": 2,
+          "Cinematic and High Saturation": 2,
+          "Natural and Vibrant": 2,
+          "Bright and saturated": 2,
+          "Warm and vibrant": 2,
+          "Natural and High Saturation": 1,
+          "Vibrant and High Contrast": 1,
+          "Warm and saturated.": 1,
+          "Natural and bright with high clarity.": 1
+        },
+        "weather": {
+          "Indoor": 59,
+          "None": 59,
+          "Sunny": 56,
+          "Unknown": 39,
+          "Clear": 20,
+          "Overcast": 14,
+          "Cloudy": 12,
+          "Clear night": 6,
+          "Partly cloudy": 3,
+          "Snowy": 3,
+          "Clear/Overcast": 2,
+          "Clear Night": 2,
+          "Sunny/Clear": 2,
+          "Sunny (inferred from context of heat and light)": 1,
+          "Sunny / Clear": 1,
+          "Cloudy but bright": 1,
+          "Indoor/Not Applicable": 1,
+          "Sunny/Raining (simulated)": 1,
+          "Sunny with some clouds": 1,
+          "Night": 1
+        },
+        "cameraWork": {
+          "Static": 254,
+          "Follow shot": 205,
+          "POV": 112,
+          "Handheld": 112,
+          "Close-up": 61,
+          "Panning": 14,
+          "Pan": 11,
+          "Zoom": 10,
+          "Medium Shot": 10,
+          "Low angle": 5,
+          "Digital Zoom": 3,
+          "Medium shot": 2,
+          "Zoom-in": 2,
+          "Underwater POV": 1,
+          "Panned": 1,
+          "Mirror selfie": 1,
+          "Tilt up": 1,
+          "Replay/Freeze-frame": 1,
+          "Mirror shot": 1,
+          "Split-screen": 1
+        },
+        "season": {
+          "Unknown": 96,
+          "Summer": 61,
+          "None": 55,
+          "Winter": 25,
+          "Autumn": 14,
+          "Spring": 11,
+          "Spring/Autumn": 5,
+          "Spring/Summer": 5,
+          "Autumn/Winter": 3,
+          "Winter/Spring": 2,
+          "Winter (based on New Year theme and Christmas tree)": 1,
+          "Winter/Early Spring": 1,
+          "Spring or Winter (subjects wearing jackets)": 1,
+          "Autumn (inferred from Halloween theme)": 1,
+          "Winter (based on thick jackets and red envelopes)": 1,
+          "Winter/Autumn (based on heavy pajamas)": 1,
+          "Winter (based on clothing items like down jackets)": 1,
+          "Spring / Autumn": 1,
+          "Winter (indicated by long sleeves and Christmas tree in background).": 1,
+          "Winter (January per text)": 1
+        }
+      },
+      "visual_scene_and_style_locationCategory": {
+        "category": {
+          "Outdoor Street": 64,
+          "Studio": 51,
+          "Indoor Living Room": 24,
+          "Indoor Studio": 20,
+          "Restaurant": 14,
+          "Indoor": 13,
+          "Airport": 11,
+          "Office": 11,
+          "Indoor Store": 11,
+          "Retail Store": 10,
+          "Outdoor Park": 9,
+          "Indoor Kitchen": 9,
+          "Indoor Office": 9,
+          "Toy Store": 8,
+          "Hallway": 7,
+          "Indoor Room": 7,
+          "Indoor Home": 7,
+          "Living Room": 6,
+          "Ski Resort": 6,
+          "Indoor Mall": 6
+        },
+        "topography": {
+          "None": 177,
+          "Plain": 96,
+          "Hill": 12,
+          "Coastline": 11,
+          "Urban": 8,
+          "Mountain": 6,
+          "Slope": 2,
+          "Lake": 2,
+          "River": 2,
+          "Forest": 2,
+          "Hills in background": 1,
+          "Snowy Slope": 1,
+          "River/Pond": 1,
+          "Snow-covered field": 1,
+          "Volcanic": 1
+        }
+      },
+      "visual_scene_and_style_textOverlay": {
+        "language": {
+          "Traditional Chinese": 214,
+          "English": 116,
+          "Chinese": 53,
+          "Japanese": 46,
+          "None": 12,
+          "Korean": 8,
+          "Mandarin Chinese": 2,
+          "Mandarin": 1,
+          "Emoji": 1,
+          "Emojis": 1
+        },
+        "isSubtitled": {
+          "True": 208
+        },
+        "density": {
+          "High": 183,
+          "Medium": 68,
+          "Low": 32,
+          "None": 11
+        }
+      },
+      "visual_scene_and_style_text_overlay": {
+        "language": {
+          "Traditional Chinese": 2,
+          "English": 1
+        },
+        "isSubtitled": {
+          "True": 1
+        }
+      }
+    }
+  },
+  "cluster_6": {
+    "metadata": {
+      "cluster_label": "6",
+      "video_count": 207,
+      "matched_count": 207
+    },
+    "statistics": {
+      "endorsement_analysis": {
+        "endorsementMethod": {
+          "None": 109,
+          "Full": 63,
+          "Explicit": 58,
+          "Implicit": 38,
+          "Integrated": 33,
+          "Implicit/Integrated": 1,
+          "Explicit/Integrated": 1
+        },
+        "endorsementObject": {
+          "None": 109,
+          "蔡阿嘎543": 13,
+          "hahababy": 12,
+          "haha baby": 5,
+          "好里家社福協會": 2,
+          "大頭佛工作室": 2,
+          "Shopee": 2,
+          "HAHABABY": 2,
+          "Sony": 2,
+          "Starbucks": 2,
+          "Hahababy": 2,
+          "阿啾小劇場": 2,
+          "阿啾小賣店": 2,
+          "叛逆仙子": 2,
+          "GArmy": 1,
+          "Tsai A-ga YouTube Channel": 1,
+          "津久診所 (Tsuku Clinic)": 1,
+          "Tempo": 1,
+          "嘎哥2025桌曆": 1,
+          "Fuggler": 1
+        }
+      },
+      "narrative_and_purpose": {
+        "visualEmotion": {
+          "Humorous": 55,
+          "Energetic and Humorous": 31,
+          "Energetic": 25,
+          "Humorous and Energetic": 15,
+          "Energetic and Joyful": 8,
+          "Cheerful and Humorous": 3,
+          "Cheerful and energetic": 2,
+          "Joyful and Energetic": 2,
+          "Energetic, Humorous": 2,
+          "Humorous and playful": 2,
+          "Energetic and Comedic": 2,
+          "Energetic and Playful": 2,
+          "Humorous, Energetic": 2,
+          "Joyful": 2,
+          "Emotional and Touching": 1,
+          "Energetic, Chaotic, Humorous": 1,
+          "Passionate and soulful": 1,
+          "Humorous and Tense": 1,
+          "Energetic, Alarming (start), Professional (middle), Reassuring (end)": 1,
+          "Energetic and Positive": 1
+        }
+      },
+      "audio_music_and_environment": {
+        "soundEffects": {
+          "Cartoon SFX": 47,
+          "Ding": 46,
+          "None": 41,
+          "Whoosh": 21,
+          "Meme sounds": 20,
+          "Laughter": 13,
+          "Pop": 10,
+          "Swoosh": 8,
+          "Laughter track": 8,
+          "Cheering": 8,
+          "Buzzer": 7,
+          "Clapping": 7,
+          "Applause": 7,
+          "Impact": 4,
+          "Impact sounds": 4,
+          "Bell": 4,
+          "Thud": 4,
+          "Pop sounds": 4,
+          "Pop SFX": 4,
+          "Transition swoosh": 3
+        },
+        "audioQuality": {
+          "Studio": 185,
+          "Field Recording": 12,
+          "Field": 10
+        },
+        "musicSourceType": {
+          "Stock": 171,
+          "Copyrighted Song": 20,
+          "None": 14,
+          "Live": 4,
+          "Cover": 1
+        },
+        "bgmBPM": {
+          "min": 0.0,
+          "max": 158.0,
+          "mean": 111.62,
+          "avg": 111.62,
+          "std": 34.73
+        },
+        "rhythmSync": {
+          "High(Beat-sync)": 123,
+          "Low": 82,
+          "Medium": 1,
+          "High": 1
+        },
+        "bgmGenre": {
+          "Upbeat": 59,
+          "Upbeat Pop": 22,
+          "None": 12,
+          "Upbeat Electronic": 11,
+          "Upbeat/Pop": 7,
+          "Lo-fi Upbeat": 7,
+          "Upbeat Electronic Pop": 6,
+          "No Music": 4,
+          "Upbeat Comedy": 4,
+          "Upbeat Comedic": 3,
+          "Upbeat/Comedy": 3,
+          "Upbeat/Electronic": 2,
+          "Upbeat/Comedic": 2,
+          "Upbeat Variety Show": 2,
+          "Upbeat Lo-fi": 2,
+          "Pop Rock": 2,
+          "Upbeat Variety Show Style": 2,
+          "Quirky Upbeat": 2,
+          "Upbeat/Quirky": 2,
+          "Upbeat Variety Show Pop": 2
+        },
+        "instrumentFamiliesAudible": {
+          "Electronic": 171,
+          "Percussion": 152,
+          "Keyboard": 34,
+          "Strings": 22,
+          "None": 15,
+          "Orchestral": 2,
+          "Woodwind": 2,
+          "Piano": 1,
+          "Brass": 1
+        },
+        "ambientNoise": {
+          "Studio quiet": 148,
+          "None": 38,
+          "Crowd chatter": 3,
+          "Office chatter": 2,
+          "Indistinct chatter": 2,
+          "Indoor room tone": 2,
+          "Room quiet": 2,
+          "Office quiet": 2,
+          "Footsteps": 2,
+          "Restaurant chatter": 2,
+          "Factory hum": 1,
+          "Clinic chatter": 1,
+          "Chatter": 1,
+          "Park": 1,
+          "Laughter": 1,
+          "Applause": 1,
+          "Train movement": 1,
+          "Room tone": 1,
+          "Night atmosphere": 1,
+          "Train hum": 1
+        },
+        "instrumentsAudible": {
+          "Synthesizer": 150,
+          "Drum Machine": 49,
+          "Drums": 40,
+          "None": 30,
+          "Drum kit": 27,
+          "Piano": 16,
+          "Electronic Drums": 13,
+          "Acoustic Guitar": 10,
+          "Drum machine": 7,
+          "Electric Guitar": 6,
+          "Violin": 5,
+          "Drum Kit": 5,
+          "Electric Piano": 2,
+          "Bass Guitar": 2,
+          "Synth": 2,
+          "Cello": 1,
+          "Electric Bass": 1,
+          "Bass": 1,
+          "Clapping": 1,
+          "Bongo Drums": 1
+        }
+      },
+      "audio_production_style": {
+        "audioTransition": {
+          "Hard cut": 133,
+          "Cross-fade": 17,
+          "Hard cut with SFX": 17,
+          "Hard cut sync with visuals": 4,
+          "Cross-fade and Hard cut": 4,
+          "Hard cut and Cross-fade": 2,
+          "Hard cut from dialogue to studio-recorded music track": 1,
+          "Smooth transitions following the musical track edits.": 1,
+          "Hard cuts with SFX cues": 1,
+          "Hard Cut": 1,
+          "Hard cut between skit and demo, cross-fade for music.": 1,
+          "Hard cut at beginning and end": 1,
+          "Hard cuts synced with fast visual editing": 1,
+          "Hard cut synced to percussion and scene changes.": 1,
+          "Hard cut matching visual edits": 1,
+          "Hard cut with sound effects": 1,
+          "Hard cut to emphasize the mood shift": 1,
+          "Hard cut between narration and shouting": 1,
+          "Smooth cross-fades between the live recording and the music track.": 1,
+          "Hard cuts with SFX transitions": 1
+        },
+        "vocalRatio": {
+          "High": 198,
+          "Medium": 4,
+          "Low": 3,
+          "High (vocal-centric performance)": 1,
+          "High (mainly talking head)": 1
+        },
+        "audioContinuity": {
+          "Continuous": 173,
+          "Fragmented": 34
+        }
+      },
+      "audio_vocal_characterization_speaker_inventory": {
+        "backgroundCrowdVoices": {
+          "min": 0.0,
+          "max": 30.0,
+          "mean": 0.7,
+          "avg": 0.7,
+          "std": 2.7
+        },
+        "offscreen": {
+          "min": 0.0,
+          "max": 5.0,
+          "mean": 0.58,
+          "avg": 0.58,
+          "std": 0.84
+        },
+        "onscreen": {
+          "min": 0.0,
+          "max": 7.0,
+          "mean": 2.46,
+          "avg": 2.46,
+          "std": 1.28
+        }
+      },
+      "audio_vocal_characterization_speaker_inventory_vocal_demographics": {
+        "male_vocal_count": {
+          "min": 0.0,
+          "max": 5.0,
+          "mean": 1.7,
+          "avg": 1.7,
+          "std": 0.91
+        },
+        "kids_vocal_count": {
+          "min": 0.0,
+          "max": 2.0,
+          "mean": 0.06,
+          "avg": 0.06,
+          "std": 0.31
+        },
+        "female_vocal_count": {
+          "min": 0.0,
+          "max": 8.0,
+          "mean": 1.3,
+          "avg": 1.3,
+          "std": 1.27
+        }
+      },
+      "audio_vocal_characterization_vocal_qualities": {
+        "speechDensity": {
+          "Continuous talking": 191,
+          "Continuous": 5,
+          "Continuous singing": 4,
+          "Continuous talking and shouting": 2,
+          "Occasional narration": 2,
+          "Occasional singing": 1,
+          "Fragmented": 1,
+          "None": 1
+        },
+        "speed": {
+          "Fast": 124,
+          "Normal": 64,
+          "Extremely fast": 9,
+          "Normal to Fast": 4,
+          "Normal with rhythmic pauses": 1,
+          "Normal to fast": 1,
+          "Varied (Clerk: Extremely Fast, Mom: Slow)": 1,
+          "Normal with fast-paced commentary sections": 1,
+          "None": 1,
+          "Normal with emotional pauses": 1
+        },
+        "loudness": {
+          "Normal": 72,
+          "High": 68,
+          "Loud": 41,
+          "Normal to Loud": 3,
+          "High during laughter": 2,
+          "Normal to loud (laughter)": 2,
+          "Dynamic": 2,
+          "Normal to loud": 2,
+          "Very loud": 1,
+          "Strong/Loud": 1,
+          "Very Loud": 1,
+          "Medium": 1,
+          "Loud/Shouting": 1,
+          "Very loud (shouting)": 1,
+          "High during chanting": 1,
+          "Normal to High": 1,
+          "High (shouting/cheering)": 1,
+          "Normal to Loud (screams)": 1,
+          "Variable (Normal to Loud)": 1,
+          "Standard": 1
+        },
+        "pitch": {
+          "High": 40,
+          "Normal": 29,
+          "Medium-high": 28,
+          "Varied": 21,
+          "Medium": 7,
+          "Moderate to High": 7,
+          "Medium-High": 7,
+          "High-pitched": 6,
+          "Sharp": 4,
+          "Mixed": 3,
+          "Moderate": 3,
+          "Medium to High": 2,
+          "Normal to high": 2,
+          "Variable": 2,
+          "Medium-low": 2,
+          "Medium to high": 2,
+          "High (Female) / Mid (Male)": 1,
+          "Normal to High": 1,
+          "Varied (High during laughter/shouting)": 1,
+          "Varied (high-pitched laughter to deep masculine tones)": 1
+        },
+        "language": {
+          "Mandarin": 82,
+          "Mandarin Chinese": 61,
+          "Traditional Chinese": 41,
+          "Hokkien": 17,
+          "Chinese": 16,
+          "English": 11,
+          "Taiwanese Hokkien": 10,
+          "Taiwanese": 9,
+          "Korean": 9,
+          "Japanese": 4,
+          "None": 2,
+          "Cantonese": 1,
+          "Min Nan": 1
+        },
+        "tone": {
+          "Excited and humorous": 21,
+          "High-pitched and excited": 13,
+          "High-pitched, excited, and humorous": 8,
+          "Humorous and energetic": 6,
+          "Humorous and expressive": 6,
+          "Humorous and high-pitched": 5,
+          "Humorous and excited": 5,
+          "Excited, humorous, and energetic": 4,
+          "Excited and Humorous": 3,
+          "Energetic, humorous, and persuasive": 3,
+          "Excited and cheerful": 3,
+          "Humorous and boisterous": 2,
+          "Energetic and Humorous": 2,
+          "Excited, humorous, and conversational": 2,
+          "Excited, humorous, and high-energy": 2,
+          "Excited and enthusiastic": 2,
+          "Energetic and humorous": 2,
+          "Cheerful and humorous": 2,
+          "Humorous and playful": 2,
+          "Comedic and expressive": 2
+        }
+      },
+      "basic_metadata": {
+        "videoDuration": {
+          "min": 15.0,
+          "max": 243.0,
+          "mean": 66.61,
+          "avg": 66.61,
+          "std": 26.07
+        },
+        "aspectRatio": {
+          "9:16": 162,
+          "1:1": 45
+        },
+        "videoGenre": {
+          "Vlog": 117,
+          "Comedy": 110,
+          "Podcast": 42,
+          "Animation": 42,
+          "Talk Show": 40,
+          "Commentary": 26,
+          "Promotion": 17,
+          "Storytelling": 16,
+          "Interview": 12,
+          "Variety Show": 10,
+          "Entertainment": 9,
+          "Lifestyle": 9,
+          "Humor": 8,
+          "Skit": 7,
+          "Advertisement": 6,
+          "Trivia": 5,
+          "Unboxing": 5,
+          "Product Review": 4,
+          "Satire": 4,
+          "Music": 3
+        },
+        "withRealPeople": {
+          "True": 169
+        }
+      },
+      "basic_metadata_location": {
+        "city": {
+          "None": 132,
+          "Unknown": 56,
+          "Taipei": 13,
+          "Taichung": 2,
+          "Hsinchu": 2,
+          "Kaohsiung": 1,
+          "New Taipei": 1,
+          "Seoul": 1
+        },
+        "country": {
+          "Taiwan": 151,
+          "None": 27,
+          "Unknown": 23,
+          "South Korea": 2,
+          "Australia": 1,
+          "Norway": 1,
+          "Japan": 1,
+          "China": 1
+        }
+      },
+      "temporal_pacing_summary": {
+        "isNarrativeShift": {
+          "True": 164
+        },
+        "sceneCutCount": {
+          "min": 1.0,
+          "max": 68.0,
+          "mean": 21.86,
+          "avg": 21.86,
+          "std": 10.24
+        },
+        "averageSceneDuration": {
+          "min": 1.26,
+          "max": 238.0,
+          "mean": 5.04,
+          "avg": 5.04,
+          "std": 17.39
+        }
+      },
+      "visual_human_presence": {
+        "mainCharacterCount": {
+          "min": 0.0,
+          "max": 6.0,
+          "mean": 1.99,
+          "avg": 1.99,
+          "std": 1.01
+        },
+        "maleDetectAmount": {
+          "min": 0.0,
+          "max": 50.0,
+          "mean": 2.18,
+          "avg": 2.18,
+          "std": 3.84
+        },
+        "totalHumanCount": {
+          "min": 0.0,
+          "max": 110.0,
+          "mean": 4.3,
+          "avg": 4.3,
+          "std": 8.48
+        },
+        "femaleDetectAmount": {
+          "min": 0.0,
+          "max": 60.0,
+          "mean": 2.04,
+          "avg": 2.04,
+          "std": 4.78
+        },
+        "crowdLevel": {
+          "Small Group": 119,
+          "Duo": 59,
+          "Single": 22,
+          "Crowd": 6,
+          "Single / Duo": 1
+        },
+        "bodyPartVisibility": {
+          "Full body": 175,
+          "Hands only": 151,
+          "Upper body": 71,
+          "Hands": 39,
+          "Face": 32,
+          "Head and shoulders": 29,
+          "Torso": 14,
+          "Waist up": 14,
+          "Face close-up": 14,
+          "Back view": 6,
+          "Head": 3,
+          "None": 3,
+          "Face only": 3,
+          "Face close-ups": 2,
+          "Close-up face": 2,
+          "Half body": 2,
+          "Feet": 2,
+          "Arms": 2,
+          "Head only": 2,
+          "Full body when sitting": 1
+        },
+        "kidsDetectAmount": {
+          "min": 0.0,
+          "max": 3.0,
+          "mean": 0.1,
+          "avg": 0.1,
+          "std": 0.42
+        }
+      },
+      "visual_objects_and_brands": {
+        "instrumentsVisible": {
+          "None": 201,
+          "Microphone": 3,
+          "Bass Guitar": 1,
+          "Acoustic Guitar": 1,
+          "Bongo Drums": 1,
+          "Ukulele": 1
+        },
+        "techDetect": {
+          "Smartphone": 128,
+          "Microphone": 70,
+          "Headphones": 64,
+          "None": 33,
+          "Laptop": 17,
+          "Computer Monitor": 6,
+          "Keyboard": 6,
+          "Monitor": 5,
+          "TV": 4,
+          "Camera": 2,
+          "Studio light": 2,
+          "Mouse": 2,
+          "Refrigerator": 2,
+          "Television": 2,
+          "Smartwatch": 2,
+          "Audio Mixer": 2,
+          "Professional Microphone": 2,
+          "Computer monitor": 2,
+          "Computer": 2,
+          "Printer": 2
+        },
+        "animalDetect": {
+          "None": 189,
+          "Cat": 5,
+          "Hamster": 2,
+          "Cat (on packaging)": 1,
+          "Plush Dog": 1,
+          "Cat figurines": 1,
+          "Guinea Pig": 1,
+          "Pig (referenced in text/context)": 1,
+          "Cow (on packaging)": 1,
+          "Plush Toys": 1,
+          "Parrot": 1,
+          "Toucan": 1,
+          "Flamingo": 1,
+          "Bat": 1,
+          "Cat (in animation)": 1,
+          "Mouse": 1,
+          "Giraffe (toy)": 1,
+          "Cat (on phone screen)": 1,
+          "Teddy bear": 1,
+          "Dog": 1
+        },
+        "foodsDetect": {
+          "None": 141,
+          "Coffee": 16,
+          "Noodles": 8,
+          "Burger": 4,
+          "Tea": 4,
+          "Snacks": 3,
+          "Water": 3,
+          "Milk": 2,
+          "Salad": 2,
+          "Milk Tea": 2,
+          "Beverage cup": 2,
+          "Fried Chicken": 2,
+          "Ice Cream": 2,
+          "Bread": 2,
+          "Zongzi": 2,
+          "Paper cup": 1,
+          "Curry pack": 1,
+          "Apple": 1,
+          "Crackers": 1,
+          "Coffee/Tea cup": 1
+        },
+        "trafficDetect": {
+          "None": 196,
+          "Car": 3,
+          "Bus": 3,
+          "Train": 2,
+          "Airplane": 1,
+          "Tug": 1,
+          "Motorcycle": 1,
+          "Snowmobile": 1,
+          "Garbage truck": 1,
+          "High-Speed Rail": 1
+        },
+        "landmark": {
+          "None": 200,
+          "Taipei Arena": 1,
+          "Breeze Xinyi": 1,
+          "NTSU Arena": 1,
+          "National Palace Museum": 1,
+          "南港展覽館": 1,
+          "Fushimi Inari-taisha (animated)": 1,
+          "Taipei Arena (mentioned in text)": 1
+        },
+        "brandLogos": {
+          "None": 66,
+          "hahababy": 13,
+          "Apple": 7,
+          "Starbucks": 6,
+          "haha baby": 5,
+          "Youtube": 5,
+          "Sony": 4,
+          "Lacoste": 4,
+          "HAHABABY": 4,
+          "McDonald's": 4,
+          "YouTube": 4,
+          "Nintendo": 3,
+          "SONY": 3,
+          "BE@RBRICK": 3,
+          "Bearbrick": 3,
+          "Be@rbrick": 3,
+          "LINE": 3,
+          "阿啾小賣店": 3,
+          "Shure": 2,
+          "FamilyMart": 2
+        }
+      },
+      "visual_scene_and_style": {
+        "lightingStyle": {
+          "Bright studio lighting": 42,
+          "Intense studio lights": 31,
+          "Bright studio lights": 12,
+          "Bright, even studio lighting": 10,
+          "Bright indoor lighting": 5,
+          "Studio lighting": 5,
+          "Bright, even studio lighting.": 5,
+          "Natural indoor lighting": 4,
+          "Flat animation lighting": 4,
+          "Bright, even studio lighting with soft shadows.": 3,
+          "Studio softbox lighting": 3,
+          "Bright, even animated lighting": 3,
+          "Bright, even indoor lighting": 2,
+          "Natural light": 2,
+          "Flat animated lighting": 2,
+          "Bright, flat animation lighting": 2,
+          "Flat cartoon lighting": 2,
+          "Studio lights, bright and even.": 1,
+          "Bright, uniform studio lighting.": 1,
+          "Bright studio-like indoor lighting": 1
+        },
+        "isMultipleBackground": {
+          "True": 129
+        },
+        "editingPace": {
+          "Fast": 146,
+          "Moderate": 61
+        },
+        "colorTone": {
+          "Natural": 76,
+          "High Saturation": 48,
+          "Warm and Vibrant": 9,
+          "Bright and Saturated": 7,
+          "Vibrant": 6,
+          "Natural and Vibrant": 4,
+          "Natural and warm": 4,
+          "Muted": 4,
+          "Natural and vibrant": 3,
+          "Bright and warm": 3,
+          "Natural and bright": 3,
+          "Natural and Bright": 3,
+          "Natural and High Saturation": 2,
+          "Cinematic": 2,
+          "Vibrant and Saturated": 2,
+          "Warm and vibrant": 2,
+          "Vibrant and saturated": 2,
+          "Warm and natural": 1,
+          "Natural and warm, typical of a well-lit indoor studio.": 1,
+          "Bright, High Saturation": 1
+        },
+        "weather": {
+          "Indoor": 69,
+          "None": 63,
+          "Unknown": 48,
+          "Sunny": 10,
+          "Clear": 9,
+          "Sunny/Clear": 1,
+          "Overcast": 1,
+          "Night": 1,
+          "Indoor/Clear": 1,
+          "Clear/Sunny (in animated scenes)": 1,
+          "Rainy": 1,
+          "Sunny (bright light from windows)": 1,
+          "Sunny in the intro": 1
+        },
+        "cameraWork": {
+          "Static": 203,
+          "Close-up": 76,
+          "Follow shot": 45,
+          "Handheld": 35,
+          "Medium Shot": 18,
+          "POV": 17,
+          "Zoom": 15,
+          "Digital Zoom": 11,
+          "Pan": 9,
+          "Mid-shot": 6,
+          "Medium shot": 6,
+          "Panning": 4,
+          "Multi-cam": 3,
+          "Multiple Camera Angles": 3,
+          "Split-screen": 3,
+          "Multi-camera": 2,
+          "Switching": 2,
+          "Follow": 1,
+          "Quick Cuts": 1,
+          "Static Close-up": 1
+        },
+        "season": {
+          "Unknown": 101,
+          "None": 87,
+          "Summer": 3,
+          "Autumn": 3,
+          "Winter": 2,
+          "Winter/Autumn (based on heavy hoodies and hats)": 1,
+          "Spring": 1,
+          "Winter (Christmas theme)": 1,
+          "Not specified": 1,
+          "Spring (implied by cherry blossoms in intro)": 1,
+          "Summer (short sleeves)": 1,
+          "Winter in the intro": 1,
+          "Winter (in intro clips), Neutral (main scene)": 1,
+          "Winter (inferred from clothing)": 1,
+          "Spring (based on 'Spring Wine' context)": 1,
+          "Winter (inferred from heavy jackets)": 1
+        }
+      },
+      "visual_scene_and_style_locationCategory": {
+        "category": {
+          "Studio": 115,
+          "Indoor": 39,
+          "Indoor Studio": 27,
+          "Indoor Living Room": 17,
+          "Office": 16,
+          "Indoor Room": 15,
+          "Outdoor Street": 13,
+          "Indoor Office": 12,
+          "Living Room": 11,
+          "Indoor Bedroom": 10,
+          "Bedroom": 5,
+          "Indoor Kitchen": 4,
+          "Dining Room": 4,
+          "Indoor Apartment": 3,
+          "Indoor Classroom": 3,
+          "Indoor Restaurant": 3,
+          "Bathroom": 2,
+          "Kitchen": 2,
+          "Outdoor Park": 2,
+          "Cafe": 2
+        },
+        "topography": {
+          "None": 194,
+          "Plain": 13
+        }
+      },
+      "visual_scene_and_style_textOverlay": {
+        "language": {
+          "Traditional Chinese": 178,
+          "English": 58,
+          "Chinese": 24,
+          "Japanese": 10,
+          "Korean": 9,
+          "Mandarin": 3,
+          "Emoji": 2,
+          "Chinese (Traditional)": 1,
+          "Malay": 1,
+          "Emojis": 1,
+          "Mandarin Chinese": 1
+        },
+        "isSubtitled": {
+          "True": 203
+        },
+        "density": {
+          "High": 154,
+          "Medium": 52,
+          "Low": 1
+        }
+      }
+    }
+  },
+  "cluster_7": {
+    "metadata": {
+      "cluster_label": "7",
+      "video_count": 122,
+      "matched_count": 122
+    },
+    "statistics": {
+      "endorsement_analysis": {
+        "endorsementMethod": {
+          "Explicit": 96,
+          "Full": 90,
+          "Integrated": 21,
+          "Implicit": 15,
+          "None": 9,
+          "Explicit Integrated": 2,
+          "Implicit Integrated": 1
+        },
+        "endorsementObject": {
+          "None": 10,
+          "TIRTIR": 4,
+          "AROMASE": 3,
+          "DIKE": 2,
+          "好神拖": 2,
+          "haha baby": 2,
+          "Lenor": 2,
+          "Dr. Douxi": 2,
+          "Olive Young": 2,
+          "愛康": 2,
+          "BIOHEAL BOH": 2,
+          "理膚寶水": 2,
+          "LA ROCHE-POSAY": 2,
+          "Goodies & Co.": 2,
+          "WOKY": 2,
+          "Costco": 2,
+          "3coins": 1,
+          "日日居": 1,
+          "ZEZE GOOD": 1,
+          "Firicote": 1
+        },
+        "isEndorsement": {
+          "True": 113
+        }
+      },
+      "narrative_and_purpose": {
+        "visualEmotion": {
+          "Energetic": 23,
+          "Energetic and Humorous": 20,
+          "Energetic and Positive": 10,
+          "Humorous": 4,
+          "Energetic and Relatable": 3,
+          "Energetic and positive": 3,
+          "Humorous and energetic": 2,
+          "Energetic and Enthusiastic": 2,
+          "Humorous, Energetic, Relatable": 2,
+          "Energetic and trust-building": 2,
+          "Energetic and helpful": 2,
+          "Energetic and Trustworthy": 2,
+          "Humorous and Energetic": 2,
+          "Energetic, Humorous, Product-focused": 1,
+          "Energetic and Surprising": 1,
+          "Energetic, hype-focused, and urgent": 1,
+          "Energetic, Humorous, Productive": 1,
+          "Energetic and Persuasive": 1,
+          "Energetic and approachable": 1,
+          "Energetic, Helpful, and Trustworthy": 1
+        }
+      },
+      "audio_music_and_environment": {
+        "bgmPresence": {
+          "True": 122
+        },
+        "soundEffects": {
+          "Ding": 36,
+          "Cartoon SFX": 31,
+          "Whoosh": 25,
+          "Pop": 18,
+          "None": 17,
+          "Sparkle": 7,
+          "Meme sounds": 7,
+          "Sparkle SFX": 6,
+          "Water splashing": 5,
+          "Transition swoosh": 4,
+          "Splash": 3,
+          "Pop SFX": 3,
+          "Transition swooshes": 3,
+          "Chime": 3,
+          "Thud": 3,
+          "Swoosh": 2,
+          "Woosh": 2,
+          "Crunching": 2,
+          "Beep": 2,
+          "Bling": 2
+        },
+        "audioQuality": {
+          "Studio": 107,
+          "Field Recording": 8,
+          "Field": 7
+        },
+        "musicSourceType": {
+          "Stock": 112,
+          "Copyrighted Song": 10
+        },
+        "bgmBPM": {
+          "min": 105.0,
+          "max": 145.0,
+          "mean": 124.69,
+          "avg": 124.69,
+          "std": 5.17
+        },
+        "rhythmSync": {
+          "High(Beat-sync)": 107,
+          "Low": 14,
+          "Medium": 1
+        },
+        "bgmGenre": {
+          "Upbeat Pop": 56,
+          "Upbeat": 18,
+          "Upbeat/Pop": 9,
+          "Upbeat Electronic": 9,
+          "Upbeat Electronic Pop": 5,
+          "Upbeat Pop/Electronic": 2,
+          "Upbeat/Electronic": 2,
+          "Upbeat Pop / Electronic": 2,
+          "Upbeat and Comedic": 1,
+          "Upbeat variety show style": 1,
+          "Upbeat K-Pop style": 1,
+          "Lo-fi": 1,
+          "J-Pop / Rock": 1,
+          "Upbeat Vlog": 1,
+          "Upbeat EDM": 1,
+          "Upbeat Electronic Remix": 1,
+          "Japanese Rap / Hip-hop": 1,
+          "Upbeat K-Pop style / Electronic": 1,
+          "Upbeat Hip-hop": 1,
+          "Upbeat Piano": 1
+        },
+        "instrumentFamiliesAudible": {
+          "Electronic": 120,
+          "Percussion": 116,
+          "Keyboard": 7,
+          "Strings": 4
+        },
+        "ambientNoise": {
+          "Studio quiet": 81,
+          "None": 24,
+          "Restaurant chatter": 3,
+          "Water splashing": 2,
+          "Traffic": 2,
+          "Store quiet": 1,
+          "Bathroom reverb": 1,
+          "Machine whirring": 1,
+          "Park quiet": 1,
+          "City traffic": 1,
+          "Street chatter": 1,
+          "Airport announcement": 1,
+          "Mall noise": 1,
+          "Bag rustling": 1,
+          "Home quiet": 1,
+          "Airplane cabin hum": 1,
+          "Mall chatter": 1,
+          "Boutique quiet": 1,
+          "Cafe": 1,
+          "Car engine hum": 1
+        },
+        "instrumentsAudible": {
+          "Synthesizer": 118,
+          "Drum Machine": 62,
+          "Drum kit": 16,
+          "Electronic Drums": 13,
+          "Drums": 11,
+          "Drum machine": 6,
+          "Digital Drums": 4,
+          "Drum Kit": 2,
+          "Electronic Drum": 2,
+          "Electronic drums": 1,
+          "Electric Guitar": 1,
+          "Electronic Drum Kit": 1,
+          "None": 1,
+          "Synth": 1,
+          "Piano": 1,
+          "Erhu": 1,
+          "Acoustic Guitar": 1,
+          "Electric Piano": 1,
+          "Violin": 1
+        }
+      },
+      "audio_production_style": {
+        "audioTransition": {
+          "Hard cut": 47,
+          "Cross-fade": 27,
+          "Hard cut with SFX": 12,
+          "Cross-fade and Hard cut": 6,
+          "Cross-fade with SFX": 3,
+          "Hard cut with beat-syncing": 2,
+          "Hard cut with rhythmic music transitions": 2,
+          "None": 2,
+          "Hard cut with sound effects": 2,
+          "Hard cut synchronized with visual transitions.": 1,
+          "Hard cuts with synchronized sound effects": 1,
+          "Hard cut with beat matching": 1,
+          "Hard cut (start/end)": 1,
+          "Soft cross-fades": 1,
+          "Cross-fade and Hard cut with SFX": 1,
+          "Seamless loop/track": 1,
+          "Layered": 1,
+          "Hard cut sync to visual edits": 1,
+          "Soft cross-fades between voice segments; continuous BGM track.": 1,
+          "Hard cut with background music bridging": 1
+        },
+        "vocalRatio": {
+          "High": 110,
+          "Medium": 6,
+          "Low": 5,
+          "None": 1
+        },
+        "audioContinuity": {
+          "Continuous": 118,
+          "Fragmented": 4
+        }
+      },
+      "audio_vocal_characterization_speaker_inventory": {
+        "backgroundCrowdVoices": {
+          "min": 0.0,
+          "max": 5.0,
+          "mean": 0.2,
+          "avg": 0.2,
+          "std": 0.72
+        },
+        "offscreen": {
+          "min": 0.0,
+          "max": 2.0,
+          "mean": 0.37,
+          "avg": 0.37,
+          "std": 0.53
+        },
+        "onscreen": {
+          "min": 0.0,
+          "max": 5.0,
+          "mean": 1.57,
+          "avg": 1.57,
+          "std": 0.97
+        }
+      },
+      "audio_vocal_characterization_speaker_inventory_vocal_demographics": {
+        "male_vocal_count": {
+          "min": 0.0,
+          "max": 2.0,
+          "mean": 0.54,
+          "avg": 0.54,
+          "std": 0.59
+        },
+        "kids_vocal_count": {
+          "min": 0.0,
+          "max": 1.0,
+          "mean": 0.02,
+          "avg": 0.02,
+          "std": 0.13
+        },
+        "female_vocal_count": {
+          "min": 0.0,
+          "max": 7.0,
+          "mean": 1.37,
+          "avg": 1.37,
+          "std": 1.11
+        }
+      },
+      "audio_vocal_characterization_vocal_demographics": {
+        "male_vocal_count": {
+          "min": 0.0,
+          "max": 0.0,
+          "mean": 0.0,
+          "avg": 0.0,
+          "std": 0.0
+        },
+        "kids_vocal_count": {
+          "min": 0.0,
+          "max": 0.0,
+          "mean": 0.0,
+          "avg": 0.0,
+          "std": 0.0
+        },
+        "female_vocal_count": {
+          "min": 1.0,
+          "max": 1.0,
+          "mean": 1.0,
+          "avg": 1.0,
+          "std": 0.0
+        }
+      },
+      "audio_vocal_characterization_vocal_qualities": {
+        "speechDensity": {
+          "Continuous talking": 110,
+          "None": 4,
+          "High": 3,
+          "Continuous (singing)": 1,
+          "Continuous narration": 1,
+          "Occasional": 1,
+          "Continuous": 1,
+          "Occasional narration": 1
+        },
+        "speed": {
+          "Fast": 75,
+          "Normal": 37,
+          "None": 4,
+          "Extremely fast": 3,
+          "Normal to Fast": 2,
+          "Fast/Conversational": 1
+        },
+        "loudness": {
+          "Normal": 76,
+          "High": 19,
+          "Loud": 15,
+          "None": 4,
+          "Normal to High": 1,
+          "Very loud": 1,
+          "Medium-High": 1,
+          "Variable (Male shout is loud)": 1,
+          "Clear and centered": 1,
+          "Clear and audible": 1,
+          "Clear and balanced": 1,
+          "Clear and steady": 1
+        },
+        "pitch": {
+          "High": 46,
+          "Medium-high": 25,
+          "High-pitched": 8,
+          "Normal": 8,
+          "Medium-High": 7,
+          "Moderate": 4,
+          "None": 4,
+          "Moderate to High": 2,
+          "Medium": 2,
+          "Sharp (male), Normal (female)": 1,
+          "Moderate to high": 1,
+          "Varied (high for character, normal for host).": 1,
+          "Sharp/High (Female)": 1,
+          "Female: Medium; Male: High": 1,
+          "High-pitched (Female), Normal-to-High (Male)": 1,
+          "Normal to High": 1,
+          "Medium-high (female), Medium (male)": 1,
+          "Mixed": 1,
+          "Varied (Medium-high for female host, medium-low for male narrator)": 1,
+          "Varied (child is high, adult male is deep)": 1
+        },
+        "language": {
+          "Mandarin": 44,
+          "Mandarin Chinese": 40,
+          "Traditional Chinese": 23,
+          "Korean": 12,
+          "Chinese": 9,
+          "Hokkien": 5,
+          "None": 4,
+          "Taiwanese": 2,
+          "Taiwanese Hokkien": 2,
+          "Japanese": 1
+        },
+        "tone": {
+          "Excited and humorous": 8,
+          "High-pitched and excited": 8,
+          "Excited and professional": 7,
+          "Excited and friendly": 5,
+          "Excited and persuasive": 4,
+          "Energetic and persuasive": 4,
+          "None": 4,
+          "High-pitched, excited, and persuasive": 3,
+          "Energetic, persuasive, and humorous": 3,
+          "Friendly, energetic, and persuasive": 3,
+          "Friendly and energetic": 3,
+          "Energetic, humorous, and persuasive": 2,
+          "Cheerful and enthusiastic": 2,
+          "Energetic and friendly": 2,
+          "Energetic, friendly, and persuasive": 2,
+          "Friendly and helpful": 2,
+          "Enthusiastic and friendly": 2,
+          "Excited and energetic": 1,
+          "Energetic, persuasive, humorous": 1,
+          "Excited, high-energy, and fast-paced": 1
+        }
+      },
+      "basic_metadata": {
+        "videoDuration": {
+          "min": 12.0,
+          "max": 136.0,
+          "mean": 73.64,
+          "avg": 73.64,
+          "std": 23.58
+        },
+        "aspectRatio": {
+          "9:16": 116,
+          "1:1": 6
+        },
+        "videoGenre": {
+          "Vlog": 106,
+          "Tutorial": 29,
+          "Product Review": 26,
+          "Comedy": 25,
+          "Beauty": 19,
+          "Promotion": 18,
+          "Commercial": 18,
+          "Review": 17,
+          "Lifestyle": 14,
+          "Advertisement": 10,
+          "Promotional": 5,
+          "Travel": 5,
+          "Skincare": 4,
+          "Endorsement": 4,
+          "Skit": 4,
+          "Unboxing": 4,
+          "Product Demo": 4,
+          "Skincare Review": 3,
+          "Shopping Guide": 3,
+          "Shopping Recommendation": 2
+        },
+        "withRealPeople": {
+          "True": 122
+        }
+      },
+      "basic_metadata_location": {
+        "city": {
+          "None": 61,
+          "Unknown": 46,
+          "Taipei": 8,
+          "Seoul": 4,
+          "Kaohsiung": 1,
+          "Tainan": 1,
+          "Sapporo": 1,
+          "London": 1
+        },
+        "country": {
+          "Taiwan": 75,
+          "Unknown": 17,
+          "None": 13,
+          "South Korea": 11,
+          "Japan": 7,
+          "Korea": 3,
+          "China": 1,
+          "United Kingdom": 1
+        }
+      },
+      "temporal_pacing_summary": {
+        "isNarrativeShift": {
+          "True": 114
+        },
+        "sceneCutCount": {
+          "min": 8.0,
+          "max": 85.0,
+          "mean": 29.82,
+          "avg": 29.82,
+          "std": 11.86
+        },
+        "averageSceneDuration": {
+          "min": 1.09,
+          "max": 8.0,
+          "mean": 2.62,
+          "avg": 2.62,
+          "std": 0.96
+        }
+      },
+      "visual_human_presence": {
+        "mainCharacterCount": {
+          "min": 1.0,
+          "max": 3.0,
+          "mean": 1.3,
+          "avg": 1.3,
+          "std": 0.47
+        },
+        "maleDetectAmount": {
+          "min": 0.0,
+          "max": 10.0,
+          "mean": 0.56,
+          "avg": 0.56,
+          "std": 1.09
+        },
+        "totalHumanCount": {
+          "min": 1.0,
+          "max": 11.0,
+          "mean": 2.39,
+          "avg": 2.39,
+          "std": 1.88
+        },
+        "femaleDetectAmount": {
+          "min": 0.0,
+          "max": 11.0,
+          "mean": 1.76,
+          "avg": 1.76,
+          "std": 1.46
+        },
+        "crowdLevel": {
+          "Single": 51,
+          "Duo": 35,
+          "Small Group": 35,
+          "Single / Duo": 1
+        },
+        "bodyPartVisibility": {
+          "Full body": 109,
+          "Hands only": 94,
+          "Face": 55,
+          "Hands": 27,
+          "Face close-up": 21,
+          "Upper body": 17,
+          "Waist up": 10,
+          "Torso": 7,
+          "Back view": 7,
+          "Head and shoulders": 6,
+          "Face only": 4,
+          "Legs": 4,
+          "Shoulders": 3,
+          "Back of head": 2,
+          "Full face": 2,
+          "Arms": 2,
+          "Face close-ups": 1,
+          "Back": 1,
+          "Head/Scalp close-up": 1,
+          "Forearm": 1
+        },
+        "kidsDetectAmount": {
+          "min": 0.0,
+          "max": 1.0,
+          "mean": 0.02,
+          "avg": 0.02,
+          "std": 0.15
+        }
+      },
+      "visual_objects_and_brands": {
+        "instrumentsVisible": {
+          "None": 122
+        },
+        "techDetect": {
+          "Smartphone": 81,
+          "None": 23,
+          "Laptop": 12,
+          "Tablet": 5,
+          "Microphone": 4,
+          "Washing Machine": 4,
+          "Monitor": 3,
+          "Hair dryer": 3,
+          "Computer": 2,
+          "Headphones": 2,
+          "Handheld Fan": 2,
+          "Washing machine": 2,
+          "Smartwatch": 2,
+          "Refrigerator": 2,
+          "Keyboard": 1,
+          "Dishwasher": 1,
+          "Food waste disposer": 1,
+          "Pressure cooker": 1,
+          "Slushie Machine": 1,
+          "Portable Air Cooler": 1
+        },
+        "animalDetect": {
+          "None": 113,
+          "Dog": 4,
+          "Cat (Meme overlay)": 1,
+          "Rabbit (plushies)": 1,
+          "Cat": 1,
+          "Fish (LEGO)": 1,
+          "Corgi plush toy": 1
+        },
+        "foodsDetect": {
+          "None": 71,
+          "Apple": 4,
+          "Cake": 4,
+          "Fried Chicken": 4,
+          "Noodles": 4,
+          "Coffee": 4,
+          "Juice": 3,
+          "French Fries": 3,
+          "Rice": 3,
+          "Soup": 3,
+          "Yogurt": 3,
+          "Bread": 3,
+          "Snacks": 3,
+          "Water": 3,
+          "Salad": 3,
+          "Supplements": 2,
+          "Chicken": 2,
+          "Ice cream": 2,
+          "Wine": 2,
+          "Tea": 2
+        },
+        "trafficDetect": {
+          "None": 106,
+          "Car": 9,
+          "Airplane": 3,
+          "Scooter": 2,
+          "Luxury Van": 1,
+          "Bus": 1,
+          "Subway": 1,
+          "Shopping Cart": 1,
+          "Shopping cart": 1,
+          "Motorcycle": 1,
+          "Bicycle": 1
+        },
+        "landmark": {
+          "None": 116,
+          "Taipei 101": 2,
+          "Taipei Big Dome (referenced)": 1,
+          "Huashan 1914 Creative Park": 1,
+          "Hongdae area": 1,
+          "Tanukikoji Shopping Street": 1
+        },
+        "brandLogos": {
+          "Whirlpool": 5,
+          "Olive Young": 5,
+          "HAHABABY": 4,
+          "Apple": 4,
+          "TIRTIR": 4,
+          "None": 4,
+          "hahababy": 3,
+          "AROMASE": 3,
+          "OLIVE YOUNG": 3,
+          "Hello Kitty": 3,
+          "Costco": 3,
+          "DIKE": 2,
+          "好神拖": 2,
+          "haha baby": 2,
+          "Panasonic": 2,
+          "Lenor": 2,
+          "Dr. Douxi": 2,
+          "MUSINSA": 2,
+          "Watsons": 2,
+          "BVLGARI": 2
+        }
+      },
+      "visual_scene_and_style": {
+        "lightingStyle": {
+          "Bright studio lighting": 18,
+          "Bright, even studio lighting": 9,
+          "Intense studio lights": 9,
+          "Bright indoor lighting": 5,
+          "Bright, even indoor lighting.": 3,
+          "Bright studio lights": 3,
+          "Bright, natural-looking studio lighting.": 2,
+          "Bright studio lighting and natural indoor light.": 2,
+          "Natural daylight": 2,
+          "Natural bright indoor light": 2,
+          "Bright, even studio lighting.": 2,
+          "Bright studio lighting, natural and even.": 1,
+          "Intense studio-style retail lighting": 1,
+          "Bright studio-style lighting": 1,
+          "Bright studio-quality indoor lighting.": 1,
+          "Bright, even studio-quality indoor lighting.": 1,
+          "Bright, even indoor studio lighting": 1,
+          "Bright, even studio lighting with soft shadows": 1,
+          "Natural daylight outdoors and bright, soft artificial lighting indoors.": 1,
+          "Bright, even studio-quality indoor lighting": 1
+        },
+        "isMultipleBackground": {
+          "True": 87
+        },
+        "editingPace": {
+          "Fast": 108,
+          "Moderate": 14
+        },
+        "colorTone": {
+          "Natural": 35,
+          "High Saturation": 22,
+          "Natural and Bright": 10,
+          "Bright, High Saturation, Clean": 6,
+          "Bright and High Saturation": 4,
+          "Natural and Warm": 3,
+          "Vibrant and High Saturation": 3,
+          "Bright, High Saturation": 2,
+          "Natural and bright": 2,
+          "Natural and High Saturation": 2,
+          "Vibrant": 2,
+          "Warm and Vibrant": 2,
+          "Natural and High Brightness": 2,
+          "Bright and saturated": 2,
+          "Warm, High Saturation": 2,
+          "Bright and Vibrant": 2,
+          "High Saturation, Bright": 1,
+          "Natural and clean with soft warm highlights": 1,
+          "Vibrant and warm": 1,
+          "Natural and warm": 1
+        },
+        "weather": {
+          "Unknown": 43,
+          "None": 32,
+          "Indoor": 23,
+          "Sunny": 7,
+          "Clear": 6,
+          "Overcast": 2,
+          "Sunny (visible through window)": 1,
+          "Sunny and Humid": 1,
+          "Clear/Sunny (implied by window light)": 1,
+          "Clear night (in the final shot)": 1,
+          "Humid/Rainy (implied by text and graphics)": 1,
+          "Indoor/Simulated clear weather": 1,
+          "Sunny and humid": 1,
+          "Unknown (Indoor)": 1,
+          "Indoor (Simulated cold weather theme)": 1
+        },
+        "cameraWork": {
+          "Static": 120,
+          "Close-up": 85,
+          "Follow shot": 39,
+          "POV": 31,
+          "Handheld": 23,
+          "Medium Shot": 11,
+          "Zoom": 3,
+          "Split-screen": 3,
+          "Macro": 3,
+          "Medium shot": 2,
+          "Pan": 2,
+          "Macro close-up": 1,
+          "Handheld/Vlog-style": 1,
+          "Panning": 1,
+          "Extreme Close-up": 1,
+          "Mid-shot": 1,
+          "Screen Recording": 1,
+          "Face close-up": 1,
+          "Point of view": 1,
+          "Follow": 1
+        },
+        "season": {
+          "Unknown": 51,
+          "None": 40,
+          "Summer": 16,
+          "Winter": 2,
+          "Spring / Autumn": 1,
+          "Spring/Summer (based on collection)": 1,
+          "Winter (Lunar New Year context)": 1,
+          "Spring/Autumn (suggested by dialogue)": 1,
+          "Summer (as mentioned in dialogue/text)": 1,
+          "Summer (implied by cooling products and clothing)": 1,
+          "Autumn/Spring": 1,
+          "Autumn/Winter (implied by clothing and 'seasonal transition' dialogue)": 1,
+          "Autumn/Winter": 1,
+          "Summer (implied by 35°C text)": 1,
+          "Spring (implied by Mother's Day and cherry blossoms)": 1,
+          "Summer (based on sleeveless dresses)": 1,
+          "Autumn": 1
+        }
+      },
+      "visual_scene_and_style_locationCategory": {
+        "category": {
+          "Studio": 44,
+          "Indoor Studio": 22,
+          "Bathroom": 18,
+          "Indoor Living Room": 18,
+          "Indoor Kitchen": 15,
+          "Outdoor Street": 14,
+          "Office": 11,
+          "Indoor": 11,
+          "Indoor Room": 11,
+          "Bedroom": 10,
+          "Indoor Bedroom": 9,
+          "Living Room": 7,
+          "Retail Store": 6,
+          "Kitchen": 6,
+          "Indoor Bathroom": 5,
+          "Restaurant": 5,
+          "Laundry Room": 4,
+          "Indoor Retail Store": 3,
+          "Home": 3,
+          "Indoor Office": 3
+        },
+        "topography": {
+          "None": 110,
+          "Plain": 10,
+          "Urban": 2
+        }
+      },
+      "visual_scene_and_style_textOverlay": {
+        "language": {
+          "Traditional Chinese": 105,
+          "English": 59,
+          "Korean": 20,
+          "Chinese": 14,
+          "Japanese": 8,
+          "Emoji": 1,
+          "Mandarin": 1
+        },
+        "isSubtitled": {
+          "True": 112
+        },
+        "density": {
+          "High": 112,
+          "Medium": 8
+        }
+      },
+      "visual_scene_and_style_text_overlay": {
+        "language": {
+          "Traditional Chinese": 2,
+          "English": 1
+        },
+        "isSubtitled": {
+          "True": 2
+        },
+        "density": {
+          "High": 2
+        }
+      }
+    }
+  }
+}

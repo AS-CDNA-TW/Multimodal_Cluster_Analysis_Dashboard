@@ -1,0 +1,230 @@
+{
+  "visual": {
+    "0": {
+      "pos": [
+        "femaleDetectAmount (+0.9816)",
+        "crowdLevel=single (+0.4549)",
+        "bodyPartVisibility=face close-up (+0.3821)",
+        "textLanguage=emoji / symbols (+0.3432)",
+        "locationTopography=plain / flat urban (+0.3355)"
+      ],
+      "neg": [
+        "maleDetectAmount (-2.0949)",
+        "brandLogos=costco (-0.9012)",
+        "locationCategory=supermarket / warehouse store (-0.8896)",
+        "kidsDetectAmount (-0.6658)",
+        "locationCategory=retail store (-0.6222)"
+      ]
+    },
+    "1": {
+      "pos": [
+        "brandLogos=costco (+1.8286)",
+        "femaleDetectAmount (+1.3652)",
+        "locationCategory=supermarket / warehouse store (+0.8786)",
+        "brandLogos=costco wholesale (+0.7555)",
+        "foodsDetect=dessert / cake / cookies (+0.342)"
+      ],
+      "neg": [
+        "maleDetectAmount (-2.2869)",
+        "kidsDetectAmount (-0.5605)",
+        "textDensity=Low (-0.3529)",
+        "brandLogos=apple (-0.2959)",
+        "textLanguage=emoji / symbols (-0.2799)"
+      ]
+    },
+    "2": {
+      "pos": [
+        "techDetect=headphones / earbuds (+0.6046)",
+        "maleDetectAmount (+0.603)",
+        "shotSize=medium shot (+0.4874)",
+        "locationCategory=animation / graphic background (+0.3661)",
+        "brandLogos=阿啾小劇場 (+0.3196)"
+      ],
+      "neg": [
+        "brandLogos=costco (-1.0518)",
+        "crowdLevel=single (-0.6386)",
+        "lightingStyle=night artificial light (-0.6243)",
+        "kidsDetectAmount (-0.4805)",
+        "locationCategory=entertainment venue (-0.4214)"
+      ]
+    },
+    "3": {
+      "pos": [
+        "kidsDetectAmount (+1.1401)",
+        "bodyPartVisibility=full body (+0.5562)",
+        "withRealPeople (+0.4532)",
+        "locationCategory=entertainment venue (+0.3799)",
+        "editingTechniques=fast cuts (+0.3632)"
+      ],
+      "neg": [
+        "brandLogos=costco (-0.9652)",
+        "trafficDetect=scooter / motorcycle (-0.4104)",
+        "crowdLevel=single (-0.3726)",
+        "bodyPartVisibility=back view (-0.369)",
+        "femaleDetectAmount (-0.3237)"
+      ]
+    },
+    "4": {
+      "pos": [
+        "maleDetectAmount (+1.0116)",
+        "brandLogos=roots (+0.878)",
+        "textLanguage=english (+0.7888)",
+        "brandLogos=apple (+0.6099)",
+        "crowdLevel=single (+0.4967)"
+      ],
+      "neg": [
+        "femaleDetectAmount (-1.0408)",
+        "locationCategory=supermarket / warehouse store (-0.6611)",
+        "mainCharacterCount (-0.496)",
+        "kidsDetectAmount (-0.464)",
+        "bodyPartVisibility=face close-up (-0.3846)"
+      ]
+    }
+  },
+  "audio": {
+    "0": {
+      "pos": [
+        "vocalRatio (+0.7401)",
+        "pitchLevel (+0.5908)",
+        "musicSourceType=stock/royalty-free (+0.5538)",
+        "female_vocal_count (+0.5035)",
+        "instrumentsAudible=electronic keyboard / synthesizer (+0.339)"
+      ],
+      "neg": [
+        "male_vocal_count (-0.5646)",
+        "crowdNoiseDetails=cheering (-0.3723)",
+        "crowdNoiseDetails=laughter (-0.3278)",
+        "ambientNoiseDetails=urban/traffic (-0.3013)",
+        "speechRate (-0.2555)"
+      ]
+    },
+    "1": {
+      "pos": [
+        "beatStrength (+0.692)",
+        "musicToSpeechLoudRatio (+0.5272)",
+        "audioTransition=hard cut (+0.5228)",
+        "ambientNoiseDetails=urban/traffic (+0.3138)",
+        "incidentalNoiseDetails=clothing / fabric rustle (+0.2989)"
+      ],
+      "neg": [
+        "speechDensity (-1.1465)",
+        "vocalLanguage=traditional chinese (-0.6804)",
+        "bgmGenre=pop (-0.4194)",
+        "soundEffectsDetails=ding / bell sfx (-0.4029)",
+        "intonationAndContour=complex (-0.3386)"
+      ]
+    },
+    "2": {
+      "pos": [
+        "vocalRatio (+0.5918)",
+        "isAudioEditingFragmented (+0.4989)",
+        "vocalTone=friendly (+0.4382)",
+        "incidentalNoiseDetails=food bite / crunch (+0.4037)",
+        "bgmGenre=pop (+0.2869)"
+      ],
+      "neg": [
+        "hasVocalTension (-0.31)",
+        "noisinessAndPercussiveness (-0.2989)",
+        "vocalTone=professional/narrative (-0.2622)",
+        "harmonicsToNoiseRatio (-0.2333)",
+        "audioTransition=stingers (-0.1934)"
+      ]
+    },
+    "3": {
+      "pos": [
+        "soundEffectsDetails=whoosh / transition sfx (+0.7997)",
+        "vocalTone=professional/narrative (+0.5996)",
+        "vocalLanguage=traditional chinese (+0.4907)",
+        "soundEffectsDetails=cartoon / comedy sfx (+0.4567)",
+        "harmonicTensionLevel (+0.3642)"
+      ],
+      "neg": [
+        "musicToSpeechLoudRatio (-0.6602)",
+        "vocalRatio (-0.35)",
+        "audioQuality=field recording (-0.3068)",
+        "incidentalNoiseDetails=ceramics / glass  clink (-0.2959)",
+        "incidentalNoiseDetails=food bite / crunch (-0.2949)"
+      ]
+    },
+    "4": {
+      "pos": [
+        "speechRate (+0.6012)",
+        "incidentalNoiseDetails=food bite / crunch (+0.474)",
+        "incidentalNoiseDetails=plastic / bag rustle (+0.4656)",
+        "speechMusicOverlap (+0.4085)",
+        "pitchLevel (+0.3601)"
+      ],
+      "neg": [
+        "male_vocal_count (-0.4872)",
+        "dominant_speakers_count (-0.3404)",
+        "intensityAndLoudness (-0.3223)",
+        "ambientNoiseDetails=nature/outdoor (-0.2709)",
+        "soundEffectsDetails=other (-0.2174)"
+      ]
+    },
+    "5": {
+      "pos": [
+        "intensityAndLoudness (+1.2598)",
+        "audioEventDensity (+0.8754)",
+        "audioCutFrequency (+0.6349)",
+        "vocalLanguage=traditional chinese (+0.4617)",
+        "speechRate (+0.3909)"
+      ],
+      "neg": [
+        "pitchLevel (-0.8508)",
+        "speechPauseDensity (-0.7672)",
+        "audioTransition=hard cut (-0.4085)",
+        "soundEffectsDetails=ding / bell sfx (-0.3042)",
+        "incidentalNoiseDetails=mechanical click / latch (-0.304)"
+      ]
+    },
+    "6": {
+      "pos": [
+        "noisinessAndPercussiveness (+0.5053)",
+        "vocalLanguage=traditional chinese (+0.4763)",
+        "crowdNoiseDetails=laughter (+0.4589)",
+        "audioEventDensity (+0.3588)",
+        "dominant_speakers_count (+0.3541)"
+      ],
+      "neg": [
+        "vocalTone=aggressive (-0.4195)",
+        "vocalRatio (-0.347)",
+        "vocalTone=professional/narrative (-0.2553)",
+        "instrumentsAudible=acoustic guitar (-0.2553)",
+        "bgmLanguage=english (-0.2526)"
+      ]
+    },
+    "7": {
+      "pos": [
+        "speechDensity (+0.7356)",
+        "vocalLanguage=traditional chinese (+0.6125)",
+        "speechPauseDensity (+0.4078)",
+        "vocalLanguage=mandarin (+0.4036)",
+        "pitchVariability (+0.3987)"
+      ],
+      "neg": [
+        "incidentalNoiseDetails=plastic / bag rustle (-0.5841)",
+        "intensityAndLoudness (-0.5457)",
+        "soundEffectsDetails=whoosh / transition sfx (-0.4336)",
+        "incidentalNoiseDetails=food bite / crunch (-0.4331)",
+        "vocalTone=professional/narrative (-0.4162)"
+      ]
+    },
+    "8": {
+      "pos": [
+        "dominance (+1.2921)",
+        "vocalLanguage=traditional chinese (+0.7576)",
+        "vocalRatio (+0.725)",
+        "speechPauseDensity (+0.6403)",
+        "male_vocal_count (+0.4641)"
+      ],
+      "neg": [
+        "female_vocal_count (-1.4027)",
+        "arousal (-1.1595)",
+        "pitchLevel (-1.0817)",
+        "bgmGenre=ballad/sentimental (-0.4204)",
+        "incidentalNoiseDetails=food bite / crunch (-0.3804)"
+      ]
+    }
+  }
+}
